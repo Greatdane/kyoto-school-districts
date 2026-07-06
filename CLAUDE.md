@@ -5,7 +5,7 @@ re-derive them.
 
 ## What this is
 A static, self-contained Leaflet map of Kyoto elementary-school attendance zones
-(通学区域). Currently one ward (中京区 / Nakagyō-ku). Pure data pipeline → one HTML file;
+(通学区域). All 11 wards of Kyoto City. Pure data pipeline → one HTML file;
 no server, no build framework.
 
 ## Pipeline (ward-driven — every script takes `--ward <slug>`, default `nakagyo`)

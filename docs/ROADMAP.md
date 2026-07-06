@@ -46,12 +46,12 @@ generic. The work is mostly **parameterising by ward**, **sourcing each ward's d
   new structure and its `map_data.json` is identical apart from the added ward-name fields.
 - **Phase 2 — 2–3 more wards: ✅ DONE** (validated on 上京区 first; shook out parser quirks).
 - **Phase 3 — all 11 wards: ✅ DONE.** Census KML from the 京都市 国勢統計区地図 open-data base
-  + BOE PDFs from the index page; parsed and built — ~5,400 towns, 151 schools, one
-  self-contained page per ward, all linked from `site/index.html`.
-- **Phase 4 — city site:** landing page exists; TODO: overview map coloured by ward; GitHub
-  Pages deploy.
-- **Phase 5 (optional):** single vector-tile city map; better matching for the 京北 rural area
-  (bare 字-names ↔ 京北-prefixed BOE names); a refresh script that re-pulls BOE PDFs.
+  + BOE PDFs from the index page; parsed and built — ~5,400 towns, 154 schools, one
+  self-contained page per ward.
+- **Phase 4 — city site: ✅ DONE.** `site/index.html` is a colour-by-ward overview map (click through to each ward); GitHub
+  Pages deploy via `.github/workflows/pages.yml`.
+- **京北 matching: ✅ DONE** (whole 旧京北町 → 京都京北小中学校). **Phase 5 (optional):** single vector-tile city map;
+  a refresh script that re-pulls BOE PDFs when they change.
 
 ### Parser robustness learned across wards (all handled)
 - Column x-positions drift per ward: 町名 can start just under x60 (右京); 中学校区 can sit at
