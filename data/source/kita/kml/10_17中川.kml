@@ -1,0 +1,3601 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <Folder>
+    <name>10_17中川</name>  <!-- ★ここに国勢統計区の名前を入れる -->
+    <Schema id="Attr1036">
+      <SimpleField type="string" name="KEY_CODE"></SimpleField>
+      <SimpleField type="string" name="PREF"></SimpleField>
+      <SimpleField type="string" name="CITY"></SimpleField>
+      <SimpleField type="string" name="S_AREA"></SimpleField>
+      <SimpleField type="string" name="PREF_NAME"></SimpleField>
+      <SimpleField type="string" name="CITY_NAME"></SimpleField>
+      <SimpleField type="string" name="S_NAME"></SimpleField>
+      <SimpleField type="string" name="KIGO_E"></SimpleField>
+      <SimpleField type="double" name="HCODE"></SimpleField>
+      <SimpleField type="double" name="AREA"></SimpleField>
+      <SimpleField type="double" name="PERIMETER"></SimpleField>
+      <SimpleField type="double" name="H27KAxx_"></SimpleField>
+      <SimpleField type="double" name="H27KAxx_ID"></SimpleField>
+      <SimpleField type="string" name="KEN"></SimpleField>
+      <SimpleField type="string" name="KEN_NAME"></SimpleField>
+      <SimpleField type="string" name="SITYO_NAME"></SimpleField>
+      <SimpleField type="string" name="GST_NAME"></SimpleField>
+      <SimpleField type="string" name="CSS_NAME"></SimpleField>
+      <SimpleField type="string" name="KIHON1"></SimpleField>
+      <SimpleField type="string" name="DUMMY1"></SimpleField>
+      <SimpleField type="string" name="KIHON2"></SimpleField>
+      <SimpleField type="string" name="KEYCODE1"></SimpleField>
+      <SimpleField type="string" name="KEYCODE2"></SimpleField>
+      <SimpleField type="string" name="AREA_MAX_F"></SimpleField>
+      <SimpleField type="string" name="KIGO_D"></SimpleField>
+      <SimpleField type="string" name="N_KEN"></SimpleField>
+      <SimpleField type="string" name="N_CITY"></SimpleField>
+      <SimpleField type="string" name="KIGO_I"></SimpleField>
+      <SimpleField type="string" name="MOJI"></SimpleField>
+      <SimpleField type="double" name="KBSUM"></SimpleField>
+      <SimpleField type="double" name="JINKO"></SimpleField>
+      <SimpleField type="double" name="SETAI"></SimpleField>
+      <SimpleField type="double" name="X_CODE"></SimpleField>
+      <SimpleField type="double" name="Y_CODE"></SimpleField>
+      <SimpleField type="string" name="KCODE1"></SimpleField>
+    </Schema>
+
+<!-- ここ以下に国勢統計区に含まれる小地域のデータを貼り付ける -->
+
+    <Placemark>
+      <name></name>
+      <visibility>1</visibility>
+      <open>0</open>
+      <styleUrl>#AddressShape1068</styleUrl>
+      <LookAt>
+        <heading>0.0</heading>
+        <tilt>0</tilt>
+        <range>5000.0</range>
+        <longitude>135.6879936111</longitude>
+        <latitude>35.0890027778</latitude>
+      </LookAt>
+      <ExtendedData>
+        <SchemaData schemaUrl="#Attr1068">
+          <SimpleData name="KEY_CODE">26101017001</SimpleData>
+          <SimpleData name="PREF">26</SimpleData>
+          <SimpleData name="CITY">101</SimpleData>
+          <SimpleData name="S_AREA">017001</SimpleData>
+          <SimpleData name="PREF_NAME">京都府</SimpleData>
+          <SimpleData name="CITY_NAME">京都市北区</SimpleData>
+          <SimpleData name="S_NAME">中川中川北山町</SimpleData>
+          <SimpleData name="KIGO_E"></SimpleData>
+          <SimpleData name="HCODE">8101</SimpleData>
+          <SimpleData name="AREA">144434.171</SimpleData>
+          <SimpleData name="PERIMETER">3677.337</SimpleData>
+          <SimpleData name="R2KAxx">418</SimpleData>
+          <SimpleData name="R2KAxx_ID">417</SimpleData>
+          <SimpleData name="KIHON1">0170</SimpleData>
+          <SimpleData name="DUMMY1">-</SimpleData>
+          <SimpleData name="KIHON2">01</SimpleData>
+          <SimpleData name="KEYCODE1">101017001</SimpleData>
+          <SimpleData name="KEYCODE2">101017001</SimpleData>
+          <SimpleData name="AREA_MAX_F">M</SimpleData>
+          <SimpleData name="KIGO_D"></SimpleData>
+          <SimpleData name="N_KEN"></SimpleData>
+          <SimpleData name="N_CITY"></SimpleData>
+          <SimpleData name="KIGO_I"></SimpleData>
+          <SimpleData name="KBSUM">3</SimpleData>
+          <SimpleData name="JINKO">163</SimpleData>
+          <SimpleData name="SETAI">86</SimpleData>
+          <SimpleData name="X_CODE">135.688845</SimpleData>
+          <SimpleData name="Y_CODE">35.087486</SimpleData>
+          <SimpleData name="KCODE1">0170-01</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <MultiGeometry id="ID">
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              135.6893675731,35.0870160569,100
+              135.6893203266,35.0872809514,100
+              135.6892341139,35.0874725029,100
+              135.6891135896,35.0876571338,100
+              135.6890712778,35.0878628824,100
+              135.6889492440,35.0881123028,100
+              135.6888030536,35.0884278611,100
+              135.6886784013,35.0886272011,100
+              135.6886286664,35.0887674332,100
+              135.6885659616,35.0888879833,100
+              135.6885245185,35.0890051372,100
+              135.6885495744,35.0891652813,100
+              135.6885357151,35.0892222214,100
+              135.6884786336,35.0892716551,100
+              135.6882738817,35.0893756413,100
+              135.6882504497,35.0894201611,100
+              135.6883825830,35.0898933451,100
+              135.6884604732,35.0900568646,100
+              135.6885046848,35.0902329044,100
+              135.6884583268,35.0904825181,100
+              135.6885047080,35.0905494716,100
+              135.6885283858,35.0906268614,100
+              135.6885109325,35.0906994263,100
+              135.6883406746,35.0909536513,100
+              135.6882592366,35.0910368974,100
+              135.6881155705,35.0911025175,100
+              135.6880391703,35.0911164761,100
+              135.6879027422,35.0912052850,100
+              135.6877844279,35.0913247765,100
+              135.6877796005,35.0914284320,100
+              135.6878254470,35.0916926497,100
+              135.6878544895,35.0918298445,100
+              135.6879321832,35.0918700469,100
+              135.6882425410,35.0919666962,100
+              135.6887081643,35.0921030416,100
+              135.6889054841,35.0921815809,100
+              135.6891218964,35.0923211583,100
+              135.6893024474,35.0924723348,100
+              135.6894569294,35.0925725252,100
+              135.6897143318,35.0926245954,100
+              135.6899119512,35.0926298908,100
+              135.6900456688,35.0926920668,100
+              135.6901274701,35.0927858026,100
+              135.6901461224,35.0929297324,100
+              135.6900789580,35.0930734417,100
+              135.6899795567,35.0931655167,100
+              135.6898623764,35.0932511373,100
+              135.6897829864,35.0932847389,100
+              135.6893342853,35.0932657016,100
+              135.6891348473,35.0932423714,100
+              135.6890132195,35.0932011420,100
+              135.6889181672,35.0930711717,100
+              135.6888213196,35.0929743682,100
+              135.6886646322,35.0929362171,100
+              135.6885718157,35.0928953431,100
+              135.6884945154,35.0928240840,100
+              135.6884155715,35.0926722526,100
+              135.6883892677,35.0925868979,100
+              135.6883972173,35.0924562066,100
+              135.6882964098,35.0923983384,100
+              135.6879498719,35.0923181463,100
+              135.6877520568,35.0922572108,100
+              135.6875259967,35.0921373256,100
+              135.6874164890,35.0919960492,100
+              135.6870917645,35.0919147842,100
+              135.6869331877,35.0918899372,100
+              135.6868036790,35.0917867793,100
+              135.6868908305,35.0915536813,100
+              135.6869207594,35.0914346678,100
+              135.6869631338,35.0911131386,100
+              135.6870499677,35.0908958157,100
+              135.6873449150,35.0905644445,100
+              135.6875661465,35.0903467629,100
+              135.6877605459,35.0900191469,100
+              135.6877881871,35.0899041404,100
+              135.6876566286,35.0896925218,100
+              135.6875740002,35.0894457459,100
+              135.6874645925,35.0890364262,100
+              135.6874394646,35.0886642971,100
+              135.6875185522,35.0882914512,100
+              135.6877688987,35.0878167874,100
+              135.6877068429,35.0876814085,100
+              135.6876288942,35.0873423143,100
+              135.6876110972,35.0871438068,100
+              135.6876340564,35.0869639253,100
+              135.6877230538,35.0869426040,100
+              135.6877921115,35.0868075627,100
+              135.6877236522,35.0867848499,100
+              135.6877733001,35.0866561679,100
+              135.6878031343,35.0864932775,100
+              135.6879733479,35.0864974481,100
+              135.6880365293,35.0864766947,100
+              135.6880943003,35.0864198686,100
+              135.6881824304,35.0862876239,100
+              135.6883087097,35.0859732142,100
+              135.6883609797,35.0859265157,100
+              135.6884536980,35.0859007667,100
+              135.6885787698,35.0858327741,100
+              135.6887534094,35.0856903984,100
+              135.6888779837,35.0855328234,100
+              135.6886708765,35.0854518649,100
+              135.6887749632,35.0852451505,100
+              135.6888584823,35.0850282407,100
+              135.6888772538,35.0849127197,100
+              135.6888667816,35.0846844420,100
+              135.6889195353,35.0844060428,100
+              135.6889578442,35.0841529589,100
+              135.6889680781,35.0838638157,100
+              135.6889987038,35.0836598000,100
+              135.6891161057,35.0836425648,100
+              135.6891703819,35.0836143920,100
+              135.6891878320,35.0834853457,100
+              135.6889382295,35.0833711095,100
+              135.6887560533,35.0831954928,100
+              135.6886321935,35.0830222791,100
+              135.6885434700,35.0827899272,100
+              135.6885094960,35.0826257473,100
+              135.6888424010,35.0826189242,100
+              135.6891609685,35.0825800202,100
+              135.6892886284,35.0825858402,100
+              135.6896233543,35.0826816315,100
+              135.6897364786,35.0827420641,100
+              135.6898076596,35.0828380255,100
+              135.6898417640,35.0829338922,100
+              135.6902479364,35.0830156383,100
+              135.6903718587,35.0834645683,100
+              135.6904015556,35.0837025435,100
+              135.6904770260,35.0837228779,100
+              135.6904795444,35.0838170440,100
+              135.6904294119,35.0838310718,100
+              135.6904099123,35.0839646908,100
+              135.6904338261,35.0840194025,100
+              135.6906616047,35.0840535766,100
+              135.6906027292,35.0843037914,100
+              135.6906176957,35.0843679877,100
+              135.6908412889,35.0844449700,100
+              135.6908777723,35.0847072594,100
+              135.6908660266,35.0847432876,100
+              135.6906503965,35.0847992907,100
+              135.6905805040,35.0847479127,100
+              135.6906035142,35.0845687370,100
+              135.6905501284,35.0845077526,100
+              135.6904445408,35.0844529031,100
+              135.6903352196,35.0845428394,100
+              135.6904207927,35.0846456686,100
+              135.6904912363,35.0847618401,100
+              135.6905191213,35.0848774805,100
+              135.6905002961,35.0850138478,100
+              135.6903041730,35.0852486415,100
+              135.6902072807,35.0853025512,100
+              135.6900809912,35.0853018060,100
+              135.6898724618,35.0852400734,100
+              135.6897688530,35.0852286107,100
+              135.6894723109,35.0852349645,100
+              135.6894124906,35.0852905888,100
+              135.6895770500,35.0853675632,100
+              135.6897290924,35.0855267629,100
+              135.6897947704,35.0856170762,100
+              135.6899229815,35.0856826191,100
+              135.6900334356,35.0857025503,100
+              135.6904343545,35.0856631490,100
+              135.6905455483,35.0856684335,100
+              135.6908001098,35.0857076757,100
+              135.6911410763,35.0857763652,100
+              135.6911579741,35.0858976815,100
+              135.6911412102,35.0860329273,100
+              135.6911095147,35.0860886945,100
+              135.6910518231,35.0861021398,100
+              135.6906703387,35.0860474324,100
+              135.6904809311,35.0860268778,100
+              135.6903182136,35.0860525206,100
+              135.6902090002,35.0860900606,100
+              135.6900736093,35.0861739437,100
+              135.6898982477,35.0863263910,100
+              135.6898678752,35.0864114585,100
+              135.6897990101,35.0865195272,100
+              135.6897426233,35.0865673427,100
+              135.6895313600,35.0865033480,100
+              135.6894865951,35.0865703496,100
+              135.6898446680,35.0866706385,100
+              135.6897495029,35.0868735051,100
+              135.6897254307,35.0868892191,100
+              135.6894241870,35.0868628831,100
+              135.6893675731,35.0870160569,100
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+        <innerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              135.6893823789,35.0849298599,100
+              135.6893883558,35.0850267814,100
+              135.6894672468,35.0850438152,100
+              135.6894949680,35.0849226829,100
+              135.6893823789,35.0849298599,100
+            </coordinates>
+          </LinearRing>
+        </innerBoundaryIs>
+        <innerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              135.6892071210,35.0834481397,100
+              135.6893086916,35.0834600911,100
+              135.6893233533,35.0833485737,100
+              135.6892238287,35.0833399376,100
+              135.6892071210,35.0834481397,100
+            </coordinates>
+          </LinearRing>
+        </innerBoundaryIs>
+      </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name></name>
+      <visibility>1</visibility>
+      <open>0</open>
+      <styleUrl>#AddressShape1068</styleUrl>
+      <LookAt>
+        <heading>0.0</heading>
+        <tilt>0</tilt>
+        <range>5000.0</range>
+        <longitude>135.6894322222</longitude>
+        <latitude>35.0849952778</latitude>
+      </LookAt>
+      <ExtendedData>
+        <SchemaData schemaUrl="#Attr1068">
+          <SimpleData name="KEY_CODE">26101017002</SimpleData>
+          <SimpleData name="PREF">26</SimpleData>
+          <SimpleData name="CITY">101</SimpleData>
+          <SimpleData name="S_AREA">017002</SimpleData>
+          <SimpleData name="PREF_NAME">京都府</SimpleData>
+          <SimpleData name="CITY_NAME">京都市北区</SimpleData>
+          <SimpleData name="S_NAME">中川中川西山</SimpleData>
+          <SimpleData name="KIGO_E">E2</SimpleData>
+          <SimpleData name="HCODE">8101</SimpleData>
+          <SimpleData name="AREA">106.124</SimpleData>
+          <SimpleData name="PERIMETER">42.173</SimpleData>
+          <SimpleData name="R2KAxx">419</SimpleData>
+          <SimpleData name="R2KAxx_ID">418</SimpleData>
+          <SimpleData name="KIHON1">0170</SimpleData>
+          <SimpleData name="DUMMY1">-</SimpleData>
+          <SimpleData name="KIHON2">02</SimpleData>
+          <SimpleData name="KEYCODE1">101017002</SimpleData>
+          <SimpleData name="KEYCODE2">101017002</SimpleData>
+          <SimpleData name="AREA_MAX_F"></SimpleData>
+          <SimpleData name="KIGO_D"></SimpleData>
+          <SimpleData name="N_KEN"></SimpleData>
+          <SimpleData name="N_CITY"></SimpleData>
+          <SimpleData name="KIGO_I"></SimpleData>
+          <SimpleData name="KBSUM">0</SimpleData>
+          <SimpleData name="JINKO">0</SimpleData>
+          <SimpleData name="SETAI">0</SimpleData>
+          <SimpleData name="X_CODE">135.689435</SimpleData>
+          <SimpleData name="Y_CODE">35.084978</SimpleData>
+          <SimpleData name="KCODE1">0170-02</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <MultiGeometry id="ID">
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              135.6894672468,35.0850438152,100
+              135.6893883558,35.0850267814,100
+              135.6893823789,35.0849298599,100
+              135.6894949680,35.0849226829,100
+              135.6894672468,35.0850438152,100
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name></name>
+      <visibility>1</visibility>
+      <open>0</open>
+      <styleUrl>#AddressShape1068</styleUrl>
+      <LookAt>
+        <heading>0.0</heading>
+        <tilt>0</tilt>
+        <range>5000.0</range>
+        <longitude>135.6860230556</longitude>
+        <latitude>35.0856488889</latitude>
+      </LookAt>
+      <ExtendedData>
+        <SchemaData schemaUrl="#Attr1068">
+          <SimpleData name="KEY_CODE">26101017002</SimpleData>
+          <SimpleData name="PREF">26</SimpleData>
+          <SimpleData name="CITY">101</SimpleData>
+          <SimpleData name="S_AREA">017002</SimpleData>
+          <SimpleData name="PREF_NAME">京都府</SimpleData>
+          <SimpleData name="CITY_NAME">京都市北区</SimpleData>
+          <SimpleData name="S_NAME">中川中川西山</SimpleData>
+          <SimpleData name="KIGO_E">E1</SimpleData>
+          <SimpleData name="HCODE">8101</SimpleData>
+          <SimpleData name="AREA">977284.637</SimpleData>
+          <SimpleData name="PERIMETER">4907.009</SimpleData>
+          <SimpleData name="R2KAxx">420</SimpleData>
+          <SimpleData name="R2KAxx_ID">419</SimpleData>
+          <SimpleData name="KIHON1">0170</SimpleData>
+          <SimpleData name="DUMMY1">-</SimpleData>
+          <SimpleData name="KIHON2">02</SimpleData>
+          <SimpleData name="KEYCODE1">101017002</SimpleData>
+          <SimpleData name="KEYCODE2">101017002</SimpleData>
+          <SimpleData name="AREA_MAX_F">M</SimpleData>
+          <SimpleData name="KIGO_D"></SimpleData>
+          <SimpleData name="N_KEN"></SimpleData>
+          <SimpleData name="N_CITY"></SimpleData>
+          <SimpleData name="KIGO_I"></SimpleData>
+          <SimpleData name="KBSUM">3</SimpleData>
+          <SimpleData name="JINKO">1</SimpleData>
+          <SimpleData name="SETAI">1</SimpleData>
+          <SimpleData name="X_CODE">135.683808</SimpleData>
+          <SimpleData name="Y_CODE">35.083189</SimpleData>
+          <SimpleData name="KCODE1">0170-02</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <MultiGeometry id="ID">
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              135.6877733001,35.0866561679,100
+              135.6877236522,35.0867848499,100
+              135.6877921115,35.0868075627,100
+              135.6877230538,35.0869426040,100
+              135.6876340564,35.0869639253,100
+              135.6876110972,35.0871438068,100
+              135.6876288942,35.0873423143,100
+              135.6877068429,35.0876814085,100
+              135.6877688987,35.0878167874,100
+              135.6875185522,35.0882914512,100
+              135.6874394646,35.0886642971,100
+              135.6874645925,35.0890364262,100
+              135.6875740002,35.0894457459,100
+              135.6876566286,35.0896925218,100
+              135.6877881871,35.0899041404,100
+              135.6877605459,35.0900191469,100
+              135.6875661465,35.0903467629,100
+              135.6873449150,35.0905644445,100
+              135.6870499677,35.0908958157,100
+              135.6869631338,35.0911131386,100
+              135.6869207594,35.0914346678,100
+              135.6868908305,35.0915536813,100
+              135.6868036790,35.0917867793,100
+              135.6866887311,35.0919044472,100
+              135.6847174143,35.0921216712,100
+              135.6844726135,35.0918905991,100
+              135.6836634393,35.0907120177,100
+              135.6835565234,35.0900548010,100
+              135.6835616653,35.0898093788,100
+              135.6836148029,35.0894992183,100
+              135.6836635718,35.0887429645,100
+              135.6835680037,35.0879372484,100
+              135.6834102102,35.0872208113,100
+              135.6832583971,35.0867432758,100
+              135.6832212814,35.0862899159,100
+              135.6833932553,35.0858057628,100
+              135.6833540479,35.0857127687,100
+              135.6831674504,35.0855862201,100
+              135.6827822425,35.0853823877,100
+              135.6823954157,35.0851267863,100
+              135.6820743175,35.0848742424,100
+              135.6817532315,35.0844911988,100
+              135.6814706745,35.0842325563,100
+              135.6811016625,35.0840424224,100
+              135.6806887364,35.0838540032,100
+              135.6803407282,35.0835786354,100
+              135.6799924343,35.0833167165,100
+              135.6797131104,35.0831662533,100
+              135.6794276902,35.0829143585,100
+              135.6791235196,35.0825111371,100
+              135.6788215845,35.0820022102,100
+              135.6783104697,35.0815283623,100
+              135.6780491318,35.0814367480,100
+              135.6776222659,35.0813900471,100
+              135.6775030261,35.0810616113,100
+              135.6773535502,35.0807373214,100
+              135.6770434982,35.0804850007,100
+              135.6766140708,35.0801701739,100
+              135.6763181002,35.0799000005,100
+              135.6758806023,35.0794497882,100
+              135.6762846259,35.0792776898,100
+              135.6765508786,35.0791350837,100
+              135.6769896607,35.0788755357,100
+              135.6775365991,35.0786875467,100
+              135.6783969344,35.0784634151,100
+              135.6794685971,35.0781003923,100
+              135.6808407579,35.0776606127,100
+              135.6820997294,35.0772553116,100
+              135.6829504197,35.0768349834,100
+              135.6835030711,35.0763721065,100
+              135.6838411899,35.0759399361,100
+              135.6846064391,35.0763249866,100
+              135.6848771075,35.0764955603,100
+              135.6851689985,35.0768309859,100
+              135.6853203416,35.0773310565,100
+              135.6853697631,35.0778521311,100
+              135.6855741385,35.0783078980,100
+              135.6861000100,35.0787345606,100
+              135.6865132955,35.0790356432,100
+              135.6866493627,35.0792178337,100
+              135.6866558744,35.0795626563,100
+              135.6865273293,35.0798086044,100
+              135.6865435078,35.0800836602,100
+              135.6866501758,35.0803600759,100
+              135.6868461581,35.0806939776,100
+              135.6869977662,35.0809193098,100
+              135.6872716687,35.0810674166,100
+              135.6875946850,35.0812274814,100
+              135.6878085260,35.0814279716,100
+              135.6878302040,35.0815638786,100
+              135.6877923499,35.0816106146,100
+              135.6876698309,35.0817017124,100
+              135.6875682110,35.0818399085,100
+              135.6875021777,35.0819808728,100
+              135.6875326936,35.0820961678,100
+              135.6876803365,35.0822492314,100
+              135.6882338032,35.0825188365,100
+              135.6885094960,35.0826257473,100
+              135.6885434700,35.0827899272,100
+              135.6886321935,35.0830222791,100
+              135.6887560533,35.0831954928,100
+              135.6889382295,35.0833711095,100
+              135.6891878320,35.0834853457,100
+              135.6891703819,35.0836143920,100
+              135.6891161057,35.0836425648,100
+              135.6889987038,35.0836598000,100
+              135.6889680781,35.0838638157,100
+              135.6889578442,35.0841529589,100
+              135.6889195353,35.0844060428,100
+              135.6888667816,35.0846844420,100
+              135.6888772538,35.0849127197,100
+              135.6888584823,35.0850282407,100
+              135.6887749632,35.0852451505,100
+              135.6886708765,35.0854518649,100
+              135.6888779837,35.0855328234,100
+              135.6887534094,35.0856903984,100
+              135.6885787698,35.0858327741,100
+              135.6884536980,35.0859007667,100
+              135.6883609797,35.0859265157,100
+              135.6883087097,35.0859732142,100
+              135.6881824304,35.0862876239,100
+              135.6880943003,35.0864198686,100
+              135.6880365293,35.0864766947,100
+              135.6879733479,35.0864974481,100
+              135.6878031343,35.0864932775,100
+              135.6877733001,35.0866561679,100
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name></name>
+      <visibility>1</visibility>
+      <open>0</open>
+      <styleUrl>#AddressShape1068</styleUrl>
+      <LookAt>
+        <heading>0.0</heading>
+        <tilt>0</tilt>
+        <range>5000.0</range>
+        <longitude>135.6980158333</longitude>
+        <latitude>35.0971094444</latitude>
+      </LookAt>
+      <ExtendedData>
+        <SchemaData schemaUrl="#Attr1068">
+          <SimpleData name="KEY_CODE">26101017003</SimpleData>
+          <SimpleData name="PREF">26</SimpleData>
+          <SimpleData name="CITY">101</SimpleData>
+          <SimpleData name="S_AREA">017003</SimpleData>
+          <SimpleData name="PREF_NAME">京都府</SimpleData>
+          <SimpleData name="CITY_NAME">京都市北区</SimpleData>
+          <SimpleData name="S_NAME">中川杉阪都町</SimpleData>
+          <SimpleData name="KIGO_E"></SimpleData>
+          <SimpleData name="HCODE">8101</SimpleData>
+          <SimpleData name="AREA">20455.274</SimpleData>
+          <SimpleData name="PERIMETER">842.444</SimpleData>
+          <SimpleData name="R2KAxx">421</SimpleData>
+          <SimpleData name="R2KAxx_ID">420</SimpleData>
+          <SimpleData name="KIHON1">0170</SimpleData>
+          <SimpleData name="DUMMY1">-</SimpleData>
+          <SimpleData name="KIHON2">03</SimpleData>
+          <SimpleData name="KEYCODE1">101017003</SimpleData>
+          <SimpleData name="KEYCODE2">101017003</SimpleData>
+          <SimpleData name="AREA_MAX_F">M</SimpleData>
+          <SimpleData name="KIGO_D"></SimpleData>
+          <SimpleData name="N_KEN"></SimpleData>
+          <SimpleData name="N_CITY"></SimpleData>
+          <SimpleData name="KIGO_I"></SimpleData>
+          <SimpleData name="KBSUM">1</SimpleData>
+          <SimpleData name="JINKO">30</SimpleData>
+          <SimpleData name="SETAI">15</SimpleData>
+          <SimpleData name="X_CODE">135.697798</SimpleData>
+          <SimpleData name="Y_CODE">35.097052</SimpleData>
+          <SimpleData name="KCODE1">0170-03</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <MultiGeometry id="ID">
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              135.6987684602,35.0973636343,100
+              135.6986911086,35.0974497122,100
+              135.6985643113,35.0975363713,100
+              135.6984546244,35.0975775785,100
+              135.6983385052,35.0975849662,100
+              135.6982146931,35.0975515577,100
+              135.6979303987,35.0973018275,100
+              135.6978803266,35.0972974771,100
+              135.6977219540,35.0974357488,100
+              135.6974822819,35.0975445201,100
+              135.6973686172,35.0976245197,100
+              135.6971264918,35.0977123681,100
+              135.6965692950,35.0978985166,100
+              135.6964365809,35.0979147344,100
+              135.6963799163,35.0978916347,100
+              135.6963125524,35.0977945617,100
+              135.6961985769,35.0975911005,100
+              135.6961226039,35.0975226687,100
+              135.6960500558,35.0975073456,100
+              135.6959558069,35.0975211239,100
+              135.6961752264,35.0974392773,100
+              135.6965699616,35.0973366003,100
+              135.6967632055,35.0973119414,100
+              135.6969497396,35.0972759981,100
+              135.6972079039,35.0972722772,100
+              135.6973177864,35.0971657170,100
+              135.6973891480,35.0971184995,100
+              135.6976122889,35.0968083430,100
+              135.6977904748,35.0967289265,100
+              135.6979120645,35.0966430298,100
+              135.6979045858,35.0965261761,100
+              135.6979680476,35.0964420365,100
+              135.6979841669,35.0963512282,100
+              135.6980871587,35.0962541585,100
+              135.6981740793,35.0962284587,100
+              135.6983166718,35.0960925419,100
+              135.6986847897,35.0959019722,100
+              135.6988597243,35.0960853710,100
+              135.6989105148,35.0962391634,100
+              135.6986203525,35.0965307049,100
+              135.6986933907,35.0966638484,100
+              135.6987219836,35.0968366014,100
+              135.6987084561,35.0969746003,100
+              135.6986014217,35.0971759600,100
+              135.6986302778,35.0972760344,100
+              135.6987684602,35.0973636343,100
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name></name>
+      <visibility>1</visibility>
+      <open>0</open>
+      <styleUrl>#AddressShape1068</styleUrl>
+      <LookAt>
+        <heading>0.0</heading>
+        <tilt>0</tilt>
+        <range>5000.0</range>
+        <longitude>135.7030711111</longitude>
+        <latitude>35.0921108333</latitude>
+      </LookAt>
+      <ExtendedData>
+        <SchemaData schemaUrl="#Attr1068">
+          <SimpleData name="KEY_CODE">26101017004</SimpleData>
+          <SimpleData name="PREF">26</SimpleData>
+          <SimpleData name="CITY">101</SimpleData>
+          <SimpleData name="S_AREA">017004</SimpleData>
+          <SimpleData name="PREF_NAME">京都府</SimpleData>
+          <SimpleData name="CITY_NAME">京都市北区</SimpleData>
+          <SimpleData name="S_NAME">中川杉阪道風町</SimpleData>
+          <SimpleData name="KIGO_E"></SimpleData>
+          <SimpleData name="HCODE">8101</SimpleData>
+          <SimpleData name="AREA">67661.592</SimpleData>
+          <SimpleData name="PERIMETER">2491.679</SimpleData>
+          <SimpleData name="R2KAxx">422</SimpleData>
+          <SimpleData name="R2KAxx_ID">421</SimpleData>
+          <SimpleData name="KIHON1">0170</SimpleData>
+          <SimpleData name="DUMMY1">-</SimpleData>
+          <SimpleData name="KIHON2">04</SimpleData>
+          <SimpleData name="KEYCODE1">101017004</SimpleData>
+          <SimpleData name="KEYCODE2">101017004</SimpleData>
+          <SimpleData name="AREA_MAX_F">M</SimpleData>
+          <SimpleData name="KIGO_D"></SimpleData>
+          <SimpleData name="N_KEN"></SimpleData>
+          <SimpleData name="N_CITY"></SimpleData>
+          <SimpleData name="KIGO_I"></SimpleData>
+          <SimpleData name="KBSUM">1</SimpleData>
+          <SimpleData name="JINKO">18</SimpleData>
+          <SimpleData name="SETAI">9</SimpleData>
+          <SimpleData name="X_CODE">135.703249</SimpleData>
+          <SimpleData name="Y_CODE">35.091677</SimpleData>
+          <SimpleData name="KCODE1">0170-04</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <MultiGeometry id="ID">
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              135.7071161674,35.0881003149,100
+              135.7071531726,35.0881874509,100
+              135.7071665474,35.0883243207,100
+              135.7071104806,35.0884838407,100
+              135.7069436340,35.0885747079,100
+              135.7068322070,35.0886884564,100
+              135.7066095539,35.0888590513,100
+              135.7063585520,35.0892006403,100
+              135.7062471641,35.0893030506,100
+              135.7060106482,35.0894735400,100
+              135.7056627203,35.0897464389,100
+              135.7055377554,35.0897689525,100
+              135.7052738417,35.0898367635,100
+              135.7049545683,35.0898588027,100
+              135.7048433798,35.0899042383,100
+              135.7046347226,35.0900405660,100
+              135.7045089400,35.0902911168,100
+              135.7044725264,35.0905237859,100
+              135.7045252687,35.0907325867,100
+              135.7044776314,35.0909587497,100
+              135.7044101311,35.0910788016,100
+              135.7040946174,35.0913171274,100
+              135.7039146726,35.0914795123,100
+              135.7037591367,35.0916628734,100
+              135.7036221476,35.0919486083,100
+              135.7035523928,35.0921350673,100
+              135.7035558771,35.0922862098,100
+              135.7036171023,35.0923574901,100
+              135.7037264418,35.0924164227,100
+              135.7036734500,35.0925816540,100
+              135.7033428921,35.0925570406,100
+              135.7031188001,35.0925802954,100
+              135.7028873049,35.0926428993,100
+              135.7024571991,35.0929804525,100
+              135.7022727126,35.0932238858,100
+              135.7019802146,35.0936393858,100
+              135.7017562786,35.0939084965,100
+              135.7016202613,35.0940171116,100
+              135.7012654817,35.0942138533,100
+              135.7010955603,35.0943435119,100
+              135.7006492902,35.0946560897,100
+              135.7004114167,35.0947851571,100
+              135.7000920736,35.0948964861,100
+              135.6998631150,35.0949247233,100
+              135.6997739943,35.0949137276,100
+              135.6996731466,35.0948580535,100
+              135.6993600897,35.0946554347,100
+              135.6991697910,35.0944095267,100
+              135.6990207203,35.0941611847,100
+              135.6989419584,35.0941474671,100
+              135.6990225344,35.0941278774,100
+              135.6991830131,35.0941914485,100
+              135.6993259208,35.0942853295,100
+              135.6994713032,35.0943471020,100
+              135.6995910588,35.0943752168,100
+              135.6997601624,35.0943588743,100
+              135.6999101677,35.0942807907,100
+              135.7001392494,35.0941421246,100
+              135.7003770526,35.0939667881,100
+              135.7008400130,35.0937417922,100
+              135.7010360250,35.0936117765,100
+              135.7010716699,35.0935117881,100
+              135.7011728605,35.0933367465,100
+              135.7012232607,35.0933147575,100
+              135.7013999664,35.0933456878,100
+              135.7014674709,35.0933802222,100
+              135.7014938937,35.0933539474,100
+              135.7013929975,35.0931996768,100
+              135.7013731424,35.0930923680,100
+              135.7014124840,35.0929235832,100
+              135.7016101066,35.0926204624,100
+              135.7016749728,35.0925432936,100
+              135.7019607202,35.0923534238,100
+              135.7020628781,35.0922826151,100
+              135.7022087346,35.0922067029,100
+              135.7024442007,35.0921537579,100
+              135.7028274821,35.0920339884,100
+              135.7030384364,35.0920179560,100
+              135.7030873751,35.0920026532,100
+              135.7031004633,35.0918956375,100
+              135.7031883321,35.0915869633,100
+              135.7033062011,35.0914476682,100
+              135.7034034342,35.0913640291,100
+              135.7035389588,35.0912892869,100
+              135.7036810225,35.0911890659,100
+              135.7038422721,35.0909888167,100
+              135.7039295991,35.0909253652,100
+              135.7040830755,35.0908439062,100
+              135.7041823786,35.0907083676,100
+              135.7042137298,35.0906213971,100
+              135.7042178345,35.0905220365,100
+              135.7042039540,35.0901990989,100
+              135.7042465152,35.0899367949,100
+              135.7043305340,35.0897317793,100
+              135.7045948156,35.0895612896,100
+              135.7050677105,35.0892659514,100
+              135.7053179860,35.0891296538,100
+              135.7054016959,35.0890043583,100
+              135.7054301088,35.0888218834,100
+              135.7054866254,35.0885369368,100
+              135.7055288778,35.0883660456,100
+              135.7056948718,35.0885146264,100
+              135.7058888708,35.0885949619,100
+              135.7060692744,35.0885954010,100
+              135.7061388178,35.0885499342,100
+              135.7061670664,35.0884130949,100
+              135.7062787367,35.0882308930,100
+              135.7065846897,35.0880492342,100
+              135.7067513738,35.0880039321,100
+              135.7068761144,35.0880499419,100
+              135.7068903776,35.0879358157,100
+              135.7070293218,35.0878905169,100
+              135.7071161674,35.0881003149,100
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name></name>
+      <visibility>1</visibility>
+      <open>0</open>
+      <styleUrl>#AddressShape1068</styleUrl>
+      <LookAt>
+        <heading>0.0</heading>
+        <tilt>0</tilt>
+        <range>5000.0</range>
+        <longitude>135.7012100000</longitude>
+        <latitude>35.1224516667</latitude>
+      </LookAt>
+      <ExtendedData>
+        <SchemaData schemaUrl="#Attr1068">
+          <SimpleData name="KEY_CODE">26101017005</SimpleData>
+          <SimpleData name="PREF">26</SimpleData>
+          <SimpleData name="CITY">101</SimpleData>
+          <SimpleData name="S_AREA">017005</SimpleData>
+          <SimpleData name="PREF_NAME">京都府</SimpleData>
+          <SimpleData name="CITY_NAME">京都市北区</SimpleData>
+          <SimpleData name="S_NAME">中川真弓八幡町</SimpleData>
+          <SimpleData name="KIGO_E"></SimpleData>
+          <SimpleData name="HCODE">8101</SimpleData>
+          <SimpleData name="AREA">173891.123</SimpleData>
+          <SimpleData name="PERIMETER">5008.57</SimpleData>
+          <SimpleData name="R2KAxx">423</SimpleData>
+          <SimpleData name="R2KAxx_ID">422</SimpleData>
+          <SimpleData name="KIHON1">0170</SimpleData>
+          <SimpleData name="DUMMY1">-</SimpleData>
+          <SimpleData name="KIHON2">05</SimpleData>
+          <SimpleData name="KEYCODE1">101017005</SimpleData>
+          <SimpleData name="KEYCODE2">101017005</SimpleData>
+          <SimpleData name="AREA_MAX_F">M</SimpleData>
+          <SimpleData name="KIGO_D"></SimpleData>
+          <SimpleData name="N_KEN"></SimpleData>
+          <SimpleData name="N_CITY"></SimpleData>
+          <SimpleData name="KIGO_I"></SimpleData>
+          <SimpleData name="KBSUM">1</SimpleData>
+          <SimpleData name="JINKO">25</SimpleData>
+          <SimpleData name="SETAI">13</SimpleData>
+          <SimpleData name="X_CODE">135.702322</SimpleData>
+          <SimpleData name="Y_CODE">35.120706</SimpleData>
+          <SimpleData name="KCODE1">0170-05</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <MultiGeometry id="ID">
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              135.6957906349,35.1289368921,100
+              135.6957477442,35.1288867086,100
+              135.6957517117,35.1288281923,100
+              135.6958415186,35.1287326342,100
+              135.6960098960,35.1286877008,100
+              135.6962192860,35.1286501251,100
+              135.6963519529,35.1286069330,100
+              135.6964065997,35.1284860721,100
+              135.6964634375,35.1283981778,100
+              135.6964860054,35.1283633014,100
+              135.6967849057,35.1282458704,100
+              135.6971565335,35.1280619228,100
+              135.6974386402,35.1278271002,100
+              135.6980749441,35.1273224166,100
+              135.6980883415,35.1272054648,100
+              135.6981245916,35.1270460302,100
+              135.6983463561,35.1268081008,100
+              135.6986850272,35.1264929851,100
+              135.6991030070,35.1261902490,100
+              135.6993421306,35.1259097516,100
+              135.6994420022,35.1255934861,100
+              135.6995077317,35.1252024111,100
+              135.6995699998,35.1245815166,100
+              135.6997440404,35.1239959002,100
+              135.6997352075,35.1238922062,100
+              135.6996254168,35.1237599504,100
+              135.6994120909,35.1237231537,100
+              135.6992245432,35.1236348656,100
+              135.6991770552,35.1235417813,100
+              135.6992396084,35.1234367840,100
+              135.6993975019,35.1233669555,100
+              135.6996914284,35.1233553541,100
+              135.6999444259,35.1233318901,100
+              135.7001411403,35.1233752656,100
+              135.7003602919,35.1229975985,100
+              135.7007256523,35.1224508381,100
+              135.7009319198,35.1220324323,100
+              135.7009354089,35.1218635516,100
+              135.7008598353,35.1216686987,100
+              135.7006378634,35.1215191245,100
+              135.7004640336,35.1214310112,100
+              135.7004310846,35.1212998615,100
+              135.7005696709,35.1212342811,100
+              135.7010256379,35.1212159647,100
+              135.7015435032,35.1211242009,100
+              135.7016642200,35.1209929359,100
+              135.7020416893,35.1205229748,100
+              135.7022179012,35.1203632513,100
+              135.7024089310,35.1202825859,100
+              135.7025511404,35.1201741924,100
+              135.7026302870,35.1199297872,100
+              135.7026794220,35.1196758801,100
+              135.7025992910,35.1194359547,100
+              135.7025640104,35.1192845235,100
+              135.7026079330,35.1191499774,100
+              135.7026961171,35.1190002573,100
+              135.7029113181,35.1188118332,100
+              135.7031525140,35.1186936151,100
+              135.7032421997,35.1186025629,100
+              135.7033028826,35.1184546765,100
+              135.7035076283,35.1182413654,100
+              135.7037717227,35.1178103006,100
+              135.7038695620,35.1175908822,100
+              135.7045212652,35.1168612411,100
+              135.7047093614,35.1167895127,100
+              135.7048371462,35.1167147492,100
+              135.7049263973,35.1165110134,100
+              135.7049782723,35.1161242915,100
+              135.7050548736,35.1158685500,100
+              135.7052158096,35.1156500578,100
+              135.7056412571,35.1155118595,100
+              135.7059058792,35.1154548218,100
+              135.7061681046,35.1152467150,100
+              135.7064037212,35.1151329138,100
+              135.7067172452,35.1149661999,100
+              135.7068495627,35.1148035538,100
+              135.7068069093,35.1146092169,100
+              135.7065428035,35.1143734967,100
+              135.7059666344,35.1141017381,100
+              135.7050005025,35.1135766233,100
+              135.7048499703,35.1134235742,100
+              135.7047960672,35.1132425898,100
+              135.7047894074,35.1130329865,100
+              135.7048374665,35.1128309109,100
+              135.7048700552,35.1125813308,100
+              135.7049131754,35.1123521292,100
+              135.7050232834,35.1123357053,100
+              135.7051589200,35.1124119544,100
+              135.7054567358,35.1126076858,100
+              135.7061821493,35.1132284167,100
+              135.7067527371,35.1136397446,100
+              135.7073122887,35.1140531572,100
+              135.7074456498,35.1142398249,100
+              135.7075020386,35.1144343361,100
+              135.7076406923,35.1147652490,100
+              135.7075923860,35.1148456294,100
+              135.7074427958,35.1149133712,100
+              135.7073829222,35.1150228793,100
+              135.7072388557,35.1152235975,100
+              135.7070275750,35.1154887343,100
+              135.7068378235,35.1156414521,100
+              135.7066826867,35.1157136153,100
+              135.7064364669,35.1156763280,100
+              135.7061980596,35.1156594122,100
+              135.7058877210,35.1158037381,100
+              135.7057475877,35.1159459401,100
+              135.7056403827,35.1162214668,100
+              135.7056181023,35.1166379816,100
+              135.7055469653,35.1168937356,100
+              135.7053064116,35.1171156270,100
+              135.7050325892,35.1173527888,100
+              135.7047918079,35.1175836930,100
+              135.7045348030,35.1178030767,100
+              135.7044128202,35.1179973663,100
+              135.7042354364,35.1183484990,100
+              135.7039121428,35.1188553387,100
+              135.7035615663,35.1192198502,100
+              135.7035037787,35.1193609130,100
+              135.7034836873,35.1195363641,100
+              135.7034837934,35.1197977140,100
+              135.7033510865,35.1201112159,100
+              135.7031403380,35.1204822121,100
+              135.7029877679,35.1206940400,100
+              135.7028857338,35.1208503535,100
+              135.7028899795,35.1210441133,100
+              135.7027097365,35.1211339621,100
+              135.7025662659,35.1211702339,100
+              135.7024354941,35.1212562595,100
+              135.7022888214,35.1214478895,100
+              135.7021570320,35.1215834240,100
+              135.7020060934,35.1217165171,100
+              135.7017529071,35.1222806674,100
+              135.7016768644,35.1225071217,100
+              135.7016818090,35.1226671486,100
+              135.7016193391,35.1227676382,100
+              135.7014331364,35.1228798685,100
+              135.7013176977,35.1230201621,100
+              135.7012549129,35.1231364281,100
+              135.7012399476,35.1235958003,100
+              135.7011300500,35.1238668952,100
+              135.7008405651,35.1243268631,100
+              135.7008721093,35.1246607755,100
+              135.7006046645,35.1251165728,100
+              135.7004871867,35.1253559555,100
+              135.7004981187,35.1256242476,100
+              135.7004397258,35.1257923604,100
+              135.7002677309,35.1260130171,100
+              135.6999549995,35.1262698827,100
+              135.6997671963,35.1264587371,100
+              135.6996972798,35.1266537254,100
+              135.6996529065,35.1268085617,100
+              135.6992722031,35.1270330032,100
+              135.6989931527,35.1271214121,100
+              135.6985672317,35.1274082832,100
+              135.6982666626,35.1277396925,100
+              135.6973943627,35.1284005028,100
+              135.6971398317,35.1286023609,100
+              135.6968109915,35.1287080965,100
+              135.6967063988,35.1287224129,100
+              135.6966348043,35.1288655571,100
+              135.6965894884,35.1290653938,100
+              135.6965381657,35.1291570347,100
+              135.6964193365,35.1291958944,100
+              135.6963408677,35.1291407625,100
+              135.6962934305,35.1290454223,100
+              135.6961580405,35.1289556356,100
+              135.6959909896,35.1289374670,100
+              135.6957906349,35.1289368921,100
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name></name>
+      <visibility>1</visibility>
+      <open>0</open>
+      <styleUrl>#AddressShape1068</styleUrl>
+      <LookAt>
+        <heading>0.0</heading>
+        <tilt>0</tilt>
+        <range>5000.0</range>
+        <longitude>135.6892636111</longitude>
+        <latitude>35.0834119444</latitude>
+      </LookAt>
+      <ExtendedData>
+        <SchemaData schemaUrl="#Attr1068">
+          <SimpleData name="KEY_CODE">26101017006</SimpleData>
+          <SimpleData name="PREF">26</SimpleData>
+          <SimpleData name="CITY">101</SimpleData>
+          <SimpleData name="S_AREA">017006</SimpleData>
+          <SimpleData name="PREF_NAME">京都府</SimpleData>
+          <SimpleData name="CITY_NAME">京都市北区</SimpleData>
+          <SimpleData name="S_NAME">中川中川東山</SimpleData>
+          <SimpleData name="KIGO_E">E2</SimpleData>
+          <SimpleData name="HCODE">8101</SimpleData>
+          <SimpleData name="AREA">113.366</SimpleData>
+          <SimpleData name="PERIMETER">43.024</SimpleData>
+          <SimpleData name="R2KAxx">424</SimpleData>
+          <SimpleData name="R2KAxx_ID">423</SimpleData>
+          <SimpleData name="KIHON1">0170</SimpleData>
+          <SimpleData name="DUMMY1">-</SimpleData>
+          <SimpleData name="KIHON2">06</SimpleData>
+          <SimpleData name="KEYCODE1">101017006</SimpleData>
+          <SimpleData name="KEYCODE2">101017006</SimpleData>
+          <SimpleData name="AREA_MAX_F"></SimpleData>
+          <SimpleData name="KIGO_D"></SimpleData>
+          <SimpleData name="N_KEN"></SimpleData>
+          <SimpleData name="N_CITY"></SimpleData>
+          <SimpleData name="KIGO_I"></SimpleData>
+          <SimpleData name="KBSUM">0</SimpleData>
+          <SimpleData name="JINKO">0</SimpleData>
+          <SimpleData name="SETAI">0</SimpleData>
+          <SimpleData name="X_CODE">135.689266</SimpleData>
+          <SimpleData name="Y_CODE">35.083399</SimpleData>
+          <SimpleData name="KCODE1">0170-06</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <MultiGeometry id="ID">
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              135.6893233533,35.0833485737,100
+              135.6893086916,35.0834600911,100
+              135.6892071210,35.0834481397,100
+              135.6892238287,35.0833399376,100
+              135.6893233533,35.0833485737,100
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name></name>
+      <visibility>1</visibility>
+      <open>0</open>
+      <styleUrl>#AddressShape1068</styleUrl>
+      <LookAt>
+        <heading>0.0</heading>
+        <tilt>0</tilt>
+        <range>5000.0</range>
+        <longitude>135.6908363889</longitude>
+        <latitude>35.0894766667</latitude>
+      </LookAt>
+      <ExtendedData>
+        <SchemaData schemaUrl="#Attr1068">
+          <SimpleData name="KEY_CODE">26101017006</SimpleData>
+          <SimpleData name="PREF">26</SimpleData>
+          <SimpleData name="CITY">101</SimpleData>
+          <SimpleData name="S_AREA">017006</SimpleData>
+          <SimpleData name="PREF_NAME">京都府</SimpleData>
+          <SimpleData name="CITY_NAME">京都市北区</SimpleData>
+          <SimpleData name="S_NAME">中川中川東山</SimpleData>
+          <SimpleData name="KIGO_E">E1</SimpleData>
+          <SimpleData name="HCODE">8101</SimpleData>
+          <SimpleData name="AREA">831535.793</SimpleData>
+          <SimpleData name="PERIMETER">6420.265</SimpleData>
+          <SimpleData name="R2KAxx">425</SimpleData>
+          <SimpleData name="R2KAxx_ID">424</SimpleData>
+          <SimpleData name="KIHON1">0170</SimpleData>
+          <SimpleData name="DUMMY1">-</SimpleData>
+          <SimpleData name="KIHON2">06</SimpleData>
+          <SimpleData name="KEYCODE1">101017006</SimpleData>
+          <SimpleData name="KEYCODE2">101017006</SimpleData>
+          <SimpleData name="AREA_MAX_F">M</SimpleData>
+          <SimpleData name="KIGO_D"></SimpleData>
+          <SimpleData name="N_KEN"></SimpleData>
+          <SimpleData name="N_CITY"></SimpleData>
+          <SimpleData name="KIGO_I"></SimpleData>
+          <SimpleData name="KBSUM">2</SimpleData>
+          <SimpleData name="JINKO">0</SimpleData>
+          <SimpleData name="SETAI">0</SimpleData>
+          <SimpleData name="X_CODE">135.69181</SimpleData>
+          <SimpleData name="Y_CODE">35.087355</SimpleData>
+          <SimpleData name="KCODE1">0170-06</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <MultiGeometry id="ID">
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              135.6933837175,35.0935761027,100
+              135.6931131630,35.0937347229,100
+              135.6929905252,35.0938197700,100
+              135.6928513657,35.0939575944,100
+              135.6927611275,35.0941833642,100
+              135.6927010275,35.0944156197,100
+              135.6926433562,35.0947718323,100
+              135.6925843029,35.0950283138,100
+              135.6924813294,35.0954359542,100
+              135.6924300219,35.0956778748,100
+              135.6920010882,35.0964329393,100
+              135.6917042139,35.0969654439,100
+              135.6915840151,35.0969180938,100
+              135.6915181087,35.0968684173,100
+              135.6913590910,35.0964937738,100
+              135.6909821533,35.0957832106,100
+              135.6908343815,35.0956448005,100
+              135.6906548942,35.0955150414,100
+              135.6904086787,35.0953960984,100
+              135.6901955644,35.0953161846,100
+              135.6898463714,35.0951972593,100
+              135.6895148953,35.0950384460,100
+              135.6893064237,35.0948695246,100
+              135.6890979893,35.0946465834,100
+              135.6889416191,35.0944330707,100
+              135.6885959932,35.0937466512,100
+              135.6885473103,35.0935911645,100
+              135.6885499955,35.0934931377,100
+              135.6885978317,35.0934079036,100
+              135.6886464126,35.0933695051,100
+              135.6887293779,35.0933759158,100
+              135.6888556536,35.0934802607,100
+              135.6890883846,35.0934290240,100
+              135.6896124564,35.0933557852,100
+              135.6897829864,35.0932847389,100
+              135.6898623764,35.0932511373,100
+              135.6899795567,35.0931655167,100
+              135.6900789580,35.0930734417,100
+              135.6901461224,35.0929297324,100
+              135.6901274701,35.0927858026,100
+              135.6900456688,35.0926920668,100
+              135.6899119512,35.0926298908,100
+              135.6897143318,35.0926245954,100
+              135.6894569294,35.0925725252,100
+              135.6893024474,35.0924723348,100
+              135.6891218964,35.0923211583,100
+              135.6889054841,35.0921815809,100
+              135.6887081643,35.0921030416,100
+              135.6882425410,35.0919666962,100
+              135.6879321832,35.0918700469,100
+              135.6878544895,35.0918298445,100
+              135.6878254470,35.0916926497,100
+              135.6877796005,35.0914284320,100
+              135.6877844279,35.0913247765,100
+              135.6879027422,35.0912052850,100
+              135.6880391703,35.0911164761,100
+              135.6881155705,35.0911025175,100
+              135.6882592366,35.0910368974,100
+              135.6883406746,35.0909536513,100
+              135.6885109325,35.0906994263,100
+              135.6885283858,35.0906268614,100
+              135.6885047080,35.0905494716,100
+              135.6884583268,35.0904825181,100
+              135.6885046848,35.0902329044,100
+              135.6884604732,35.0900568646,100
+              135.6883825830,35.0898933451,100
+              135.6882504497,35.0894201611,100
+              135.6882738817,35.0893756413,100
+              135.6884786336,35.0892716551,100
+              135.6885357151,35.0892222214,100
+              135.6885495744,35.0891652813,100
+              135.6885245185,35.0890051372,100
+              135.6885659616,35.0888879833,100
+              135.6886286664,35.0887674332,100
+              135.6886784013,35.0886272011,100
+              135.6888030536,35.0884278611,100
+              135.6889492440,35.0881123028,100
+              135.6890712778,35.0878628824,100
+              135.6891135896,35.0876571338,100
+              135.6892341139,35.0874725029,100
+              135.6893203266,35.0872809514,100
+              135.6893675731,35.0870160569,100
+              135.6894241870,35.0868628831,100
+              135.6897254307,35.0868892191,100
+              135.6897495029,35.0868735051,100
+              135.6898446680,35.0866706385,100
+              135.6894865951,35.0865703496,100
+              135.6895313600,35.0865033480,100
+              135.6897426233,35.0865673427,100
+              135.6897990101,35.0865195272,100
+              135.6898678752,35.0864114585,100
+              135.6898982477,35.0863263910,100
+              135.6900736093,35.0861739437,100
+              135.6902090002,35.0860900606,100
+              135.6903182136,35.0860525206,100
+              135.6904809311,35.0860268778,100
+              135.6906703387,35.0860474324,100
+              135.6910518231,35.0861021398,100
+              135.6911095147,35.0860886945,100
+              135.6911412102,35.0860329273,100
+              135.6911579741,35.0858976815,100
+              135.6911410763,35.0857763652,100
+              135.6908001098,35.0857076757,100
+              135.6905455483,35.0856684335,100
+              135.6904343545,35.0856631490,100
+              135.6900334356,35.0857025503,100
+              135.6899229815,35.0856826191,100
+              135.6897947704,35.0856170762,100
+              135.6897290924,35.0855267629,100
+              135.6895770500,35.0853675632,100
+              135.6894124906,35.0852905888,100
+              135.6894723109,35.0852349645,100
+              135.6897688530,35.0852286107,100
+              135.6898724618,35.0852400734,100
+              135.6900809912,35.0853018060,100
+              135.6902072807,35.0853025512,100
+              135.6903041730,35.0852486415,100
+              135.6905002961,35.0850138478,100
+              135.6905191213,35.0848774805,100
+              135.6904912363,35.0847618401,100
+              135.6904207927,35.0846456686,100
+              135.6903352196,35.0845428394,100
+              135.6904445408,35.0844529031,100
+              135.6905501284,35.0845077526,100
+              135.6906035142,35.0845687370,100
+              135.6905805040,35.0847479127,100
+              135.6906503965,35.0847992907,100
+              135.6908660266,35.0847432876,100
+              135.6908777723,35.0847072594,100
+              135.6908412889,35.0844449700,100
+              135.6906176957,35.0843679877,100
+              135.6906027292,35.0843037914,100
+              135.6906616047,35.0840535766,100
+              135.6904338261,35.0840194025,100
+              135.6904099123,35.0839646908,100
+              135.6904294119,35.0838310718,100
+              135.6904795444,35.0838170440,100
+              135.6904770260,35.0837228779,100
+              135.6904015556,35.0837025435,100
+              135.6903718587,35.0834645683,100
+              135.6902479364,35.0830156383,100
+              135.6898417640,35.0829338922,100
+              135.6898076596,35.0828380255,100
+              135.6897364786,35.0827420641,100
+              135.6896233543,35.0826816315,100
+              135.6892886284,35.0825858402,100
+              135.6891609685,35.0825800202,100
+              135.6888424010,35.0826189242,100
+              135.6885094960,35.0826257473,100
+              135.6882338032,35.0825188365,100
+              135.6876803365,35.0822492314,100
+              135.6875326936,35.0820961678,100
+              135.6875021777,35.0819808728,100
+              135.6875682110,35.0818399085,100
+              135.6876698309,35.0817017124,100
+              135.6877923499,35.0816106146,100
+              135.6878302040,35.0815638786,100
+              135.6881408343,35.0817029937,100
+              135.6882101151,35.0817172568,100
+              135.6882788352,35.0816812343,100
+              135.6883737803,35.0815748530,100
+              135.6884427013,35.0814515031,100
+              135.6888938601,35.0807205099,100
+              135.6890266782,35.0805555606,100
+              135.6892162447,35.0804961128,100
+              135.6893988183,35.0805076368,100
+              135.6895437316,35.0804638507,100
+              135.6897656412,35.0803700463,100
+              135.6899539221,35.0802762271,100
+              135.6901003895,35.0801490587,100
+              135.6902029127,35.0800312860,100
+              135.6903363271,35.0799120432,100
+              135.6904142500,35.0797514584,100
+              135.6905547023,35.0795544118,100
+              135.6906429376,35.0793735715,100
+              135.6906798572,35.0791290044,100
+              135.6907604907,35.0789763145,100
+              135.6910202860,35.0788188688,100
+              135.6913568286,35.0784073084,100
+              135.6913600714,35.0782441397,100
+              135.6920268114,35.0786385987,100
+              135.6924817069,35.0789639226,100
+              135.6926923395,35.0793146155,100
+              135.6927289249,35.0794812656,100
+              135.6926889722,35.0797134308,100
+              135.6927038814,35.0799319302,100
+              135.6928728408,35.0801949066,100
+              135.6932062126,35.0803944217,100
+              135.6934684440,35.0806369982,100
+              135.6936183217,35.0809293643,100
+              135.6937132804,35.0812219427,100
+              135.6938825241,35.0815367524,100
+              135.6940208435,35.0817233786,100
+              135.6941314789,35.0817916193,100
+              135.6935434024,35.0828287116,100
+              135.6937063588,35.0829971599,100
+              135.6942188115,35.0832951579,100
+              135.6945158088,35.0833664026,100
+              135.6947197701,35.0834987538,100
+              135.6948523192,35.0836312074,100
+              135.6950392497,35.0836599887,100
+              135.6953002044,35.0836659960,100
+              135.6956167514,35.0837979242,100
+              135.6965812108,35.0843830471,100
+              135.6970712067,35.0845889310,100
+              135.6970718409,35.0852106558,100
+              135.6970216864,35.0855870298,100
+              135.6969019660,35.0857923757,100
+              135.6965542842,35.0860052508,100
+              135.6958905380,35.0861783860,100
+              135.6962465450,35.0864926751,100
+              135.6964178556,35.0866814250,100
+              135.6964021839,35.0868302686,100
+              135.6962622630,35.0868599195,100
+              135.6957242184,35.0869132923,100
+              135.6954192798,35.0869006951,100
+              135.6952686094,35.0869755330,100
+              135.6950036095,35.0872374883,100
+              135.6949003563,35.0874473821,100
+              135.6947435334,35.0873959979,100
+              135.6945669681,35.0872501220,100
+              135.6944431350,35.0872098781,100
+              135.6942871361,35.0873117451,100
+              135.6940220403,35.0875580626,100
+              135.6938150519,35.0873740080,100
+              135.6934978097,35.0871157968,100
+              135.6930159193,35.0874010739,100
+              135.6932841819,35.0877426885,100
+              135.6933487696,35.0880061070,100
+              135.6932849000,35.0883892083,100
+              135.6933226156,35.0892767509,100
+              135.6934255511,35.0895220258,100
+              135.6937067968,35.0897216922,100
+              135.6939521345,35.0898831659,100
+              135.6941425430,35.0900516142,100
+              135.6941929295,35.0902294285,100
+              135.6940368392,35.0908268871,100
+              135.6938475521,35.0913815824,100
+              135.6938488536,35.0916249099,100
+              135.6937755095,35.0917737481,100
+              135.6937298885,35.0919788562,100
+              135.6939858260,35.0920683102,100
+              135.6945524188,35.0922108048,100
+              135.6946483326,35.0922259764,100
+              135.6945556654,35.0923349747,100
+              135.6945153002,35.0923824820,100
+              135.6941811602,35.0928787104,100
+              135.6939584214,35.0931589393,100
+              135.6938001486,35.0933389022,100
+              135.6936727199,35.0934222471,100
+              135.6933837175,35.0935761027,100
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name></name>
+      <visibility>1</visibility>
+      <open>0</open>
+      <styleUrl>#AddressShape1068</styleUrl>
+      <LookAt>
+        <heading>0.0</heading>
+        <tilt>0</tilt>
+        <range>5000.0</range>
+        <longitude>135.6874875000</longitude>
+        <latitude>35.0963044444</latitude>
+      </LookAt>
+      <ExtendedData>
+        <SchemaData schemaUrl="#Attr1068">
+          <SimpleData name="KEY_CODE">26101017007</SimpleData>
+          <SimpleData name="PREF">26</SimpleData>
+          <SimpleData name="CITY">101</SimpleData>
+          <SimpleData name="S_AREA">017007</SimpleData>
+          <SimpleData name="PREF_NAME">京都府</SimpleData>
+          <SimpleData name="CITY_NAME">京都市北区</SimpleData>
+          <SimpleData name="S_NAME">中川中川中山</SimpleData>
+          <SimpleData name="KIGO_E"></SimpleData>
+          <SimpleData name="HCODE">8101</SimpleData>
+          <SimpleData name="AREA">585231.463</SimpleData>
+          <SimpleData name="PERIMETER">3914.288</SimpleData>
+          <SimpleData name="R2KAxx">426</SimpleData>
+          <SimpleData name="R2KAxx_ID">425</SimpleData>
+          <SimpleData name="KIHON1">0170</SimpleData>
+          <SimpleData name="DUMMY1">-</SimpleData>
+          <SimpleData name="KIHON2">07</SimpleData>
+          <SimpleData name="KEYCODE1">101017007</SimpleData>
+          <SimpleData name="KEYCODE2">101017007</SimpleData>
+          <SimpleData name="AREA_MAX_F">M</SimpleData>
+          <SimpleData name="KIGO_D"></SimpleData>
+          <SimpleData name="N_KEN"></SimpleData>
+          <SimpleData name="N_CITY"></SimpleData>
+          <SimpleData name="KIGO_I"></SimpleData>
+          <SimpleData name="KBSUM">1</SimpleData>
+          <SimpleData name="JINKO">0</SimpleData>
+          <SimpleData name="SETAI">0</SimpleData>
+          <SimpleData name="X_CODE">135.685737</SimpleData>
+          <SimpleData name="Y_CODE">35.095069</SimpleData>
+          <SimpleData name="KCODE1">0170-07</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <MultiGeometry id="ID">
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              135.6915181087,35.0968684173,100
+              135.6912849831,35.0969484608,100
+              135.6910648132,35.0970871311,100
+              135.6909187381,35.0972277500,100
+              135.6907880398,35.0975528508,100
+              135.6907340642,35.0976357450,100
+              135.6905526370,35.0980059298,100
+              135.6904859200,35.0981157632,100
+              135.6904260057,35.0981823029,100
+              135.6902657746,35.0983035887,100
+              135.6898614844,35.0987048951,100
+              135.6896319851,35.0989753755,100
+              135.6895374688,35.0991108426,100
+              135.6895188851,35.0992674207,100
+              135.6894847514,35.0993031094,100
+              135.6893081554,35.0993656182,100
+              135.6891189266,35.0995001384,100
+              135.6890965658,35.0995783236,100
+              135.6890620734,35.0998456404,100
+              135.6890477236,35.1000951202,100
+              135.6888881376,35.1001172475,100
+              135.6888102048,35.1001435982,100
+              135.6888689390,35.0999643750,100
+              135.6889446883,35.0996928685,100
+              135.6888473898,35.0995769111,100
+              135.6887436247,35.0995336857,100
+              135.6885941344,35.0995208365,100
+              135.6883977256,35.0995251214,100
+              135.6882490373,35.0995552339,100
+              135.6880358884,35.0996298301,100
+              135.6877235465,35.0997890335,100
+              135.6874750056,35.0999653025,100
+              135.6872541994,35.1001603762,100
+              135.6870391431,35.1002113025,100
+              135.6867946420,35.1000952449,100
+              135.6865151533,35.0998163433,100
+              135.6861528762,35.0996918107,100
+              135.6857486732,35.0994719537,100
+              135.6857021446,35.0993360529,100
+              135.6861362088,35.0989142705,100
+              135.6862940445,35.0984502232,100
+              135.6861045661,35.0979338661,100
+              135.6858007939,35.0977672986,100
+              135.6854343367,35.0978430418,100
+              135.6852131925,35.0980539561,100
+              135.6849486375,35.0979803090,100
+              135.6847121430,35.0977448952,100
+              135.6842701356,35.0972361176,100
+              135.6839250290,35.0968166085,100
+              135.6837630062,35.0964312399,100
+              135.6836306946,35.0960689062,100
+              135.6828740049,35.0956547982,100
+              135.6816623161,35.0949614488,100
+              135.6808878011,35.0946146053,100
+              135.6803558228,35.0943433301,100
+              135.6800416371,35.0941518568,100
+              135.6797141288,35.0938113974,100
+              135.6796001625,35.0934921362,100
+              135.6795985050,35.0930482358,100
+              135.6796699733,35.0926505872,100
+              135.6800140752,35.0922974626,100
+              135.6802026533,35.0921039363,100
+              135.6811099168,35.0916146787,100
+              135.6819127461,35.0911350702,100
+              135.6816933333,35.0908727912,100
+              135.6815791047,35.0905648693,100
+              135.6827748380,35.0904445433,100
+              135.6829264373,35.0905391700,100
+              135.6831512663,35.0909366799,100
+              135.6834514889,35.0907472422,100
+              135.6836634393,35.0907120177,100
+              135.6844726135,35.0918905991,100
+              135.6847174143,35.0921216712,100
+              135.6866887311,35.0919044472,100
+              135.6868036790,35.0917867793,100
+              135.6869331877,35.0918899372,100
+              135.6870917645,35.0919147842,100
+              135.6874164890,35.0919960492,100
+              135.6875259967,35.0921373256,100
+              135.6877520568,35.0922572108,100
+              135.6879498719,35.0923181463,100
+              135.6882964098,35.0923983384,100
+              135.6883972173,35.0924562066,100
+              135.6883892677,35.0925868979,100
+              135.6884155715,35.0926722526,100
+              135.6884945154,35.0928240840,100
+              135.6885718157,35.0928953431,100
+              135.6886646322,35.0929362171,100
+              135.6888213196,35.0929743682,100
+              135.6889181672,35.0930711717,100
+              135.6890132195,35.0932011420,100
+              135.6891348473,35.0932423714,100
+              135.6893342853,35.0932657016,100
+              135.6897829864,35.0932847389,100
+              135.6896124564,35.0933557852,100
+              135.6890883846,35.0934290240,100
+              135.6888556536,35.0934802607,100
+              135.6887293779,35.0933759158,100
+              135.6886464126,35.0933695051,100
+              135.6885978317,35.0934079036,100
+              135.6885499955,35.0934931377,100
+              135.6885473103,35.0935911645,100
+              135.6885959932,35.0937466512,100
+              135.6889416191,35.0944330707,100
+              135.6890979893,35.0946465834,100
+              135.6893064237,35.0948695246,100
+              135.6895148953,35.0950384460,100
+              135.6898463714,35.0951972593,100
+              135.6901955644,35.0953161846,100
+              135.6904086787,35.0953960984,100
+              135.6906548942,35.0955150414,100
+              135.6908343815,35.0956448005,100
+              135.6909821533,35.0957832106,100
+              135.6913590910,35.0964937738,100
+              135.6915181087,35.0968684173,100
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name></name>
+      <visibility>1</visibility>
+      <open>0</open>
+      <styleUrl>#AddressShape1068</styleUrl>
+      <LookAt>
+        <heading>0.0</heading>
+        <tilt>0</tilt>
+        <range>5000.0</range>
+        <longitude>135.6685244444</longitude>
+        <latitude>35.0951611111</latitude>
+      </LookAt>
+      <ExtendedData>
+        <SchemaData schemaUrl="#Attr1068">
+          <SimpleData name="KEY_CODE">26101017008</SimpleData>
+          <SimpleData name="PREF">26</SimpleData>
+          <SimpleData name="CITY">101</SimpleData>
+          <SimpleData name="S_AREA">017008</SimpleData>
+          <SimpleData name="PREF_NAME">京都府</SimpleData>
+          <SimpleData name="CITY_NAME">京都市北区</SimpleData>
+          <SimpleData name="S_NAME">中川中川水谷</SimpleData>
+          <SimpleData name="KIGO_E"></SimpleData>
+          <SimpleData name="HCODE">8101</SimpleData>
+          <SimpleData name="AREA">410790.735</SimpleData>
+          <SimpleData name="PERIMETER">3368.427</SimpleData>
+          <SimpleData name="R2KAxx">427</SimpleData>
+          <SimpleData name="R2KAxx_ID">426</SimpleData>
+          <SimpleData name="KIHON1">0170</SimpleData>
+          <SimpleData name="DUMMY1">-</SimpleData>
+          <SimpleData name="KIHON2">08</SimpleData>
+          <SimpleData name="KEYCODE1">101017008</SimpleData>
+          <SimpleData name="KEYCODE2">101017008</SimpleData>
+          <SimpleData name="AREA_MAX_F">M</SimpleData>
+          <SimpleData name="KIGO_D"></SimpleData>
+          <SimpleData name="N_KEN"></SimpleData>
+          <SimpleData name="N_CITY"></SimpleData>
+          <SimpleData name="KIGO_I"></SimpleData>
+          <SimpleData name="KBSUM">1</SimpleData>
+          <SimpleData name="JINKO">0</SimpleData>
+          <SimpleData name="SETAI">0</SimpleData>
+          <SimpleData name="X_CODE">135.668816</SimpleData>
+          <SimpleData name="Y_CODE">35.094704</SimpleData>
+          <SimpleData name="KCODE1">0170-08</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <MultiGeometry id="ID">
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              135.6699335424,35.0982593012,100
+              135.6689534724,35.0985493337,100
+              135.6681452784,35.0987538361,100
+              135.6676511769,35.0987669972,100
+              135.6669675084,35.0987930903,100
+              135.6663257523,35.0989121850,100
+              135.6659888963,35.0991416251,100
+              135.6655910891,35.0992710334,100
+              135.6653528874,35.0989905071,100
+              135.6650723094,35.0985110515,100
+              135.6649470653,35.0980811808,100
+              135.6650634332,35.0976411979,100
+              135.6659005924,35.0969775479,100
+              135.6669154360,35.0962149351,100
+              135.6663878832,35.0957386108,100
+              135.6654281867,35.0949451708,100
+              135.6662054271,35.0947739817,100
+              135.6668914451,35.0946352857,100
+              135.6675512487,35.0945682083,100
+              135.6675380864,35.0942841463,100
+              135.6674457349,35.0938547906,100
+              135.6672989353,35.0932758436,100
+              135.6670201393,35.0925846305,100
+              135.6667861706,35.0922619347,100
+              135.6666817014,35.0921178402,100
+              135.6672492335,35.0914862618,100
+              135.6673945070,35.0912337591,100
+              135.6672779915,35.0907791957,100
+              135.6670605079,35.0903007641,100
+              135.6667515765,35.0898659582,100
+              135.6668511562,35.0896984056,100
+              135.6673886193,35.0894471131,100
+              135.6675518016,35.0893841751,100
+              135.6678672474,35.0889967060,100
+              135.6681305419,35.0891266540,100
+              135.6684952167,35.0893910367,100
+              135.6690080793,35.0900405571,100
+              135.6692454364,35.0907470064,100
+              135.6692703582,35.0911235703,100
+              135.6694022410,35.0913710508,100
+              135.6700146269,35.0918553352,100
+              135.6704275596,35.0921744933,100
+              135.6706807713,35.0922637728,100
+              135.6709591958,35.0922732559,100
+              135.6710587989,35.0923073287,100
+              135.6711722325,35.0922738300,100
+              135.6716699854,35.0921834053,100
+              135.6720312374,35.0922224069,100
+              135.6721243566,35.0922763913,100
+              135.6724539855,35.0924674311,100
+              135.6728840693,35.0928836805,100
+              135.6729401966,35.0930827141,100
+              135.6728361905,35.0938494404,100
+              135.6727080363,35.0944603895,100
+              135.6721685322,35.0945472450,100
+              135.6718464175,35.0947318102,100
+              135.6714593946,35.0950010635,100
+              135.6712265386,35.0953739778,100
+              135.6711907013,35.0962881559,100
+              135.6711649590,35.0967248002,100
+              135.6710552997,35.0968516944,100
+              135.6709698009,35.0970014013,100
+              135.6707483595,35.0972234916,100
+              135.6705837542,35.0974824275,100
+              135.6705013274,35.0977470774,100
+              135.6704174502,35.0979509459,100
+              135.6702395684,35.0980587100,100
+              135.6699335424,35.0982593012,100
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name></name>
+      <visibility>1</visibility>
+      <open>0</open>
+      <styleUrl>#AddressShape1068</styleUrl>
+      <LookAt>
+        <heading>0.0</heading>
+        <tilt>0</tilt>
+        <range>5000.0</range>
+        <longitude>135.6761541667</longitude>
+        <latitude>35.0925725000</latitude>
+      </LookAt>
+      <ExtendedData>
+        <SchemaData schemaUrl="#Attr1068">
+          <SimpleData name="KEY_CODE">26101017009</SimpleData>
+          <SimpleData name="PREF">26</SimpleData>
+          <SimpleData name="CITY">101</SimpleData>
+          <SimpleData name="S_AREA">017009</SimpleData>
+          <SimpleData name="PREF_NAME">京都府</SimpleData>
+          <SimpleData name="CITY_NAME">京都市北区</SimpleData>
+          <SimpleData name="S_NAME">中川中川奥山</SimpleData>
+          <SimpleData name="KIGO_E"></SimpleData>
+          <SimpleData name="HCODE">8101</SimpleData>
+          <SimpleData name="AREA">969419.665</SimpleData>
+          <SimpleData name="PERIMETER">5801.965</SimpleData>
+          <SimpleData name="R2KAxx">428</SimpleData>
+          <SimpleData name="R2KAxx_ID">427</SimpleData>
+          <SimpleData name="KIHON1">0170</SimpleData>
+          <SimpleData name="DUMMY1">-</SimpleData>
+          <SimpleData name="KIHON2">09</SimpleData>
+          <SimpleData name="KEYCODE1">101017009</SimpleData>
+          <SimpleData name="KEYCODE2">101017009</SimpleData>
+          <SimpleData name="AREA_MAX_F">M</SimpleData>
+          <SimpleData name="KIGO_D"></SimpleData>
+          <SimpleData name="N_KEN"></SimpleData>
+          <SimpleData name="N_CITY"></SimpleData>
+          <SimpleData name="KIGO_I"></SimpleData>
+          <SimpleData name="KBSUM">1</SimpleData>
+          <SimpleData name="JINKO">0</SimpleData>
+          <SimpleData name="SETAI">0</SimpleData>
+          <SimpleData name="X_CODE">135.674124</SimpleData>
+          <SimpleData name="Y_CODE">35.090584</SimpleData>
+          <SimpleData name="KCODE1">0170-09</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <MultiGeometry id="ID">
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              135.6797141288,35.0938113974,100
+              135.6794217900,35.0938860510,100
+              135.6790608289,35.0939620006,100
+              135.6788040820,35.0940394237,100
+              135.6784830348,35.0941743539,100
+              135.6782895011,35.0941152459,100
+              135.6779781694,35.0940499788,100
+              135.6778125836,35.0940971473,100
+              135.6771601873,35.0944639500,100
+              135.6771160300,35.0946075013,100
+              135.6773960827,35.0949855199,100
+              135.6775684584,35.0952674007,100
+              135.6775411734,35.0953909259,100
+              135.6774013432,35.0953866809,100
+              135.6770329827,35.0951627308,100
+              135.6766840544,35.0950586261,100
+              135.6765402459,35.0951128930,100
+              135.6762737397,35.0953928296,100
+              135.6765362549,35.0956918550,100
+              135.6761365114,35.0963056085,100
+              135.6757669834,35.0970459261,100
+              135.6757535902,35.0972913959,100
+              135.6758707613,35.0975882033,100
+              135.6752454297,35.0982302264,100
+              135.6750894227,35.0971735559,100
+              135.6750291526,35.0970397959,100
+              135.6745428630,35.0968142545,100
+              135.6744419393,35.0966573556,100
+              135.6744558058,35.0962610338,100
+              135.6744026011,35.0960530636,100
+              135.6736785224,35.0957856792,100
+              135.6731750738,35.0959833482,100
+              135.6736163749,35.0965192138,100
+              135.6733445069,35.0969208272,100
+              135.6728525295,35.0965757498,100
+              135.6726820535,35.0967243114,100
+              135.6723966267,35.0972473021,100
+              135.6718870917,35.0969538700,100
+              135.6711649590,35.0967248002,100
+              135.6711907013,35.0962881559,100
+              135.6712265386,35.0953739778,100
+              135.6714593946,35.0950010635,100
+              135.6718464175,35.0947318102,100
+              135.6721685322,35.0945472450,100
+              135.6727080363,35.0944603895,100
+              135.6728361905,35.0938494404,100
+              135.6729401966,35.0930827141,100
+              135.6728840693,35.0928836805,100
+              135.6724539855,35.0924674311,100
+              135.6721243566,35.0922763913,100
+              135.6720312374,35.0922224069,100
+              135.6716699854,35.0921834053,100
+              135.6711722325,35.0922738300,100
+              135.6710587989,35.0923073287,100
+              135.6709591958,35.0922732559,100
+              135.6706807713,35.0922637728,100
+              135.6704275596,35.0921744933,100
+              135.6700146269,35.0918553352,100
+              135.6694022410,35.0913710508,100
+              135.6692703582,35.0911235703,100
+              135.6692454364,35.0907470064,100
+              135.6690080793,35.0900405571,100
+              135.6684952167,35.0893910367,100
+              135.6681305419,35.0891266540,100
+              135.6678672474,35.0889967060,100
+              135.6679491943,35.0887545940,100
+              135.6679349434,35.0885223616,100
+              135.6679433934,35.0882543443,100
+              135.6678926962,35.0879291921,100
+              135.6678112305,35.0876328296,100
+              135.6675830253,35.0871428901,100
+              135.6674792017,35.0866074426,100
+              135.6677893556,35.0863393269,100
+              135.6679995987,35.0861260830,100
+              135.6681773993,35.0857614021,100
+              135.6681256563,35.0852289031,100
+              135.6681322439,35.0849181258,100
+              135.6683603461,35.0843807531,100
+              135.6697818198,35.0840859247,100
+              135.6703955424,35.0841151201,100
+              135.6714190785,35.0853848647,100
+              135.6718227316,35.0858795748,100
+              135.6721037518,35.0863387401,100
+              135.6727212068,35.0871002317,100
+              135.6729378979,35.0872295541,100
+              135.6739875561,35.0870104632,100
+              135.6739418703,35.0868362479,100
+              135.6744138458,35.0869558289,100
+              135.6747746017,35.0870173607,100
+              135.6750297325,35.0870142403,100
+              135.6753980475,35.0868483857,100
+              135.6756752348,35.0867103866,100
+              135.6760568833,35.0864320233,100
+              135.6761250633,35.0865795381,100
+              135.6764330997,35.0868001582,100
+              135.6766616581,35.0870176084,100
+              135.6770824461,35.0872241596,100
+              135.6774994933,35.0873473157,100
+              135.6778806950,35.0876096788,100
+              135.6782137546,35.0878150085,100
+              135.6786247671,35.0879651177,100
+              135.6792718099,35.0882380397,100
+              135.6794580354,35.0883826932,100
+              135.6794948156,35.0884597661,100
+              135.6793091947,35.0888085900,100
+              135.6789229744,35.0889134200,100
+              135.6785963649,35.0891834858,100
+              135.6788170859,35.0895133820,100
+              135.6788543210,35.0896986309,100
+              135.6789050812,35.0898931413,100
+              135.6793357349,35.0898926599,100
+              135.6796461940,35.0898700277,100
+              135.6796767852,35.0895888966,100
+              135.6797260482,35.0894634566,100
+              135.6799757687,35.0893273480,100
+              135.6802325832,35.0892454141,100
+              135.6805041162,35.0893777561,100
+              135.6808225138,35.0896279725,100
+              135.6811684036,35.0898762186,100
+              135.6814421367,35.0900334245,100
+              135.6816614052,35.0901717542,100
+              135.6815903946,35.0902878412,100
+              135.6815791047,35.0905648693,100
+              135.6816933333,35.0908727912,100
+              135.6819127461,35.0911350702,100
+              135.6811099168,35.0916146787,100
+              135.6802026533,35.0921039363,100
+              135.6800140752,35.0922974626,100
+              135.6796699733,35.0926505872,100
+              135.6795985050,35.0930482358,100
+              135.6796001625,35.0934921362,100
+              135.6797141288,35.0938113974,100
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name></name>
+      <visibility>1</visibility>
+      <open>0</open>
+      <styleUrl>#AddressShape1068</styleUrl>
+      <LookAt>
+        <heading>0.0</heading>
+        <tilt>0</tilt>
+        <range>5000.0</range>
+        <longitude>135.6796236111</longitude>
+        <latitude>35.0863227778</latitude>
+      </LookAt>
+      <ExtendedData>
+        <SchemaData schemaUrl="#Attr1068">
+          <SimpleData name="KEY_CODE">26101017010</SimpleData>
+          <SimpleData name="PREF">26</SimpleData>
+          <SimpleData name="CITY">101</SimpleData>
+          <SimpleData name="S_AREA">017010</SimpleData>
+          <SimpleData name="PREF_NAME">京都府</SimpleData>
+          <SimpleData name="CITY_NAME">京都市北区</SimpleData>
+          <SimpleData name="S_NAME">中川中川西ノ谷</SimpleData>
+          <SimpleData name="KIGO_E"></SimpleData>
+          <SimpleData name="HCODE">8101</SimpleData>
+          <SimpleData name="AREA">530988.652</SimpleData>
+          <SimpleData name="PERIMETER">4087.673</SimpleData>
+          <SimpleData name="R2KAxx">429</SimpleData>
+          <SimpleData name="R2KAxx_ID">428</SimpleData>
+          <SimpleData name="KIHON1">0170</SimpleData>
+          <SimpleData name="DUMMY1">-</SimpleData>
+          <SimpleData name="KIHON2">10</SimpleData>
+          <SimpleData name="KEYCODE1">101017010</SimpleData>
+          <SimpleData name="KEYCODE2">101017010</SimpleData>
+          <SimpleData name="AREA_MAX_F">M</SimpleData>
+          <SimpleData name="KIGO_D"></SimpleData>
+          <SimpleData name="N_KEN"></SimpleData>
+          <SimpleData name="N_CITY"></SimpleData>
+          <SimpleData name="KIGO_I"></SimpleData>
+          <SimpleData name="KBSUM">1</SimpleData>
+          <SimpleData name="JINKO">0</SimpleData>
+          <SimpleData name="SETAI">0</SimpleData>
+          <SimpleData name="X_CODE">135.678983</SimpleData>
+          <SimpleData name="Y_CODE">35.085298</SimpleData>
+          <SimpleData name="KCODE1">0170-10</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <MultiGeometry id="ID">
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              135.6836634393,35.0907120177,100
+              135.6834514889,35.0907472422,100
+              135.6831512663,35.0909366799,100
+              135.6829264373,35.0905391700,100
+              135.6827748380,35.0904445433,100
+              135.6815791047,35.0905648693,100
+              135.6815903946,35.0902878412,100
+              135.6816614052,35.0901717542,100
+              135.6814421367,35.0900334245,100
+              135.6811684036,35.0898762186,100
+              135.6808225138,35.0896279725,100
+              135.6805041162,35.0893777561,100
+              135.6802325832,35.0892454141,100
+              135.6799757687,35.0893273480,100
+              135.6797260482,35.0894634566,100
+              135.6796767852,35.0895888966,100
+              135.6796461940,35.0898700277,100
+              135.6793357349,35.0898926599,100
+              135.6789050812,35.0898931413,100
+              135.6788543210,35.0896986309,100
+              135.6788170859,35.0895133820,100
+              135.6785963649,35.0891834858,100
+              135.6789229744,35.0889134200,100
+              135.6793091947,35.0888085900,100
+              135.6794948156,35.0884597661,100
+              135.6794580354,35.0883826932,100
+              135.6792718099,35.0882380397,100
+              135.6786247671,35.0879651177,100
+              135.6782137546,35.0878150085,100
+              135.6778806950,35.0876096788,100
+              135.6774994933,35.0873473157,100
+              135.6770824461,35.0872241596,100
+              135.6766616581,35.0870176084,100
+              135.6764330997,35.0868001582,100
+              135.6761250633,35.0865795381,100
+              135.6760568833,35.0864320233,100
+              135.6759927443,35.0862216284,100
+              135.6759145762,35.0860266898,100
+              135.6755934582,35.0855174214,100
+              135.6752461151,35.0849513879,100
+              135.6748401528,35.0844340725,100
+              135.6744150626,35.0840426966,100
+              135.6750035487,35.0835803019,100
+              135.6752766190,35.0836361064,100
+              135.6758065935,35.0837361922,100
+              135.6764874559,35.0837031482,100
+              135.6765203698,35.0826628208,100
+              135.6762447757,35.0825957432,100
+              135.6757542643,35.0824466770,100
+              135.6750362669,35.0820307852,100
+              135.6742475478,35.0814582797,100
+              135.6737635830,35.0810006806,100
+              135.6736641286,35.0801273279,100
+              135.6737847209,35.0794824701,100
+              135.6742550715,35.0795457126,100
+              135.6745983746,35.0795213527,100
+              135.6750825605,35.0794494803,100
+              135.6755497705,35.0794022088,100
+              135.6758806023,35.0794497882,100
+              135.6763181002,35.0799000005,100
+              135.6766140708,35.0801701739,100
+              135.6770434982,35.0804850007,100
+              135.6773535502,35.0807373214,100
+              135.6775030261,35.0810616113,100
+              135.6776222659,35.0813900471,100
+              135.6780491318,35.0814367480,100
+              135.6783104697,35.0815283623,100
+              135.6788215845,35.0820022102,100
+              135.6791235196,35.0825111371,100
+              135.6794276902,35.0829143585,100
+              135.6797131104,35.0831662533,100
+              135.6799924343,35.0833167165,100
+              135.6803407282,35.0835786354,100
+              135.6806887364,35.0838540032,100
+              135.6811016625,35.0840424224,100
+              135.6814706745,35.0842325563,100
+              135.6817532315,35.0844911988,100
+              135.6820743175,35.0848742424,100
+              135.6823954157,35.0851267863,100
+              135.6827822425,35.0853823877,100
+              135.6831674504,35.0855862201,100
+              135.6833540479,35.0857127687,100
+              135.6833932553,35.0858057628,100
+              135.6832212814,35.0862899159,100
+              135.6832583971,35.0867432758,100
+              135.6834102102,35.0872208113,100
+              135.6835680037,35.0879372484,100
+              135.6836635718,35.0887429645,100
+              135.6836148029,35.0894992183,100
+              135.6835616653,35.0898093788,100
+              135.6835565234,35.0900548010,100
+              135.6836634393,35.0907120177,100
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name></name>
+      <visibility>1</visibility>
+      <open>0</open>
+      <styleUrl>#AddressShape1068</styleUrl>
+      <LookAt>
+        <heading>0.0</heading>
+        <tilt>0</tilt>
+        <range>5000.0</range>
+        <longitude>135.6806844444</longitude>
+        <latitude>35.1015483333</latitude>
+      </LookAt>
+      <ExtendedData>
+        <SchemaData schemaUrl="#Attr1068">
+          <SimpleData name="KEY_CODE">26101017011</SimpleData>
+          <SimpleData name="PREF">26</SimpleData>
+          <SimpleData name="CITY">101</SimpleData>
+          <SimpleData name="S_AREA">017011</SimpleData>
+          <SimpleData name="PREF_NAME">京都府</SimpleData>
+          <SimpleData name="CITY_NAME">京都市北区</SimpleData>
+          <SimpleData name="S_NAME">中川中川川登</SimpleData>
+          <SimpleData name="KIGO_E"></SimpleData>
+          <SimpleData name="HCODE">8101</SimpleData>
+          <SimpleData name="AREA">1301854.915</SimpleData>
+          <SimpleData name="PERIMETER">6288.579</SimpleData>
+          <SimpleData name="R2KAxx">430</SimpleData>
+          <SimpleData name="R2KAxx_ID">429</SimpleData>
+          <SimpleData name="KIHON1">0170</SimpleData>
+          <SimpleData name="DUMMY1">-</SimpleData>
+          <SimpleData name="KIHON2">11</SimpleData>
+          <SimpleData name="KEYCODE1">101017011</SimpleData>
+          <SimpleData name="KEYCODE2">101017011</SimpleData>
+          <SimpleData name="AREA_MAX_F">M</SimpleData>
+          <SimpleData name="KIGO_D"></SimpleData>
+          <SimpleData name="N_KEN"></SimpleData>
+          <SimpleData name="N_CITY"></SimpleData>
+          <SimpleData name="KIGO_I"></SimpleData>
+          <SimpleData name="KBSUM">1</SimpleData>
+          <SimpleData name="JINKO">0</SimpleData>
+          <SimpleData name="SETAI">0</SimpleData>
+          <SimpleData name="X_CODE">135.678983</SimpleData>
+          <SimpleData name="Y_CODE">35.10011</SimpleData>
+          <SimpleData name="KCODE1">0170-11</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <MultiGeometry id="ID">
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              135.6798907032,35.1064186578,100
+              135.6797506838,35.1064192745,100
+              135.6796215804,35.1062957603,100
+              135.6794677075,35.1060457660,100
+              135.6792904502,35.1057322556,100
+              135.6790516287,35.1054765433,100
+              135.6785668887,35.1053028604,100
+              135.6781385085,35.1053191926,100
+              135.6778154925,35.1054136940,100
+              135.6771513453,35.1056811700,100
+              135.6768461525,35.1058412817,100
+              135.6766047751,35.1060968491,100
+              135.6762405463,35.1063237074,100
+              135.6758332315,35.1065115753,100
+              135.6753361071,35.1066643403,100
+              135.6749675235,35.1067063154,100
+              135.6749008879,35.1063539374,100
+              135.6748475924,35.1060196944,100
+              135.6747448344,35.1055586227,100
+              135.6747156380,35.1049927428,100
+              135.6745947907,35.1044795777,100
+              135.6743323855,35.1040432205,100
+              135.6739155571,35.1033838307,100
+              135.6734448193,35.1028092981,100
+              135.6729887737,35.1021898696,100
+              135.6728560034,35.1015932121,100
+              135.6727424830,35.1009944939,100
+              135.6722367549,35.1003901399,100
+              135.6716153928,35.0999351306,100
+              135.6708430470,35.0994845715,100
+              135.6704220704,35.0990256634,100
+              135.6699335424,35.0982593012,100
+              135.6702395684,35.0980587100,100
+              135.6704174502,35.0979509459,100
+              135.6705013274,35.0977470774,100
+              135.6705837542,35.0974824275,100
+              135.6707483595,35.0972234916,100
+              135.6709698009,35.0970014013,100
+              135.6710552997,35.0968516944,100
+              135.6711649590,35.0967248002,100
+              135.6718870917,35.0969538700,100
+              135.6723966267,35.0972473021,100
+              135.6726820535,35.0967243114,100
+              135.6728525295,35.0965757498,100
+              135.6733445069,35.0969208272,100
+              135.6736163749,35.0965192138,100
+              135.6731750738,35.0959833482,100
+              135.6736785224,35.0957856792,100
+              135.6744026011,35.0960530636,100
+              135.6744558058,35.0962610338,100
+              135.6744419393,35.0966573556,100
+              135.6745428630,35.0968142545,100
+              135.6750291526,35.0970397959,100
+              135.6750894227,35.0971735559,100
+              135.6752454297,35.0982302264,100
+              135.6758707613,35.0975882033,100
+              135.6757535902,35.0972913959,100
+              135.6757669834,35.0970459261,100
+              135.6761365114,35.0963056085,100
+              135.6765362549,35.0956918550,100
+              135.6762737397,35.0953928296,100
+              135.6765402459,35.0951128930,100
+              135.6766840544,35.0950586261,100
+              135.6770329827,35.0951627308,100
+              135.6774013432,35.0953866809,100
+              135.6775411734,35.0953909259,100
+              135.6775684584,35.0952674007,100
+              135.6773960827,35.0949855199,100
+              135.6771160300,35.0946075013,100
+              135.6771601873,35.0944639500,100
+              135.6778125836,35.0940971473,100
+              135.6779781694,35.0940499788,100
+              135.6782895011,35.0941152459,100
+              135.6784830348,35.0941743539,100
+              135.6788040820,35.0940394237,100
+              135.6790608289,35.0939620006,100
+              135.6794217900,35.0938860510,100
+              135.6797141288,35.0938113974,100
+              135.6800416371,35.0941518568,100
+              135.6803558228,35.0943433301,100
+              135.6808878011,35.0946146053,100
+              135.6816623161,35.0949614488,100
+              135.6828740049,35.0956547982,100
+              135.6836306946,35.0960689062,100
+              135.6837630062,35.0964312399,100
+              135.6839250290,35.0968166085,100
+              135.6842701356,35.0972361176,100
+              135.6847121430,35.0977448952,100
+              135.6849486375,35.0979803090,100
+              135.6852131925,35.0980539561,100
+              135.6854343367,35.0978430418,100
+              135.6858007939,35.0977672986,100
+              135.6861045661,35.0979338661,100
+              135.6862940445,35.0984502232,100
+              135.6861362088,35.0989142705,100
+              135.6857021446,35.0993360529,100
+              135.6857486732,35.0994719537,100
+              135.6861528762,35.0996918107,100
+              135.6865151533,35.0998163433,100
+              135.6867946420,35.1000952449,100
+              135.6870391431,35.1002113025,100
+              135.6872541994,35.1001603762,100
+              135.6874750056,35.0999653025,100
+              135.6877235465,35.0997890335,100
+              135.6880358884,35.0996298301,100
+              135.6882490373,35.0995552339,100
+              135.6883977256,35.0995251214,100
+              135.6885941344,35.0995208365,100
+              135.6887436247,35.0995336857,100
+              135.6888473898,35.0995769111,100
+              135.6889446883,35.0996928685,100
+              135.6888689390,35.0999643750,100
+              135.6888102048,35.1001435982,100
+              135.6886521777,35.1004570779,100
+              135.6885466270,35.1005975175,100
+              135.6883512902,35.1007257533,100
+              135.6881602698,35.1007887168,100
+              135.6877705140,35.1009775118,100
+              135.6877416225,35.1010313827,100
+              135.6877871119,35.1011715756,100
+              135.6878638293,35.1012349442,100
+              135.6879674149,35.1012917624,100
+              135.6882213620,35.1013985447,100
+              135.6883651986,35.1014230701,100
+              135.6884691380,35.1014038283,100
+              135.6886830327,35.1012746533,100
+              135.6887178972,35.1012839683,100
+              135.6886348108,35.1014381276,100
+              135.6885491918,35.1015252354,100
+              135.6882860190,35.1017452734,100
+              135.6878401364,35.1020220974,100
+              135.6873903766,35.1021786941,100
+              135.6871152537,35.1022152417,100
+              135.6865116563,35.1022155872,100
+              135.6860396367,35.1020894341,100
+              135.6855277471,35.1019019062,100
+              135.6846004006,35.1026883393,100
+              135.6833327134,35.1033482395,100
+              135.6828948970,35.1035537272,100
+              135.6825711981,35.1038126824,100
+              135.6819971144,35.1037120922,100
+              135.6818516205,35.1037167122,100
+              135.6814798550,35.1045652130,100
+              135.6811872842,35.1050386216,100
+              135.6806677370,35.1058692671,100
+              135.6803590726,35.1063243920,100
+              135.6799921555,35.1064182200,100
+              135.6798907032,35.1064186578,100
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name></name>
+      <visibility>1</visibility>
+      <open>0</open>
+      <styleUrl>#AddressShape1068</styleUrl>
+      <LookAt>
+        <heading>0.0</heading>
+        <tilt>0</tilt>
+        <range>5000.0</range>
+        <longitude>135.7065461111</longitude>
+        <latitude>35.1012575000</latitude>
+      </LookAt>
+      <ExtendedData>
+        <SchemaData schemaUrl="#Attr1068">
+          <SimpleData name="KEY_CODE">26101017012</SimpleData>
+          <SimpleData name="PREF">26</SimpleData>
+          <SimpleData name="CITY">101</SimpleData>
+          <SimpleData name="S_AREA">017012</SimpleData>
+          <SimpleData name="PREF_NAME">京都府</SimpleData>
+          <SimpleData name="CITY_NAME">京都市北区</SimpleData>
+          <SimpleData name="S_NAME">中川杉阪東谷</SimpleData>
+          <SimpleData name="KIGO_E"></SimpleData>
+          <SimpleData name="HCODE">8101</SimpleData>
+          <SimpleData name="AREA">1491502.57</SimpleData>
+          <SimpleData name="PERIMETER">7310.28</SimpleData>
+          <SimpleData name="R2KAxx">431</SimpleData>
+          <SimpleData name="R2KAxx_ID">430</SimpleData>
+          <SimpleData name="KIHON1">0170</SimpleData>
+          <SimpleData name="DUMMY1">-</SimpleData>
+          <SimpleData name="KIHON2">12</SimpleData>
+          <SimpleData name="KEYCODE1">101017012</SimpleData>
+          <SimpleData name="KEYCODE2">101017012</SimpleData>
+          <SimpleData name="AREA_MAX_F">M</SimpleData>
+          <SimpleData name="KIGO_D"></SimpleData>
+          <SimpleData name="N_KEN"></SimpleData>
+          <SimpleData name="N_CITY"></SimpleData>
+          <SimpleData name="KIGO_I"></SimpleData>
+          <SimpleData name="KBSUM">1</SimpleData>
+          <SimpleData name="JINKO">0</SimpleData>
+          <SimpleData name="SETAI">0</SimpleData>
+          <SimpleData name="X_CODE">135.705888</SimpleData>
+          <SimpleData name="Y_CODE">35.097903</SimpleData>
+          <SimpleData name="KCODE1">0170-12</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <MultiGeometry id="ID">
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              135.7079754574,35.1084801676,100
+              135.7075184170,35.1082889895,100
+              135.7065545678,35.1080568633,100
+              135.7058863859,35.1086601242,100
+              135.7052325052,35.1092343320,100
+              135.7050510588,35.1095178450,100
+              135.7048760787,35.1097541893,100
+              135.7046001848,35.1099597227,100
+              135.7043824697,35.1101391282,100
+              135.7042275964,35.1103306599,100
+              135.7039429835,35.1101599588,100
+              135.7038679904,35.1100710400,100
+              135.7037966219,35.1099393819,100
+              135.7038661534,35.1097601088,100
+              135.7039739393,35.1095904352,100
+              135.7040666780,35.1093507228,100
+              135.7040832054,35.1090806126,100
+              135.7039301292,35.1087855798,100
+              135.7038077519,35.1085990760,100
+              135.7035609404,35.1084581857,100
+              135.7034899621,35.1083084998,100
+              135.7034782134,35.1080785325,100
+              135.7036782183,35.1076938653,100
+              135.7036868978,35.1075385988,100
+              135.7034067369,35.1074196694,100
+              135.7032361584,35.1073091770,100
+              135.7031126936,35.1069086480,100
+              135.7032294164,35.1063043327,100
+              135.7033484474,35.1059860901,100
+              135.7032858293,35.1058297333,100
+              135.7031036524,35.1056154049,100
+              135.7030548770,35.1054525324,100
+              135.7031152543,35.1051852760,100
+              135.7032038780,35.1048801989,100
+              135.7032787884,35.1047055171,100
+              135.7029982523,35.1040407876,100
+              135.7029499139,35.1039527780,100
+              135.7029672976,35.1038852828,100
+              135.7031584124,35.1037118013,100
+              135.7033539259,35.1035181189,100
+              135.7034127983,35.1032221242,100
+              135.7033908315,35.1031700268,100
+              135.7032445953,35.1029650837,100
+              135.7031721782,35.1028341263,100
+              135.7031579707,35.1027155664,100
+              135.7031775888,35.1025325098,100
+              135.7032209744,35.1023170456,100
+              135.7032125204,35.1021770905,100
+              135.7032255711,35.1020746543,100
+              135.7033267711,35.1019515885,100
+              135.7035410576,35.1017902069,100
+              135.7035926364,35.1016796253,100
+              135.7035863475,35.1015335485,100
+              135.7035365561,35.1010972145,100
+              135.7033558931,35.1008986664,100
+              135.7032764521,35.1005759260,100
+              135.7031964413,35.1003468487,100
+              135.7031837682,35.1002666735,100
+              135.7032047702,35.1001332698,100
+              135.7031912672,35.0999617520,100
+              135.7031320375,35.0998224470,100
+              135.7030097376,35.0996233375,100
+              135.7028365138,35.0993826231,100
+              135.7027027184,35.0992229231,100
+              135.7026445956,35.0992048214,100
+              135.7024095892,35.0992735422,100
+              135.7022374743,35.0993085433,100
+              135.7020122838,35.0993103832,100
+              135.7018128937,35.0992807364,100
+              135.7016612448,35.0992245863,100
+              135.7015198638,35.0991195161,100
+              135.7014397626,35.0990003006,100
+              135.7014884064,35.0986466765,100
+              135.7015467886,35.0984911814,100
+              135.7014665568,35.0984322499,100
+              135.7013447198,35.0984563864,100
+              135.7011446797,35.0984770209,100
+              135.7009361883,35.0985122111,100
+              135.7007554280,35.0985803589,100
+              135.7005273816,35.0986909250,100
+              135.7004345863,35.0986996394,100
+              135.7002521239,35.0987406687,100
+              135.7001538265,35.0986478162,100
+              135.7000499200,35.0984595957,100
+              135.6998633414,35.0981409543,100
+              135.6996736951,35.0979480128,100
+              135.6995526566,35.0977584813,100
+              135.6994370002,35.0975262862,100
+              135.6993147933,35.0973221732,100
+              135.6992149797,35.0972405144,100
+              135.6990351113,35.0972404903,100
+              135.6988793534,35.0972851751,100
+              135.6987684602,35.0973636343,100
+              135.6986302778,35.0972760344,100
+              135.6986014217,35.0971759600,100
+              135.6987084561,35.0969746003,100
+              135.6987219836,35.0968366014,100
+              135.6986933907,35.0966638484,100
+              135.6986203525,35.0965307049,100
+              135.6989105148,35.0962391634,100
+              135.6988597243,35.0960853710,100
+              135.6986847897,35.0959019722,100
+              135.6984975217,35.0957576998,100
+              135.6982223892,35.0955932067,100
+              135.6979000467,35.0954159200,100
+              135.6977614524,35.0953074727,100
+              135.6976863047,35.0951776334,100
+              135.6976046721,35.0951222169,100
+              135.6976167707,35.0949887219,100
+              135.6976817325,35.0949042328,100
+              135.6978272379,35.0948040973,100
+              135.6980301500,35.0947226268,100
+              135.6985194686,35.0945802448,100
+              135.6985816531,35.0944996196,100
+              135.6986439174,35.0943091296,100
+              135.6989419584,35.0941474671,100
+              135.6990207203,35.0941611847,100
+              135.6991697910,35.0944095267,100
+              135.6993600897,35.0946554347,100
+              135.6996731466,35.0948580535,100
+              135.6997739943,35.0949137276,100
+              135.6998631150,35.0949247233,100
+              135.7000920736,35.0948964861,100
+              135.7004114167,35.0947851571,100
+              135.7006492902,35.0946560897,100
+              135.7010955603,35.0943435119,100
+              135.7012654817,35.0942138533,100
+              135.7016202613,35.0940171116,100
+              135.7017562786,35.0939084965,100
+              135.7019802146,35.0936393858,100
+              135.7022727126,35.0932238858,100
+              135.7024571991,35.0929804525,100
+              135.7028873049,35.0926428993,100
+              135.7031188001,35.0925802954,100
+              135.7033428921,35.0925570406,100
+              135.7036734500,35.0925816540,100
+              135.7037264418,35.0924164227,100
+              135.7036171023,35.0923574901,100
+              135.7035558771,35.0922862098,100
+              135.7035523928,35.0921350673,100
+              135.7036221476,35.0919486083,100
+              135.7037591367,35.0916628734,100
+              135.7039146726,35.0914795123,100
+              135.7040946174,35.0913171274,100
+              135.7044101311,35.0910788016,100
+              135.7044776314,35.0909587497,100
+              135.7045252687,35.0907325867,100
+              135.7044725264,35.0905237859,100
+              135.7045089400,35.0902911168,100
+              135.7046347226,35.0900405660,100
+              135.7048433798,35.0899042383,100
+              135.7049545683,35.0898588027,100
+              135.7052738417,35.0898367635,100
+              135.7055377554,35.0897689525,100
+              135.7056627203,35.0897464389,100
+              135.7060106482,35.0894735400,100
+              135.7062471641,35.0893030506,100
+              135.7063585520,35.0892006403,100
+              135.7066095539,35.0888590513,100
+              135.7068322070,35.0886884564,100
+              135.7069436340,35.0885747079,100
+              135.7071104806,35.0884838407,100
+              135.7071665474,35.0883243207,100
+              135.7071531726,35.0881874509,100
+              135.7071161674,35.0881003149,100
+              135.7081104352,35.0876482649,100
+              135.7080940814,35.0877117494,100
+              135.7082504620,35.0878965723,100
+              135.7086593887,35.0879912264,100
+              135.7090161780,35.0881106829,100
+              135.7092768149,35.0883811111,100
+              135.7094303818,35.0886853671,100
+              135.7095812299,35.0889467980,100
+              135.7098968464,35.0890798137,100
+              135.7103056968,35.0893750296,100
+              135.7106240271,35.0895531918,100
+              135.7109231740,35.0896433455,100
+              135.7112278380,35.0896997782,100
+              135.7110451021,35.0899621712,100
+              135.7107363974,35.0902157409,100
+              135.7103815764,35.0905844868,100
+              135.7102020258,35.0908962541,100
+              135.7101217492,35.0913273486,100
+              135.7103360796,35.0920034519,100
+              135.7105736066,35.0923569210,100
+              135.7106046053,35.0923743900,100
+              135.7108128415,35.0924916520,100
+              135.7110114207,35.0927301632,100
+              135.7113333173,35.0935299763,100
+              135.7115232593,35.0942625710,100
+              135.7112889754,35.0946038584,100
+              135.7108889010,35.0952705388,100
+              135.7113545828,35.0957292709,100
+              135.7113335673,35.0959255661,100
+              135.7110520666,35.0961429333,100
+              135.7105401297,35.0963519337,100
+              135.7103384621,35.0966322391,100
+              135.7102802177,35.0970835963,100
+              135.7103198265,35.0973406727,100
+              135.7098409420,35.0975788349,100
+              135.7096686634,35.0977669524,100
+              135.7095897338,35.0978846551,100
+              135.7095662803,35.0980479152,100
+              135.7094532980,35.0984917456,100
+              135.7094037586,35.0989147419,100
+              135.7093909289,35.0991576784,100
+              135.7093518327,35.0997239446,100
+              135.7093949989,35.0998344047,100
+              135.7096607986,35.1000066689,100
+              135.7096572419,35.1010194470,100
+              135.7095346297,35.1012640208,100
+              135.7093233916,35.1016104284,100
+              135.7088742454,35.1022945858,100
+              135.7086617471,35.1027351473,100
+              135.7086898164,35.1027404968,100
+              135.7089568235,35.1026934623,100
+              135.7090844249,35.1027003893,100
+              135.7093728946,35.1026913636,100
+              135.7096514360,35.1026725959,100
+              135.7096501743,35.1030318315,100
+              135.7095835233,35.1032206229,100
+              135.7094619849,35.1034799873,100
+              135.7091351259,35.1040556989,100
+              135.7087805540,35.1044095765,100
+              135.7086765519,35.1046649679,100
+              135.7086708345,35.1048090434,100
+              135.7087120909,35.1049380208,100
+              135.7087964458,35.1051059048,100
+              135.7090363259,35.1053165591,100
+              135.7093398153,35.1055033511,100
+              135.7094434182,35.1056692390,100
+              135.7093686282,35.1058371629,100
+              135.7090692100,35.1059883507,100
+              135.7083865100,35.1062310119,100
+              135.7076022883,35.1064744820,100
+              135.7072811386,35.1066140632,100
+              135.7068193746,35.1069207031,100
+              135.7066947003,35.1071126616,100
+              135.7067091594,35.1072097429,100
+              135.7069018830,35.1073115503,100
+              135.7070822429,35.1073479032,100
+              135.7073889028,35.1073792795,100
+              135.7079970436,35.1075613859,100
+              135.7082205754,35.1077672839,100
+              135.7082869497,35.1080092821,100
+              135.7079754574,35.1084801676,100
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name></name>
+      <visibility>1</visibility>
+      <open>0</open>
+      <styleUrl>#AddressShape1068</styleUrl>
+      <LookAt>
+        <heading>0.0</heading>
+        <tilt>0</tilt>
+        <range>5000.0</range>
+        <longitude>135.6979908333</longitude>
+        <latitude>35.0926094444</latitude>
+      </LookAt>
+      <ExtendedData>
+        <SchemaData schemaUrl="#Attr1068">
+          <SimpleData name="KEY_CODE">26101017013</SimpleData>
+          <SimpleData name="PREF">26</SimpleData>
+          <SimpleData name="CITY">101</SimpleData>
+          <SimpleData name="S_AREA">017013</SimpleData>
+          <SimpleData name="PREF_NAME">京都府</SimpleData>
+          <SimpleData name="CITY_NAME">京都市北区</SimpleData>
+          <SimpleData name="S_NAME">中川杉阪南谷</SimpleData>
+          <SimpleData name="KIGO_E"></SimpleData>
+          <SimpleData name="HCODE">8101</SimpleData>
+          <SimpleData name="AREA">744710.841</SimpleData>
+          <SimpleData name="PERIMETER">5773.584</SimpleData>
+          <SimpleData name="R2KAxx">432</SimpleData>
+          <SimpleData name="R2KAxx_ID">431</SimpleData>
+          <SimpleData name="KIHON1">0170</SimpleData>
+          <SimpleData name="DUMMY1">-</SimpleData>
+          <SimpleData name="KIHON2">13</SimpleData>
+          <SimpleData name="KEYCODE1">101017013</SimpleData>
+          <SimpleData name="KEYCODE2">101017013</SimpleData>
+          <SimpleData name="AREA_MAX_F">M</SimpleData>
+          <SimpleData name="KIGO_D"></SimpleData>
+          <SimpleData name="N_KEN"></SimpleData>
+          <SimpleData name="N_CITY"></SimpleData>
+          <SimpleData name="KIGO_I"></SimpleData>
+          <SimpleData name="KBSUM">1</SimpleData>
+          <SimpleData name="JINKO">0</SimpleData>
+          <SimpleData name="SETAI">0</SimpleData>
+          <SimpleData name="X_CODE">135.699965</SimpleData>
+          <SimpleData name="Y_CODE">35.091437</SimpleData>
+          <SimpleData name="KCODE1">0170-13</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <MultiGeometry id="ID">
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              135.6959558069,35.0975211239,100
+              135.6957588715,35.0975654202,100
+              135.6956092043,35.0975662425,100
+              135.6954283413,35.0975390970,100
+              135.6952834402,35.0974908443,100
+              135.6952244233,35.0974373140,100
+              135.6951245201,35.0973111434,100
+              135.6950245042,35.0972448340,100
+              135.6948891632,35.0972011824,100
+              135.6946306418,35.0971801085,100
+              135.6943677862,35.0972243065,100
+              135.6941117113,35.0972770430,100
+              135.6939860118,35.0973316573,100
+              135.6939192587,35.0973952239,100
+              135.6938484916,35.0975529380,100
+              135.6937697844,35.0977894368,100
+              135.6937163120,35.0978357822,100
+              135.6936107641,35.0978746720,100
+              135.6933631511,35.0978576379,100
+              135.6933538834,35.0978321911,100
+              135.6930935856,35.0975850450,100
+              135.6930225285,35.0975087358,100
+              135.6929867685,35.0974120228,100
+              135.6929914706,35.0973168906,100
+              135.6931031848,35.0970766017,100
+              135.6930819594,35.0969192181,100
+              135.6930218032,35.0967980059,100
+              135.6929020985,35.0966632609,100
+              135.6928236279,35.0966280615,100
+              135.6926561227,35.0966275666,100
+              135.6924419412,35.0966778698,100
+              135.6922526325,35.0967678862,100
+              135.6921069051,35.0968849143,100
+              135.6919906768,35.0969502552,100
+              135.6917917749,35.0969872160,100
+              135.6917042139,35.0969654439,100
+              135.6920010882,35.0964329393,100
+              135.6924300219,35.0956778748,100
+              135.6924813294,35.0954359542,100
+              135.6925843029,35.0950283138,100
+              135.6926433562,35.0947718323,100
+              135.6927010275,35.0944156197,100
+              135.6927611275,35.0941833642,100
+              135.6928513657,35.0939575944,100
+              135.6929905252,35.0938197700,100
+              135.6931131630,35.0937347229,100
+              135.6933837175,35.0935761027,100
+              135.6936727199,35.0934222471,100
+              135.6938001486,35.0933389022,100
+              135.6939584214,35.0931589393,100
+              135.6941811602,35.0928787104,100
+              135.6945153002,35.0923824820,100
+              135.6945556654,35.0923349747,100
+              135.6946483326,35.0922259764,100
+              135.6953542017,35.0923369846,100
+              135.6958884620,35.0924188242,100
+              135.6961459708,35.0923389723,100
+              135.6962038327,35.0923210177,100
+              135.6963377503,35.0921967684,100
+              135.6963639745,35.0919690745,100
+              135.6966061825,35.0915471205,100
+              135.6971091491,35.0910973648,100
+              135.6977376062,35.0904917171,100
+              135.6979478396,35.0902568768,100
+              135.6981521792,35.0899521572,100
+              135.6982217065,35.0896027326,100
+              135.6982450791,35.0888478878,100
+              135.6983669059,35.0885186655,100
+              135.6984897382,35.0883763581,100
+              135.6987459665,35.0885242589,100
+              135.6989719879,35.0886677890,100
+              135.6998365006,35.0885458478,100
+              135.7005308753,35.0884514395,100
+              135.7008426950,35.0882094517,100
+              135.7014871833,35.0885387408,100
+              135.7018704862,35.0888169558,100
+              135.7020832793,35.0885504945,100
+              135.7018986835,35.0884474280,100
+              135.7018069439,35.0882449371,100
+              135.7018062769,35.0881209850,100
+              135.7018936443,35.0880283084,100
+              135.7021819071,35.0880027500,100
+              135.7023627016,35.0879120641,100
+              135.7024413315,35.0877292909,100
+              135.7024319818,35.0875243268,100
+              135.7022665579,35.0874099697,100
+              135.7020843650,35.0872414825,100
+              135.7019870749,35.0870277806,100
+              135.7020107840,35.0868452231,100
+              135.7022806988,35.0864770670,100
+              135.7027056200,35.0863316277,100
+              135.7031891034,35.0863459872,100
+              135.7034423928,35.0864601379,100
+              135.7036016957,35.0864596837,100
+              135.7037439166,35.0863487597,100
+              135.7039534670,35.0859967186,100
+              135.7041339429,35.0858496883,100
+              135.7042761929,35.0857479186,100
+              135.7043853482,35.0861193341,100
+              135.7045295315,35.0863689964,100
+              135.7047197825,35.0865013709,100
+              135.7048954910,35.0864895471,100
+              135.7051332859,35.0862770174,100
+              135.7054363470,35.0859494299,100
+              135.7056735511,35.0856309761,100
+              135.7058181234,35.0854480789,100
+              135.7058967495,35.0852631193,100
+              135.7064716842,35.0854303038,100
+              135.7071290851,35.0856040934,100
+              135.7073297031,35.0856282435,100
+              135.7074577783,35.0854453747,100
+              135.7075861490,35.0853120163,100
+              135.7077396150,35.0852530190,100
+              135.7078936125,35.0852863510,100
+              135.7080061907,35.0852814823,100
+              135.7079779658,35.0851464063,100
+              135.7078310993,35.0849079393,100
+              135.7077726728,35.0847729304,100
+              135.7079096539,35.0847117093,100
+              135.7081761676,35.0847267216,100
+              135.7086738439,35.0848265213,100
+              135.7089654717,35.0849180048,100
+              135.7091858625,35.0850390360,100
+              135.7093648449,35.0851241200,100
+              135.7095766675,35.0851842813,100
+              135.7093631892,35.0856435119,100
+              135.7090391091,35.0860377533,100
+              135.7087753867,35.0865357370,100
+              135.7086077495,35.0869502801,100
+              135.7083385762,35.0872859830,100
+              135.7081463341,35.0875089792,100
+              135.7081104352,35.0876482649,100
+              135.7071161674,35.0881003149,100
+              135.7070293218,35.0878905169,100
+              135.7068903776,35.0879358157,100
+              135.7068761144,35.0880499419,100
+              135.7067513738,35.0880039321,100
+              135.7065846897,35.0880492342,100
+              135.7062787367,35.0882308930,100
+              135.7061670664,35.0884130949,100
+              135.7061388178,35.0885499342,100
+              135.7060692744,35.0885954010,100
+              135.7058888708,35.0885949619,100
+              135.7056948718,35.0885146264,100
+              135.7055288778,35.0883660456,100
+              135.7054866254,35.0885369368,100
+              135.7054301088,35.0888218834,100
+              135.7054016959,35.0890043583,100
+              135.7053179860,35.0891296538,100
+              135.7050677105,35.0892659514,100
+              135.7045948156,35.0895612896,100
+              135.7043305340,35.0897317793,100
+              135.7042465152,35.0899367949,100
+              135.7042039540,35.0901990989,100
+              135.7042178345,35.0905220365,100
+              135.7042137298,35.0906213971,100
+              135.7041823786,35.0907083676,100
+              135.7040830755,35.0908439062,100
+              135.7039295991,35.0909253652,100
+              135.7038422721,35.0909888167,100
+              135.7036810225,35.0911890659,100
+              135.7035389588,35.0912892869,100
+              135.7034034342,35.0913640291,100
+              135.7033062011,35.0914476682,100
+              135.7031883321,35.0915869633,100
+              135.7031004633,35.0918956375,100
+              135.7030873751,35.0920026532,100
+              135.7030384364,35.0920179560,100
+              135.7028274821,35.0920339884,100
+              135.7024442007,35.0921537579,100
+              135.7022087346,35.0922067029,100
+              135.7020628781,35.0922826151,100
+              135.7019607202,35.0923534238,100
+              135.7016749728,35.0925432936,100
+              135.7016101066,35.0926204624,100
+              135.7014124840,35.0929235832,100
+              135.7013731424,35.0930923680,100
+              135.7013929975,35.0931996768,100
+              135.7014938937,35.0933539474,100
+              135.7014674709,35.0933802222,100
+              135.7013999664,35.0933456878,100
+              135.7012232607,35.0933147575,100
+              135.7011728605,35.0933367465,100
+              135.7010716699,35.0935117881,100
+              135.7010360250,35.0936117765,100
+              135.7008400130,35.0937417922,100
+              135.7003770526,35.0939667881,100
+              135.7001392494,35.0941421246,100
+              135.6999101677,35.0942807907,100
+              135.6997601624,35.0943588743,100
+              135.6995910588,35.0943752168,100
+              135.6994713032,35.0943471020,100
+              135.6993259208,35.0942853295,100
+              135.6991830131,35.0941914485,100
+              135.6990225344,35.0941278774,100
+              135.6989419584,35.0941474671,100
+              135.6986439174,35.0943091296,100
+              135.6985816531,35.0944996196,100
+              135.6985194686,35.0945802448,100
+              135.6980301500,35.0947226268,100
+              135.6978272379,35.0948040973,100
+              135.6976817325,35.0949042328,100
+              135.6976167707,35.0949887219,100
+              135.6976046721,35.0951222169,100
+              135.6976863047,35.0951776334,100
+              135.6977614524,35.0953074727,100
+              135.6979000467,35.0954159200,100
+              135.6982223892,35.0955932067,100
+              135.6984975217,35.0957576998,100
+              135.6986847897,35.0959019722,100
+              135.6983166718,35.0960925419,100
+              135.6981740793,35.0962284587,100
+              135.6980871587,35.0962541585,100
+              135.6979841669,35.0963512282,100
+              135.6979680476,35.0964420365,100
+              135.6979045858,35.0965261761,100
+              135.6979120645,35.0966430298,100
+              135.6977904748,35.0967289265,100
+              135.6976122889,35.0968083430,100
+              135.6973891480,35.0971184995,100
+              135.6973177864,35.0971657170,100
+              135.6972079039,35.0972722772,100
+              135.6969497396,35.0972759981,100
+              135.6967632055,35.0973119414,100
+              135.6965699616,35.0973366003,100
+              135.6961752264,35.0974392773,100
+              135.6959558069,35.0975211239,100
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name></name>
+      <visibility>1</visibility>
+      <open>0</open>
+      <styleUrl>#AddressShape1068</styleUrl>
+      <LookAt>
+        <heading>0.0</heading>
+        <tilt>0</tilt>
+        <range>5000.0</range>
+        <longitude>135.6938288889</longitude>
+        <latitude>35.1085975000</latitude>
+      </LookAt>
+      <ExtendedData>
+        <SchemaData schemaUrl="#Attr1068">
+          <SimpleData name="KEY_CODE">26101017014</SimpleData>
+          <SimpleData name="PREF">26</SimpleData>
+          <SimpleData name="CITY">101</SimpleData>
+          <SimpleData name="S_AREA">017014</SimpleData>
+          <SimpleData name="PREF_NAME">京都府</SimpleData>
+          <SimpleData name="CITY_NAME">京都市北区</SimpleData>
+          <SimpleData name="S_NAME">中川杉阪北尾</SimpleData>
+          <SimpleData name="KIGO_E"></SimpleData>
+          <SimpleData name="HCODE">8101</SimpleData>
+          <SimpleData name="AREA">3094056.732</SimpleData>
+          <SimpleData name="PERIMETER">7586.882</SimpleData>
+          <SimpleData name="R2KAxx">433</SimpleData>
+          <SimpleData name="R2KAxx_ID">432</SimpleData>
+          <SimpleData name="KIHON1">0170</SimpleData>
+          <SimpleData name="DUMMY1">-</SimpleData>
+          <SimpleData name="KIHON2">14</SimpleData>
+          <SimpleData name="KEYCODE1">101017014</SimpleData>
+          <SimpleData name="KEYCODE2">101017014</SimpleData>
+          <SimpleData name="AREA_MAX_F">M</SimpleData>
+          <SimpleData name="KIGO_D"></SimpleData>
+          <SimpleData name="N_KEN"></SimpleData>
+          <SimpleData name="N_CITY"></SimpleData>
+          <SimpleData name="KIGO_I"></SimpleData>
+          <SimpleData name="KBSUM">1</SimpleData>
+          <SimpleData name="JINKO">0</SimpleData>
+          <SimpleData name="SETAI">0</SimpleData>
+          <SimpleData name="X_CODE">135.69412</SimpleData>
+          <SimpleData name="Y_CODE">35.106714</SimpleData>
+          <SimpleData name="KCODE1">0170-14</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <MultiGeometry id="ID">
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              135.7042275964,35.1103306599,100
+              135.7041424200,35.1104691894,100
+              135.7039406101,35.1106758183,100
+              135.7036852572,35.1108163267,100
+              135.7034788085,35.1108472327,100
+              135.7030709606,35.1107986276,100
+              135.7028070514,35.1108219268,100
+              135.7027146303,35.1109129717,100
+              135.7028345423,35.1112187697,100
+              135.7030648187,35.1117627366,100
+              135.7031625587,35.1120795388,100
+              135.7030477332,35.1124586420,100
+              135.7025307973,35.1127757007,100
+              135.7017779558,35.1129542133,100
+              135.7011136173,35.1131002620,100
+              135.7006776581,35.1133486361,100
+              135.7004690140,35.1137511669,100
+              135.7001452421,35.1145463181,100
+              135.6998234677,35.1148458880,100
+              135.6990709696,35.1154051756,100
+              135.6986367190,35.1159666581,100
+              135.6980886572,35.1164590488,100
+              135.6979222361,35.1165444833,100
+              135.6975990154,35.1163821929,100
+              135.6971123152,35.1161635052,100
+              135.6963288842,35.1160938033,100
+              135.6951859174,35.1162893362,100
+              135.6945644250,35.1163503164,100
+              135.6941527951,35.1164818941,100
+              135.6939285152,35.1165778138,100
+              135.6936769129,35.1164030179,100
+              135.6934626881,35.1162782480,100
+              135.6931061658,35.1160028290,100
+              135.6922925933,35.1155361754,100
+              135.6917619504,35.1153191176,100
+              135.6912752350,35.1151026616,100
+              135.6908100169,35.1150396455,100
+              135.6902822200,35.1149510449,100
+              135.6898517152,35.1148029687,100
+              135.6892172335,35.1145663370,100
+              135.6886069348,35.1144855470,100
+              135.6880616448,35.1143155485,100
+              135.6874901723,35.1139536398,100
+              135.6870249297,35.1134986149,100
+              135.6865298081,35.1131604190,100
+              135.6861327004,35.1129902304,100
+              135.6858612770,35.1127159921,100
+              135.6856716335,35.1123370301,100
+              135.6853702148,35.1119227053,100
+              135.6851665039,35.1118228755,100
+              135.6848529842,35.1115931056,100
+              135.6846169019,35.1113351577,100
+              135.6843262398,35.1109322043,100
+              135.6842637079,35.1106429454,100
+              135.6842551718,35.1102643862,100
+              135.6841876056,35.1099525075,100
+              135.6840476757,35.1095584656,100
+              135.6839587919,35.1089556745,100
+              135.6837435179,35.1082293799,100
+              135.6836242187,35.1078987732,100
+              135.6835882484,35.1073890803,100
+              135.6834099921,35.1063367400,100
+              135.6830835565,35.1055480390,100
+              135.6828861849,35.1051463801,100
+              135.6827076472,35.1041097414,100
+              135.6825711981,35.1038126824,100
+              135.6828948970,35.1035537272,100
+              135.6833327134,35.1033482395,100
+              135.6846004006,35.1026883393,100
+              135.6855277471,35.1019019062,100
+              135.6860396367,35.1020894341,100
+              135.6865116563,35.1022155872,100
+              135.6871152537,35.1022152417,100
+              135.6873903766,35.1021786941,100
+              135.6878401364,35.1020220974,100
+              135.6882860190,35.1017452734,100
+              135.6885491918,35.1015252354,100
+              135.6886348108,35.1014381276,100
+              135.6887178972,35.1012839683,100
+              135.6886830327,35.1012746533,100
+              135.6884691380,35.1014038283,100
+              135.6883651986,35.1014230701,100
+              135.6882213620,35.1013985447,100
+              135.6879674149,35.1012917624,100
+              135.6878638293,35.1012349442,100
+              135.6877871119,35.1011715756,100
+              135.6877416225,35.1010313827,100
+              135.6877705140,35.1009775118,100
+              135.6881602698,35.1007887168,100
+              135.6883512902,35.1007257533,100
+              135.6885466270,35.1005975175,100
+              135.6886521777,35.1004570779,100
+              135.6888102048,35.1001435982,100
+              135.6888881376,35.1001172475,100
+              135.6890477236,35.1000951202,100
+              135.6890620734,35.0998456404,100
+              135.6890965658,35.0995783236,100
+              135.6891189266,35.0995001384,100
+              135.6893081554,35.0993656182,100
+              135.6894847514,35.0993031094,100
+              135.6895188851,35.0992674207,100
+              135.6895374688,35.0991108426,100
+              135.6896319851,35.0989753755,100
+              135.6898614844,35.0987048951,100
+              135.6902657746,35.0983035887,100
+              135.6904260057,35.0981823029,100
+              135.6904859200,35.0981157632,100
+              135.6905526370,35.0980059298,100
+              135.6907340642,35.0976357450,100
+              135.6907880398,35.0975528508,100
+              135.6909187381,35.0972277500,100
+              135.6910648132,35.0970871311,100
+              135.6912849831,35.0969484608,100
+              135.6915181087,35.0968684173,100
+              135.6915840151,35.0969180938,100
+              135.6917042139,35.0969654439,100
+              135.6917917749,35.0969872160,100
+              135.6919906768,35.0969502552,100
+              135.6921069051,35.0968849143,100
+              135.6922526325,35.0967678862,100
+              135.6924419412,35.0966778698,100
+              135.6926561227,35.0966275666,100
+              135.6928236279,35.0966280615,100
+              135.6929020985,35.0966632609,100
+              135.6930218032,35.0967980059,100
+              135.6930819594,35.0969192181,100
+              135.6931031848,35.0970766017,100
+              135.6929914706,35.0973168906,100
+              135.6929867685,35.0974120228,100
+              135.6930225285,35.0975087358,100
+              135.6930935856,35.0975850450,100
+              135.6933538834,35.0978321911,100
+              135.6933631511,35.0978576379,100
+              135.6936107641,35.0978746720,100
+              135.6937163120,35.0978357822,100
+              135.6937697844,35.0977894368,100
+              135.6938484916,35.0975529380,100
+              135.6939192587,35.0973952239,100
+              135.6939860118,35.0973316573,100
+              135.6941117113,35.0972770430,100
+              135.6943677862,35.0972243065,100
+              135.6946306418,35.0971801085,100
+              135.6948891632,35.0972011824,100
+              135.6950245042,35.0972448340,100
+              135.6951245201,35.0973111434,100
+              135.6952244233,35.0974373140,100
+              135.6952834402,35.0974908443,100
+              135.6954283413,35.0975390970,100
+              135.6956092043,35.0975662425,100
+              135.6957588715,35.0975654202,100
+              135.6959558069,35.0975211239,100
+              135.6960500558,35.0975073456,100
+              135.6961226039,35.0975226687,100
+              135.6961985769,35.0975911005,100
+              135.6963125524,35.0977945617,100
+              135.6963799163,35.0978916347,100
+              135.6964365809,35.0979147344,100
+              135.6965692950,35.0978985166,100
+              135.6971264918,35.0977123681,100
+              135.6973686172,35.0976245197,100
+              135.6974822819,35.0975445201,100
+              135.6977219540,35.0974357488,100
+              135.6978803266,35.0972974771,100
+              135.6979303987,35.0973018275,100
+              135.6982146931,35.0975515577,100
+              135.6983385052,35.0975849662,100
+              135.6984546244,35.0975775785,100
+              135.6985643113,35.0975363713,100
+              135.6986911086,35.0974497122,100
+              135.6987684602,35.0973636343,100
+              135.6988793534,35.0972851751,100
+              135.6990351113,35.0972404903,100
+              135.6992149797,35.0972405144,100
+              135.6993147933,35.0973221732,100
+              135.6994370002,35.0975262862,100
+              135.6995526566,35.0977584813,100
+              135.6996736951,35.0979480128,100
+              135.6998633414,35.0981409543,100
+              135.7000499200,35.0984595957,100
+              135.7001538265,35.0986478162,100
+              135.7002521239,35.0987406687,100
+              135.7004345863,35.0986996394,100
+              135.7005273816,35.0986909250,100
+              135.7007554280,35.0985803589,100
+              135.7009361883,35.0985122111,100
+              135.7011446797,35.0984770209,100
+              135.7013447198,35.0984563864,100
+              135.7014665568,35.0984322499,100
+              135.7015467886,35.0984911814,100
+              135.7014884064,35.0986466765,100
+              135.7014397626,35.0990003006,100
+              135.7015198638,35.0991195161,100
+              135.7016612448,35.0992245863,100
+              135.7018128937,35.0992807364,100
+              135.7020122838,35.0993103832,100
+              135.7022374743,35.0993085433,100
+              135.7024095892,35.0992735422,100
+              135.7026445956,35.0992048214,100
+              135.7027027184,35.0992229231,100
+              135.7028365138,35.0993826231,100
+              135.7030097376,35.0996233375,100
+              135.7031320375,35.0998224470,100
+              135.7031912672,35.0999617520,100
+              135.7032047702,35.1001332698,100
+              135.7031837682,35.1002666735,100
+              135.7031964413,35.1003468487,100
+              135.7032764521,35.1005759260,100
+              135.7033558931,35.1008986664,100
+              135.7035365561,35.1010972145,100
+              135.7035863475,35.1015335485,100
+              135.7035926364,35.1016796253,100
+              135.7035410576,35.1017902069,100
+              135.7033267711,35.1019515885,100
+              135.7032255711,35.1020746543,100
+              135.7032125204,35.1021770905,100
+              135.7032209744,35.1023170456,100
+              135.7031775888,35.1025325098,100
+              135.7031579707,35.1027155664,100
+              135.7031721782,35.1028341263,100
+              135.7032445953,35.1029650837,100
+              135.7033908315,35.1031700268,100
+              135.7034127983,35.1032221242,100
+              135.7033539259,35.1035181189,100
+              135.7031584124,35.1037118013,100
+              135.7029672976,35.1038852828,100
+              135.7029499139,35.1039527780,100
+              135.7029982523,35.1040407876,100
+              135.7032787884,35.1047055171,100
+              135.7032038780,35.1048801989,100
+              135.7031152543,35.1051852760,100
+              135.7030548770,35.1054525324,100
+              135.7031036524,35.1056154049,100
+              135.7032858293,35.1058297333,100
+              135.7033484474,35.1059860901,100
+              135.7032294164,35.1063043327,100
+              135.7031126936,35.1069086480,100
+              135.7032361584,35.1073091770,100
+              135.7034067369,35.1074196694,100
+              135.7036868978,35.1075385988,100
+              135.7036782183,35.1076938653,100
+              135.7034782134,35.1080785325,100
+              135.7034899621,35.1083084998,100
+              135.7035609404,35.1084581857,100
+              135.7038077519,35.1085990760,100
+              135.7039301292,35.1087855798,100
+              135.7040832054,35.1090806126,100
+              135.7040666780,35.1093507228,100
+              135.7039739393,35.1095904352,100
+              135.7038661534,35.1097601088,100
+              135.7037966219,35.1099393819,100
+              135.7038679904,35.1100710400,100
+              135.7039429835,35.1101599588,100
+              135.7042275964,35.1103306599,100
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name></name>
+      <visibility>1</visibility>
+      <open>0</open>
+      <styleUrl>#AddressShape1068</styleUrl>
+      <LookAt>
+        <heading>0.0</heading>
+        <tilt>0</tilt>
+        <range>5000.0</range>
+        <longitude>135.7052616667</longitude>
+        <latitude>35.1258897222</latitude>
+      </LookAt>
+      <ExtendedData>
+        <SchemaData schemaUrl="#Attr1068">
+          <SimpleData name="KEY_CODE">26101017015</SimpleData>
+          <SimpleData name="PREF">26</SimpleData>
+          <SimpleData name="CITY">101</SimpleData>
+          <SimpleData name="S_AREA">017015</SimpleData>
+          <SimpleData name="PREF_NAME">京都府</SimpleData>
+          <SimpleData name="CITY_NAME">京都市北区</SimpleData>
+          <SimpleData name="S_NAME">中川真弓善福</SimpleData>
+          <SimpleData name="KIGO_E"></SimpleData>
+          <SimpleData name="HCODE">8101</SimpleData>
+          <SimpleData name="AREA">4038887.887</SimpleData>
+          <SimpleData name="PERIMETER">13984.805</SimpleData>
+          <SimpleData name="R2KAxx">434</SimpleData>
+          <SimpleData name="R2KAxx_ID">433</SimpleData>
+          <SimpleData name="KIHON1">0170</SimpleData>
+          <SimpleData name="DUMMY1">-</SimpleData>
+          <SimpleData name="KIHON2">15</SimpleData>
+          <SimpleData name="KEYCODE1">101017015</SimpleData>
+          <SimpleData name="KEYCODE2">101017015</SimpleData>
+          <SimpleData name="AREA_MAX_F">M</SimpleData>
+          <SimpleData name="KIGO_D"></SimpleData>
+          <SimpleData name="N_KEN"></SimpleData>
+          <SimpleData name="N_CITY"></SimpleData>
+          <SimpleData name="KIGO_I"></SimpleData>
+          <SimpleData name="KBSUM">1</SimpleData>
+          <SimpleData name="JINKO">0</SimpleData>
+          <SimpleData name="SETAI">0</SimpleData>
+          <SimpleData name="X_CODE">135.70105</SimpleData>
+          <SimpleData name="Y_CODE">35.124293</SimpleData>
+          <SimpleData name="KCODE1">0170-15</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <MultiGeometry id="ID">
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              135.7019399703,35.1371882231,100
+              135.7017125178,35.1372424664,100
+              135.7014161889,35.1372882320,100
+              135.7010844454,35.1374602542,100
+              135.7006840672,35.1376211220,100
+              135.7003298872,35.1375903346,100
+              135.6998960110,35.1375033656,100
+              135.6995141850,35.1373779290,100
+              135.6992336866,35.1371553413,100
+              135.6990607911,35.1371714704,100
+              135.6989183322,35.1372867607,100
+              135.6986773161,35.1375216731,100
+              135.6983208707,35.1377005274,100
+              135.6978104961,35.1377782981,100
+              135.6972421363,35.1377118369,100
+              135.6967064089,35.1374942144,100
+              135.6962257871,35.1373644712,100
+              135.6958578160,35.1372930424,100
+              135.6954430238,35.1371495891,100
+              135.6949020902,35.1370559551,100
+              135.6945644096,35.1370295999,100
+              135.6944432937,35.1368675260,100
+              135.6943438964,35.1365994488,100
+              135.6942827720,35.1362591237,100
+              135.6940159513,35.1359913748,100
+              135.6940288230,35.1355967932,100
+              135.6939950202,35.1351955431,100
+              135.6938047154,35.1347607923,100
+              135.6933179762,35.1343288749,100
+              135.6928450196,35.1339262212,100
+              135.6923064660,35.1336431969,100
+              135.6919412691,35.1335627470,100
+              135.6916418663,35.1334596453,100
+              135.6914463960,35.1331714435,100
+              135.6912122103,35.1327435521,100
+              135.6910301041,35.1322929763,100
+              135.6908347378,35.1320521029,100
+              135.6905159849,35.1318701413,100
+              135.6903536537,35.1316787928,100
+              135.6902294877,35.1313633775,100
+              135.6901189790,35.1310525754,100
+              135.6901075365,35.1306988556,100
+              135.6900928351,35.1304823215,100
+              135.6899957489,35.1302669139,100
+              135.6898765111,35.1299295388,100
+              135.6898147672,35.1295997060,100
+              135.6898156338,35.1292955990,100
+              135.6897967048,35.1290182049,100
+              135.6896293022,35.1286215458,100
+              135.6895670111,35.1283806626,100
+              135.6895480208,35.1283072278,100
+              135.6896208358,35.1279748513,100
+              135.6899206055,35.1272897125,100
+              135.6901474151,35.1266800970,100
+              135.6901773639,35.1262975330,100
+              135.6900938042,35.1256970537,100
+              135.6900899464,35.1254875172,100
+              135.6901875984,35.1251486512,100
+              135.6903274578,35.1248915903,100
+              135.6904204910,35.1243792453,100
+              135.6903981472,35.1240026746,100
+              135.6905112615,35.1237113873,100
+              135.6906811270,35.1234637682,100
+              135.6909669708,35.1233123687,100
+              135.6911532104,35.1232000852,100
+              135.6913536427,35.1229326118,100
+              135.6917392518,35.1220774514,100
+              135.6921918783,35.1211669595,100
+              135.6925749904,35.1205618824,100
+              135.6928862900,35.1201112137,100
+              135.6930231896,35.1197301199,100
+              135.6930468207,35.1191221931,100
+              135.6931014098,35.1187399892,100
+              135.6934011244,35.1183162162,100
+              135.6936597533,35.1181531977,100
+              135.6938732445,35.1179174553,100
+              135.6938879194,35.1176067741,100
+              135.6938010149,35.1171662530,100
+              135.6937514889,35.1167757581,100
+              135.6939285152,35.1165778138,100
+              135.6941527951,35.1164818941,100
+              135.6945644250,35.1163503164,100
+              135.6951859174,35.1162893362,100
+              135.6963288842,35.1160938033,100
+              135.6971123152,35.1161635052,100
+              135.6975990154,35.1163821929,100
+              135.6979222361,35.1165444833,100
+              135.6980886572,35.1164590488,100
+              135.6986367190,35.1159666581,100
+              135.6990709696,35.1154051756,100
+              135.6998234677,35.1148458880,100
+              135.7001452421,35.1145463181,100
+              135.7004690140,35.1137511669,100
+              135.7006776581,35.1133486361,100
+              135.7011136173,35.1131002620,100
+              135.7017779558,35.1129542133,100
+              135.7025307973,35.1127757007,100
+              135.7030477332,35.1124586420,100
+              135.7031625587,35.1120795388,100
+              135.7030648187,35.1117627366,100
+              135.7028345423,35.1112187697,100
+              135.7027146303,35.1109129717,100
+              135.7028070514,35.1108219268,100
+              135.7030709606,35.1107986276,100
+              135.7034788085,35.1108472327,100
+              135.7036852572,35.1108163267,100
+              135.7039406101,35.1106758183,100
+              135.7041424200,35.1104691894,100
+              135.7042275964,35.1103306599,100
+              135.7043824697,35.1101391282,100
+              135.7046001848,35.1099597227,100
+              135.7048760787,35.1097541893,100
+              135.7050510588,35.1095178450,100
+              135.7052325052,35.1092343320,100
+              135.7058863859,35.1086601242,100
+              135.7065545678,35.1080568633,100
+              135.7075184170,35.1082889895,100
+              135.7079754574,35.1084801676,100
+              135.7083137781,35.1087080318,100
+              135.7089637784,35.1091249593,100
+              135.7092919346,35.1094472354,100
+              135.7096698918,35.1097499817,100
+              135.7100982961,35.1098663602,100
+              135.7103054350,35.1099346740,100
+              135.7103435900,35.1100816001,100
+              135.7102582439,35.1102290778,100
+              135.7100095229,35.1105837764,100
+              135.7096677856,35.1113268567,100
+              135.7096493110,35.1115585799,100
+              135.7096967247,35.1117890570,100
+              135.7098566714,35.1121517799,100
+              135.7099909558,35.1124285226,100
+              135.7102298564,35.1130896863,100
+              135.7105111058,35.1138280663,100
+              135.7105583372,35.1143355964,100
+              135.7104780506,35.1146385883,100
+              135.7103361688,35.1148663599,100
+              135.7099600957,35.1151404070,100
+              135.7098780019,35.1152631749,100
+              135.7098782058,35.1153870545,100
+              135.7099434236,35.1155524288,100
+              135.7101643333,35.1158867030,100
+              135.7101474438,35.1165781028,100
+              135.7102357392,35.1168226202,100
+              135.7103799181,35.1170183942,100
+              135.7104084727,35.1172328375,100
+              135.7104630579,35.1175151630,100
+              135.7105433600,35.1177483219,100
+              135.7107279254,35.1179829954,100
+              135.7108055935,35.1182093873,100
+              135.7108148497,35.1184280105,100
+              135.7104408295,35.1188687638,100
+              135.7104135057,35.1189968029,100
+              135.7104700334,35.1191846214,100
+              135.7106405254,35.1195699722,100
+              135.7105600700,35.1202829883,100
+              135.7103753021,35.1208615994,100
+              135.7104067040,35.1210715453,100
+              135.7105048100,35.1212396041,100
+              135.7107397352,35.1215606002,100
+              135.7112909518,35.1222532065,100
+              135.7114069905,35.1224846192,100
+              135.7113879744,35.1226082439,100
+              135.7112594827,35.1228519689,100
+              135.7111399966,35.1230575445,100
+              135.7110305432,35.1233106112,100
+              135.7111096379,35.1236022925,100
+              135.7111643314,35.1238801831,100
+              135.7110497543,35.1241151391,100
+              135.7108389812,35.1243554316,100
+              135.7106287013,35.1245710066,100
+              135.7105065924,35.1249049637,100
+              135.7103641705,35.1254256458,100
+              135.7101022015,35.1260211921,100
+              135.7097029002,35.1270225672,100
+              135.7094632561,35.1274652672,100
+              135.7094438728,35.1276069197,100
+              135.7095385662,35.1278087059,100
+              135.7096671876,35.1279614834,100
+              135.7098032804,35.1282855557,100
+              135.7098292553,35.1284304864,100
+              135.7098623961,35.1286152961,100
+              135.7098055632,35.1289772323,100
+              135.7095253950,35.1293878003,100
+              135.7092430468,35.1297713165,100
+              135.7090198408,35.1298132577,100
+              135.7088426403,35.1298873509,100
+              135.7087671572,35.1300867649,100
+              135.7084955041,35.1302158509,100
+              135.7082683399,35.1301834087,100
+              135.7079158299,35.1302392682,100
+              135.7077298820,35.1303379898,100
+              135.7075960907,35.1305704369,100
+              135.7073367180,35.1309024524,100
+              135.7069461270,35.1310941452,100
+              135.7066392068,35.1313207574,100
+              135.7064420398,35.1315105148,100
+              135.7063546555,35.1316978571,100
+              135.7064382302,35.1322139434,100
+              135.7063371340,35.1324057601,100
+              135.7062277636,35.1325795985,100
+              135.7062090640,35.1327915436,100
+              135.7062425439,35.1330236843,100
+              135.7062100347,35.1332018603,100
+              135.7060267624,35.1334660239,100
+              135.7053703022,35.1344278496,100
+              135.7053159996,35.1346759802,100
+              135.7052614868,35.1348451608,100
+              135.7051767157,35.1349715885,100
+              135.7050507088,35.1350801002,100
+              135.7048012128,35.1352045862,100
+              135.7044720229,35.1352774688,100
+              135.7041484740,35.1354201594,100
+              135.7038850402,35.1354567857,100
+              135.7035776335,35.1354619660,100
+              135.7032760984,35.1356272440,100
+              135.7025727011,35.1364989442,100
+              135.7022357494,35.1367904710,100
+              135.7020798640,35.1370342590,100
+              135.7019399703,35.1371882231,100
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+        <innerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              135.6957906349,35.1289368921,100
+              135.6959909896,35.1289374670,100
+              135.6961580405,35.1289556356,100
+              135.6962934305,35.1290454223,100
+              135.6963408677,35.1291407625,100
+              135.6964193365,35.1291958944,100
+              135.6965381657,35.1291570347,100
+              135.6965894884,35.1290653938,100
+              135.6966348043,35.1288655571,100
+              135.6967063988,35.1287224129,100
+              135.6968109915,35.1287080965,100
+              135.6971398317,35.1286023609,100
+              135.6973943627,35.1284005028,100
+              135.6982666626,35.1277396925,100
+              135.6985672317,35.1274082832,100
+              135.6989931527,35.1271214121,100
+              135.6992722031,35.1270330032,100
+              135.6996529065,35.1268085617,100
+              135.6996972798,35.1266537254,100
+              135.6997671963,35.1264587371,100
+              135.6999549995,35.1262698827,100
+              135.7002677309,35.1260130171,100
+              135.7004397258,35.1257923604,100
+              135.7004981187,35.1256242476,100
+              135.7004871867,35.1253559555,100
+              135.7006046645,35.1251165728,100
+              135.7008721093,35.1246607755,100
+              135.7008405651,35.1243268631,100
+              135.7011300500,35.1238668952,100
+              135.7012399476,35.1235958003,100
+              135.7012549129,35.1231364281,100
+              135.7013176977,35.1230201621,100
+              135.7014331364,35.1228798685,100
+              135.7016193391,35.1227676382,100
+              135.7016818090,35.1226671486,100
+              135.7016768644,35.1225071217,100
+              135.7017529071,35.1222806674,100
+              135.7020060934,35.1217165171,100
+              135.7021570320,35.1215834240,100
+              135.7022888214,35.1214478895,100
+              135.7024354941,35.1212562595,100
+              135.7025662659,35.1211702339,100
+              135.7027097365,35.1211339621,100
+              135.7028899795,35.1210441133,100
+              135.7028857338,35.1208503535,100
+              135.7029877679,35.1206940400,100
+              135.7031403380,35.1204822121,100
+              135.7033510865,35.1201112159,100
+              135.7034837934,35.1197977140,100
+              135.7034836873,35.1195363641,100
+              135.7035037787,35.1193609130,100
+              135.7035615663,35.1192198502,100
+              135.7039121428,35.1188553387,100
+              135.7042354364,35.1183484990,100
+              135.7044128202,35.1179973663,100
+              135.7045348030,35.1178030767,100
+              135.7047918079,35.1175836930,100
+              135.7050325892,35.1173527888,100
+              135.7053064116,35.1171156270,100
+              135.7055469653,35.1168937356,100
+              135.7056181023,35.1166379816,100
+              135.7056403827,35.1162214668,100
+              135.7057475877,35.1159459401,100
+              135.7058877210,35.1158037381,100
+              135.7061980596,35.1156594122,100
+              135.7064364669,35.1156763280,100
+              135.7066826867,35.1157136153,100
+              135.7068378235,35.1156414521,100
+              135.7070275750,35.1154887343,100
+              135.7072388557,35.1152235975,100
+              135.7073829222,35.1150228793,100
+              135.7074427958,35.1149133712,100
+              135.7075923860,35.1148456294,100
+              135.7076406923,35.1147652490,100
+              135.7075020386,35.1144343361,100
+              135.7074456498,35.1142398249,100
+              135.7073122887,35.1140531572,100
+              135.7067527371,35.1136397446,100
+              135.7061821493,35.1132284167,100
+              135.7054567358,35.1126076858,100
+              135.7051589200,35.1124119544,100
+              135.7050232834,35.1123357053,100
+              135.7049131754,35.1123521292,100
+              135.7048700552,35.1125813308,100
+              135.7048374665,35.1128309109,100
+              135.7047894074,35.1130329865,100
+              135.7047960672,35.1132425898,100
+              135.7048499703,35.1134235742,100
+              135.7050005025,35.1135766233,100
+              135.7059666344,35.1141017381,100
+              135.7065428035,35.1143734967,100
+              135.7068069093,35.1146092169,100
+              135.7068495627,35.1148035538,100
+              135.7067172452,35.1149661999,100
+              135.7064037212,35.1151329138,100
+              135.7061681046,35.1152467150,100
+              135.7059058792,35.1154548218,100
+              135.7056412571,35.1155118595,100
+              135.7052158096,35.1156500578,100
+              135.7050548736,35.1158685500,100
+              135.7049782723,35.1161242915,100
+              135.7049263973,35.1165110134,100
+              135.7048371462,35.1167147492,100
+              135.7047093614,35.1167895127,100
+              135.7045212652,35.1168612411,100
+              135.7038695620,35.1175908822,100
+              135.7037717227,35.1178103006,100
+              135.7035076283,35.1182413654,100
+              135.7033028826,35.1184546765,100
+              135.7032421997,35.1186025629,100
+              135.7031525140,35.1186936151,100
+              135.7029113181,35.1188118332,100
+              135.7026961171,35.1190002573,100
+              135.7026079330,35.1191499774,100
+              135.7025640104,35.1192845235,100
+              135.7025992910,35.1194359547,100
+              135.7026794220,35.1196758801,100
+              135.7026302870,35.1199297872,100
+              135.7025511404,35.1201741924,100
+              135.7024089310,35.1202825859,100
+              135.7022179012,35.1203632513,100
+              135.7020416893,35.1205229748,100
+              135.7016642200,35.1209929359,100
+              135.7015435032,35.1211242009,100
+              135.7010256379,35.1212159647,100
+              135.7005696709,35.1212342811,100
+              135.7004310846,35.1212998615,100
+              135.7004640336,35.1214310112,100
+              135.7006378634,35.1215191245,100
+              135.7008598353,35.1216686987,100
+              135.7009354089,35.1218635516,100
+              135.7009319198,35.1220324323,100
+              135.7007256523,35.1224508381,100
+              135.7003602919,35.1229975985,100
+              135.7001411403,35.1233752656,100
+              135.6999444259,35.1233318901,100
+              135.6996914284,35.1233553541,100
+              135.6993975019,35.1233669555,100
+              135.6992396084,35.1234367840,100
+              135.6991770552,35.1235417813,100
+              135.6992245432,35.1236348656,100
+              135.6994120909,35.1237231537,100
+              135.6996254168,35.1237599504,100
+              135.6997352075,35.1238922062,100
+              135.6997440404,35.1239959002,100
+              135.6995699998,35.1245815166,100
+              135.6995077317,35.1252024111,100
+              135.6994420022,35.1255934861,100
+              135.6993421306,35.1259097516,100
+              135.6991030070,35.1261902490,100
+              135.6986850272,35.1264929851,100
+              135.6983463561,35.1268081008,100
+              135.6981245916,35.1270460302,100
+              135.6980883415,35.1272054648,100
+              135.6980749441,35.1273224166,100
+              135.6974386402,35.1278271002,100
+              135.6971565335,35.1280619228,100
+              135.6967849057,35.1282458704,100
+              135.6964860054,35.1283633014,100
+              135.6964634375,35.1283981778,100
+              135.6964065997,35.1284860721,100
+              135.6963519529,35.1286069330,100
+              135.6962192860,35.1286501251,100
+              135.6960098960,35.1286877008,100
+              135.6958415186,35.1287326342,100
+              135.6957517117,35.1288281923,100
+              135.6957477442,35.1288867086,100
+              135.6957906349,35.1289368921,100
+            </coordinates>
+          </LinearRing>
+        </innerBoundaryIs>
+      </Polygon>
+      </MultiGeometry>
+    </Placemark>
+
+
+
+
+<!-- 貼り付けここまで -->
+
+  </Folder>
+</Document>
+</kml>

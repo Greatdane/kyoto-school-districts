@@ -1,0 +1,493 @@
+{
+  "_comment": "City-wide elementary-school registry. `order` fixes legend/colour order; each ward uses the subset present in its data. Colours are assigned per ward from `palette` by position, so a ward's schools are always mutually distinct. Add new schools with scripts/register_schools.py.",
+  "palette": [
+    "#e6194B",
+    "#3cb44b",
+    "#4363d8",
+    "#f58231",
+    "#911eb4",
+    "#1f9ed1",
+    "#f032e6",
+    "#9A6324",
+    "#2aa198",
+    "#808000",
+    "#800000",
+    "#ffe119",
+    "#42d4f4",
+    "#bfef45",
+    "#fabed4",
+    "#469990",
+    "#dcbeff",
+    "#fffac8",
+    "#aaffc3",
+    "#ffd8b1",
+    "#000075",
+    "#a9a9a9",
+    "#f4d03f",
+    "#7f8c8d"
+  ],
+  "schools": {
+    "御所南": {
+      "romaji": "Gosho-minami"
+    },
+    "高倉": {
+      "romaji": "Takakura"
+    },
+    "洛中": {
+      "romaji": "Rakuchū"
+    },
+    "御所東": {
+      "romaji": "Gosho-higashi"
+    },
+    "朱雀第一": {
+      "romaji": "Suzaku Daiichi (1)"
+    },
+    "朱雀第二": {
+      "romaji": "Suzaku Daini (2)"
+    },
+    "朱雀第三": {
+      "romaji": "Suzaku Daisan (3)"
+    },
+    "朱雀第四": {
+      "romaji": "Suzaku Daiyon (4)"
+    },
+    "朱雀第六": {
+      "romaji": "Suzaku Dairoku (6)"
+    },
+    "朱雀第七": {
+      "romaji": "Suzaku Daishichi (7)"
+    },
+    "朱雀第八": {
+      "romaji": "Suzaku Daihachi (8)"
+    },
+    "京極": {
+      "romaji": "Kyougoku"
+    },
+    "正親": {
+      "romaji": "Masachika"
+    },
+    "新町": {
+      "romaji": "Shinmachi"
+    },
+    "二条城北": {
+      "romaji": "Nijou-Jouhoku"
+    },
+    "西陣中央": {
+      "romaji": "Nishijin-Chuuou"
+    },
+    "乾隆": {
+      "romaji": "Kenryuu"
+    },
+    "室町": {
+      "romaji": "Muromachi"
+    },
+    "翔鸞": {
+      "romaji": "Shouran"
+    },
+    "仁和": {
+      "romaji": "Niwa"
+    },
+    "錦林": {
+      "romaji": "Kinrin"
+    },
+    "第三錦林": {
+      "romaji": "Daisan-Kinrin"
+    },
+    "修学院": {
+      "romaji": "Shuugakuin"
+    },
+    "修学院第二": {
+      "romaji": "Shuugakuin-Daini"
+    },
+    "明徳": {
+      "romaji": "Akinori"
+    },
+    "市原野": {
+      "romaji": "Ichihara-No"
+    },
+    "岩倉南": {
+      "romaji": "Iwakura-Minami"
+    },
+    "岩倉北": {
+      "romaji": "Iwakura-Kita"
+    },
+    "大原小中": {
+      "romaji": "Oohara-Konaka"
+    },
+    "上高野": {
+      "romaji": "Ue-Takano"
+    },
+    "葵": {
+      "romaji": "Aoi"
+    },
+    "北白川": {
+      "romaji": "Kitashirakawa"
+    },
+    "下鴨": {
+      "romaji": "Shimogamo"
+    },
+    "第四錦林": {
+      "romaji": "Daiyon-Kinrin"
+    },
+    "養徳": {
+      "romaji": "You-Toku"
+    },
+    "養正": {
+      "romaji": "You-Sei"
+    },
+    "花背小中": {
+      "romaji": "Hanase-Konaka"
+    },
+    "松ケ崎": {
+      "romaji": "Matsu-Ke-Saki"
+    },
+    "八瀬": {
+      "romaji": "Yase"
+    },
+    "開睛小中": {
+      "romaji": "Kai-Sei-Konaka"
+    },
+    "安朱": {
+      "romaji": "Anshu"
+    },
+    "大塚": {
+      "romaji": "Ootsuka"
+    },
+    "小野": {
+      "romaji": "Ono"
+    },
+    "大宅": {
+      "romaji": "Ooya"
+    },
+    "音羽川": {
+      "romaji": "Otowa-Kawa"
+    },
+    "音羽": {
+      "romaji": "Otowa"
+    },
+    "山階": {
+      "romaji": "Yamashina"
+    },
+    "百々": {
+      "romaji": "Hyaku-(kurikaesi)"
+    },
+    "鏡山": {
+      "romaji": "Kagamiyama"
+    },
+    "勧修": {
+      "romaji": "Kanju"
+    },
+    "陵ケ岡": {
+      "romaji": "Ryou-Ke-Oka"
+    },
+    "西野": {
+      "romaji": "Nishino"
+    },
+    "山階南": {
+      "romaji": "Yamashina-Minami"
+    },
+    "洛央": {
+      "romaji": "Raku-Ou"
+    },
+    "梅小路": {
+      "romaji": "Umekouji"
+    },
+    "下京渉成": {
+      "romaji": "Shimogyou-Shousei"
+    },
+    "下京雅": {
+      "romaji": "Shimogyou-Masa"
+    },
+    "七条": {
+      "romaji": "Nanajou"
+    },
+    "光徳": {
+      "romaji": "Mitsunori"
+    },
+    "西大路": {
+      "romaji": "Nishiooji"
+    },
+    "七条第三": {
+      "romaji": "Nanajou-Daisan"
+    },
+    "九条弘道": {
+      "romaji": "Kyuujou-Hiromichi"
+    },
+    "上鳥羽": {
+      "romaji": "Ue-Toba"
+    },
+    "凌風小中": {
+      "romaji": "Ryoufuu-Konaka"
+    },
+    "唐橋": {
+      "romaji": "Karahashi"
+    },
+    "祥栄": {
+      "romaji": "Shouei"
+    },
+    "吉祥院": {
+      "romaji": "Kisshouin"
+    },
+    "祥豊": {
+      "romaji": "Shou-Yutaka"
+    },
+    "南大内": {
+      "romaji": "Minamioouchi"
+    },
+    "大藪": {
+      "romaji": "Ooyabu"
+    },
+    "久世西": {
+      "romaji": "Kuze-Nishi"
+    },
+    "九条塔南": {
+      "romaji": "Kyuujou-Tou-Minami"
+    },
+    "常磐野": {
+      "romaji": "Jouban-No"
+    },
+    "太秦": {
+      "romaji": "Uzumasa"
+    },
+    "南太秦": {
+      "romaji": "Minami-Uzumasa"
+    },
+    "嵯峨野": {
+      "romaji": "Sagano"
+    },
+    "宇多野": {
+      "romaji": "Utano"
+    },
+    "安井": {
+      "romaji": "Yasui"
+    },
+    "御室": {
+      "romaji": "Omuro"
+    },
+    "高雄": {
+      "romaji": "Takao"
+    },
+    "梅津": {
+      "romaji": "Umezu"
+    },
+    "梅津北": {
+      "romaji": "Umezu-Kita"
+    },
+    "葛野": {
+      "romaji": "Kuzuno"
+    },
+    "嵯峨": {
+      "romaji": "Saga"
+    },
+    "西院": {
+      "romaji": "Saiin"
+    },
+    "山ノ内": {
+      "romaji": "Yama-No-Nai"
+    },
+    "嵐山": {
+      "romaji": "Arashiyama"
+    },
+    "広沢": {
+      "romaji": "Hirosawa"
+    },
+    "宕陰小中": {
+      "romaji": "Touin-Konaka"
+    },
+    "金閣": {
+      "romaji": "Kinkaku"
+    },
+    "西京極": {
+      "romaji": "Nishikyougoku"
+    },
+    "西京極西": {
+      "romaji": "Nishikyougoku-Nishi"
+    },
+    "花園": {
+      "romaji": "Hanazono"
+    },
+    "嵐山東": {
+      "romaji": "Arashiyama-Higashi"
+    },
+    "松尾": {
+      "romaji": "Matsuo"
+    },
+    "川岡東": {
+      "romaji": "Kawaoka-Higashi"
+    },
+    "桂坂": {
+      "romaji": "Katsura-Saka"
+    },
+    "新林": {
+      "romaji": "Shin-Hayashi"
+    },
+    "大枝": {
+      "romaji": "Ooeda"
+    },
+    "大原野": {
+      "romaji": "Ooharano"
+    },
+    "上里": {
+      "romaji": "Uesato"
+    },
+    "境谷": {
+      "romaji": "Sakai-Tani"
+    },
+    "樫原": {
+      "romaji": "Kashihara"
+    },
+    "桂東": {
+      "romaji": "Katsurahigashi"
+    },
+    "桂徳": {
+      "romaji": "Keitoku"
+    },
+    "桂": {
+      "romaji": "Katsura"
+    },
+    "桂川": {
+      "romaji": "Katsuragawa"
+    },
+    "川岡": {
+      "romaji": "Kawaoka"
+    },
+    "松陽": {
+      "romaji": "Shouyou"
+    },
+    "伏見住吉": {
+      "romaji": "Fushimi-Sumiyoshi"
+    },
+    "伏見南浜": {
+      "romaji": "Fushimi-Minamihama"
+    },
+    "春日野": {
+      "romaji": "Kasugano"
+    },
+    "栄桜小中": {
+      "romaji": "Sakae-Sakura-Konaka"
+    },
+    "池田": {
+      "romaji": "Ikeda"
+    },
+    "池田東": {
+      "romaji": "Ikeda-Higashi"
+    },
+    "伏見板橋": {
+      "romaji": "Fushimi-Itabashi"
+    },
+    "稲荷": {
+      "romaji": "Inari"
+    },
+    "下鳥羽": {
+      "romaji": "Shimotori-Hane"
+    },
+    "竹田": {
+      "romaji": "Takeda"
+    },
+    "久我の杜": {
+      "romaji": "Kuga-No-Mori"
+    },
+    "神川": {
+      "romaji": "Kamikawa"
+    },
+    "羽束師": {
+      "romaji": "Hatsukashi"
+    },
+    "醍醐": {
+      "romaji": "Daigo"
+    },
+    "日野": {
+      "romaji": "Hino"
+    },
+    "醍醐西": {
+      "romaji": "Daigo-Nishi"
+    },
+    "北醍醐": {
+      "romaji": "Kita-Daigo"
+    },
+    "深草": {
+      "romaji": "Fukakusa"
+    },
+    "納所": {
+      "romaji": "Nassho"
+    },
+    "砂川": {
+      "romaji": "Sunagawa"
+    },
+    "藤城": {
+      "romaji": "Fujishiro"
+    },
+    "藤ノ森": {
+      "romaji": "Fuji-No-Mori"
+    },
+    "向島": {
+      "romaji": "Kou-Shima"
+    },
+    "桃山": {
+      "romaji": "Momoyama"
+    },
+    "桃山東": {
+      "romaji": "Momoyama-Higashi"
+    },
+    "桃山南": {
+      "romaji": "Momoyama-Minami"
+    },
+    "横大路": {
+      "romaji": "Yokoooji"
+    },
+    "明親": {
+      "romaji": "Mei-Oya"
+    },
+    "美豆": {
+      "romaji": "Mizu"
+    },
+    "衣笠": {
+      "romaji": "Kinugasa"
+    },
+    "東山泉小中": {
+      "romaji": "Higashiyama-Izumi-Konaka"
+    },
+    "紫明": {
+      "romaji": "Shimei"
+    },
+    "大宮": {
+      "romaji": "Oomiya"
+    },
+    "待鳳": {
+      "romaji": "Tai-Ootori"
+    },
+    "柊野": {
+      "romaji": "Hiiragi-No"
+    },
+    "上賀茂": {
+      "romaji": "Kamigamo"
+    },
+    "大将軍": {
+      "romaji": "Daishougun"
+    },
+    "元町": {
+      "romaji": "Motomachi"
+    },
+    "鳳徳": {
+      "romaji": "Ootori-Toku"
+    },
+    "紫野": {
+      "romaji": "Murasakino"
+    },
+    "紫竹": {
+      "romaji": "Shichiku"
+    },
+    "鷹峯": {
+      "romaji": "Taka-Mine"
+    },
+    "京都京北小中": {
+      "romaji": "Kyouto-Keihoku-Konaka"
+    },
+    "洛西陵明小中": {
+      "romaji": "Rakusei-Ryou-Mei-Konaka"
+    },
+    "向島秀蓮小中": {
+      "romaji": "Kou-Shima-Shuuren-Konaka"
+    }
+  }
+}

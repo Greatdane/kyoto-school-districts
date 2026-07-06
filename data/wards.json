@@ -1,0 +1,137 @@
+{
+  "_comment": "Per-ward config. Paths follow a convention resolved by scripts/wardconfig.py: source at data/source/<slug>/, outputs at data/wards/<slug>/, page at site/<slug>.html. `code` is the census-KML filename prefix. `aliases` map census town names to the spelling used in the BOE PDF. Add a ward: create its entry, drop in the PDF + KML, then `python scripts/build_ward.py <slug>`.",
+  "wards": {
+    "kita": {
+      "code": "10",
+      "prefixes": [
+        "10"
+      ],
+      "name_ja": "北区",
+      "name_en": "Kita-ku",
+      "city_ja": "京都市",
+      "pdf": "01kita070401.pdf",
+      "aliases": {}
+    },
+    "kamigyo": {
+      "code": "12",
+      "prefixes": [
+        "12"
+      ],
+      "name_ja": "上京区",
+      "name_en": "Kamigyō-ku",
+      "city_ja": "京都市",
+      "pdf": "02kamigyou060701.pdf",
+      "aliases": {}
+    },
+    "sakyo": {
+      "code": "14",
+      "prefixes": [
+        "14"
+      ],
+      "name_ja": "左京区",
+      "name_en": "Sakyō-ku",
+      "city_ja": "京都市",
+      "pdf": "03sakyou070401.pdf",
+      "aliases": {}
+    },
+    "nakagyo": {
+      "code": "16",
+      "prefixes": [
+        "16"
+      ],
+      "name_ja": "中京区",
+      "name_en": "Nakagyō-ku",
+      "city_ja": "京都市",
+      "pdf": "04nakagyou060701.pdf",
+      "aliases": {
+        "西ノ京樋ノ口町": "西ノ京樋口町",
+        "三本木五丁目": "三本木五町目",
+        "達磨町": "達麿町",
+        "四丁目": "四町目",
+        "五丁目": "五町目",
+        "六丁目": "六町目"
+      }
+    },
+    "higashiyama": {
+      "code": "20",
+      "prefixes": [
+        "20"
+      ],
+      "name_ja": "東山区",
+      "name_en": "Higashiyama-ku",
+      "city_ja": "京都市",
+      "pdf": "05higasiyama060701.pdf",
+      "aliases": {}
+    },
+    "yamashina": {
+      "code": "22",
+      "prefixes": [
+        "22"
+      ],
+      "name_ja": "山科区",
+      "name_en": "Yamashina-ku",
+      "city_ja": "京都市",
+      "pdf": "06yamasina060701.pdf",
+      "aliases": {}
+    },
+    "shimogyo": {
+      "code": "24",
+      "prefixes": [
+        "24"
+      ],
+      "name_ja": "下京区",
+      "name_en": "Shimogyō-ku",
+      "city_ja": "京都市",
+      "pdf": "07simogyou060701.pdf",
+      "aliases": {}
+    },
+    "minami": {
+      "code": "26",
+      "prefixes": [
+        "26"
+      ],
+      "name_ja": "南区",
+      "name_en": "Minami-ku",
+      "city_ja": "京都市",
+      "pdf": "08minami060701.pdf",
+      "aliases": {}
+    },
+    "ukyo": {
+      "code": "28",
+      "prefixes": [
+        "28",
+        "40"
+      ],
+      "name_ja": "右京区",
+      "name_en": "Ukyō-ku",
+      "city_ja": "京都市",
+      "pdf": "09ukyou061001.pdf",
+      "aliases": {}
+    },
+    "nishikyo": {
+      "code": "30",
+      "prefixes": [
+        "30",
+        "38"
+      ],
+      "name_ja": "西京区",
+      "name_en": "Nishikyō-ku",
+      "city_ja": "京都市",
+      "pdf": "10nisikyou070401.pdf",
+      "aliases": {}
+    },
+    "fushimi": {
+      "code": "32",
+      "prefixes": [
+        "32",
+        "34",
+        "36"
+      ],
+      "name_ja": "伏見区",
+      "name_en": "Fushimi-ku",
+      "city_ja": "京都市",
+      "pdf": "11fusimi070401.pdf",
+      "aliases": {}
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# Build dependencies (Python 3.10+). Create a venv and `pip install -r requirements.txt`.
+pymupdf>=1.24      # PDF text/geometry extraction (scripts/parse_pdf.py)
+shapely>=2.0       # polygon dissolve / geometry (scripts/build_polygons.py)
+# Geocoding scripts use only the standard library (urllib).
+# Optional: pykakasi  — auto rōmaji suggestions in scripts/register_schools.py (adding a ward).

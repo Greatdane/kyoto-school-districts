@@ -1,0 +1,940 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <Folder>
+    <name>16_09朱雀第七</name>  <!-- ★ここに国勢統計区の名前を入れる -->
+    <Schema id="Attr1036">
+      <SimpleField type="string" name="KEY_CODE"></SimpleField>
+      <SimpleField type="string" name="PREF"></SimpleField>
+      <SimpleField type="string" name="CITY"></SimpleField>
+      <SimpleField type="string" name="S_AREA"></SimpleField>
+      <SimpleField type="string" name="PREF_NAME"></SimpleField>
+      <SimpleField type="string" name="CITY_NAME"></SimpleField>
+      <SimpleField type="string" name="S_NAME"></SimpleField>
+      <SimpleField type="string" name="KIGO_E"></SimpleField>
+      <SimpleField type="double" name="HCODE"></SimpleField>
+      <SimpleField type="double" name="AREA"></SimpleField>
+      <SimpleField type="double" name="PERIMETER"></SimpleField>
+      <SimpleField type="double" name="H27KAxx_"></SimpleField>
+      <SimpleField type="double" name="H27KAxx_ID"></SimpleField>
+      <SimpleField type="string" name="KEN"></SimpleField>
+      <SimpleField type="string" name="KEN_NAME"></SimpleField>
+      <SimpleField type="string" name="SITYO_NAME"></SimpleField>
+      <SimpleField type="string" name="GST_NAME"></SimpleField>
+      <SimpleField type="string" name="CSS_NAME"></SimpleField>
+      <SimpleField type="string" name="KIHON1"></SimpleField>
+      <SimpleField type="string" name="DUMMY1"></SimpleField>
+      <SimpleField type="string" name="KIHON2"></SimpleField>
+      <SimpleField type="string" name="KEYCODE1"></SimpleField>
+      <SimpleField type="string" name="KEYCODE2"></SimpleField>
+      <SimpleField type="string" name="AREA_MAX_F"></SimpleField>
+      <SimpleField type="string" name="KIGO_D"></SimpleField>
+      <SimpleField type="string" name="N_KEN"></SimpleField>
+      <SimpleField type="string" name="N_CITY"></SimpleField>
+      <SimpleField type="string" name="KIGO_I"></SimpleField>
+      <SimpleField type="string" name="MOJI"></SimpleField>
+      <SimpleField type="double" name="KBSUM"></SimpleField>
+      <SimpleField type="double" name="JINKO"></SimpleField>
+      <SimpleField type="double" name="SETAI"></SimpleField>
+      <SimpleField type="double" name="X_CODE"></SimpleField>
+      <SimpleField type="double" name="Y_CODE"></SimpleField>
+      <SimpleField type="string" name="KCODE1"></SimpleField>
+    </Schema>
+
+<!-- ここ以下に国勢統計区に含まれる小地域のデータを貼り付ける -->
+
+    <Placemark>
+      <name></name>
+      <visibility>1</visibility>
+      <open>0</open>
+      <styleUrl>#AddressShape1068</styleUrl>
+      <LookAt>
+        <heading>0.0</heading>
+        <tilt>0</tilt>
+        <range>5000.0</range>
+        <longitude>135.7379427778</longitude>
+        <latitude>35.0028052778</latitude>
+      </LookAt>
+      <ExtendedData>
+        <SchemaData schemaUrl="#Attr1068">
+          <SimpleData name="KEY_CODE">26104009001</SimpleData>
+          <SimpleData name="PREF">26</SimpleData>
+          <SimpleData name="CITY">104</SimpleData>
+          <SimpleData name="S_AREA">009001</SimpleData>
+          <SimpleData name="PREF_NAME">京都府</SimpleData>
+          <SimpleData name="CITY_NAME">京都市中京区</SimpleData>
+          <SimpleData name="S_NAME">朱雀第七壬生森前町</SimpleData>
+          <SimpleData name="KIGO_E"></SimpleData>
+          <SimpleData name="HCODE">8101</SimpleData>
+          <SimpleData name="AREA">46650.022</SimpleData>
+          <SimpleData name="PERIMETER">883.724</SimpleData>
+          <SimpleData name="R2KAxx">1770</SimpleData>
+          <SimpleData name="R2KAxx_ID">1769</SimpleData>
+          <SimpleData name="KIHON1">0090</SimpleData>
+          <SimpleData name="DUMMY1">-</SimpleData>
+          <SimpleData name="KIHON2">01</SimpleData>
+          <SimpleData name="KEYCODE1">104009001</SimpleData>
+          <SimpleData name="KEYCODE2">104009001</SimpleData>
+          <SimpleData name="AREA_MAX_F">M</SimpleData>
+          <SimpleData name="KIGO_D"></SimpleData>
+          <SimpleData name="N_KEN"></SimpleData>
+          <SimpleData name="N_CITY"></SimpleData>
+          <SimpleData name="KIGO_I"></SimpleData>
+          <SimpleData name="KBSUM">8</SimpleData>
+          <SimpleData name="JINKO">1124</SimpleData>
+          <SimpleData name="SETAI">640</SimpleData>
+          <SimpleData name="X_CODE">135.737886</SimpleData>
+          <SimpleData name="Y_CODE">35.002524</SimpleData>
+          <SimpleData name="KCODE1">0090-01</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <MultiGeometry id="ID">
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              135.7390679825,35.0016819223,100
+              135.7391000393,35.0016874140,100
+              135.7390876489,35.0018909277,100
+              135.7390816446,35.0019897979,100
+              135.7391030885,35.0020972477,100
+              135.7391688704,35.0024270678,100
+              135.7391669541,35.0024917875,100
+              135.7391467365,35.0031746962,100
+              135.7391401738,35.0035992282,100
+              135.7384116028,35.0035897082,100
+              135.7376076937,35.0035791766,100
+              135.7376079775,35.0034898737,100
+              135.7373469499,35.0031785074,100
+              135.7373176037,35.0030873798,100
+              135.7369737805,35.0028796467,100
+              135.7365137018,35.0027404012,100
+              135.7362594750,35.0026530123,100
+              135.7362142336,35.0025813585,100
+              135.7362909356,35.0023293877,100
+              135.7363604824,35.0022140344,100
+              135.7363713014,35.0021428545,100
+              135.7364190358,35.0018287729,100
+              135.7364672072,35.0016327320,100
+              135.7364716946,35.0016145011,100
+              135.7368636291,35.0016355609,100
+              135.7376405217,35.0016518139,100
+              135.7389552250,35.0016793570,100
+              135.7389553217,35.0016758355,100
+              135.7390679825,35.0016819223,100
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name></name>
+      <visibility>1</visibility>
+      <open>0</open>
+      <styleUrl>#AddressShape1068</styleUrl>
+      <LookAt>
+        <heading>0.0</heading>
+        <tilt>0</tilt>
+        <range>5000.0</range>
+        <longitude>135.7376361111</longitude>
+        <latitude>35.0004908333</latitude>
+      </LookAt>
+      <ExtendedData>
+        <SchemaData schemaUrl="#Attr1068">
+          <SimpleData name="KEY_CODE">26104009002</SimpleData>
+          <SimpleData name="PREF">26</SimpleData>
+          <SimpleData name="CITY">104</SimpleData>
+          <SimpleData name="S_AREA">009002</SimpleData>
+          <SimpleData name="PREF_NAME">京都府</SimpleData>
+          <SimpleData name="CITY_NAME">京都市中京区</SimpleData>
+          <SimpleData name="S_NAME">朱雀第七壬生下溝町</SimpleData>
+          <SimpleData name="KIGO_E"></SimpleData>
+          <SimpleData name="HCODE">8101</SimpleData>
+          <SimpleData name="AREA">82549.487</SimpleData>
+          <SimpleData name="PERIMETER">1169.413</SimpleData>
+          <SimpleData name="R2KAxx">1771</SimpleData>
+          <SimpleData name="R2KAxx_ID">1770</SimpleData>
+          <SimpleData name="KIHON1">0090</SimpleData>
+          <SimpleData name="DUMMY1">-</SimpleData>
+          <SimpleData name="KIHON2">02</SimpleData>
+          <SimpleData name="KEYCODE1">104009002</SimpleData>
+          <SimpleData name="KEYCODE2">104009002</SimpleData>
+          <SimpleData name="AREA_MAX_F">M</SimpleData>
+          <SimpleData name="KIGO_D"></SimpleData>
+          <SimpleData name="N_KEN"></SimpleData>
+          <SimpleData name="N_CITY"></SimpleData>
+          <SimpleData name="KIGO_I"></SimpleData>
+          <SimpleData name="KBSUM">20</SimpleData>
+          <SimpleData name="JINKO">1764</SimpleData>
+          <SimpleData name="SETAI">879</SimpleData>
+          <SimpleData name="X_CODE">135.737654</SimpleData>
+          <SimpleData name="Y_CODE">35.000184</SimpleData>
+          <SimpleData name="KCODE1">0090-02</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <MultiGeometry id="ID">
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              135.7388825611,35.0016719472,100
+              135.7389553217,35.0016758355,100
+              135.7389552250,35.0016793570,100
+              135.7376405217,35.0016518139,100
+              135.7368636291,35.0016355609,100
+              135.7364716946,35.0016145011,100
+              135.7364864927,35.0015504421,100
+              135.7361934386,35.0010927238,100
+              135.7361693733,35.0010166787,100
+              135.7361625136,35.0009334865,100
+              135.7361776953,35.0007493473,100
+              135.7362267613,35.0004871055,100
+              135.7360957839,35.0002072888,100
+              135.7360457826,35.0000725201,100
+              135.7361099961,34.9999713820,100
+              135.7364065822,34.9995286717,100
+              135.7363268450,34.9992105827,100
+              135.7363167476,34.9991563299,100
+              135.7363791963,34.9988638318,100
+              135.7363303295,34.9987087120,100
+              135.7368483846,34.9987098311,100
+              135.7371633434,34.9987105101,100
+              135.7374509144,34.9987111296,100
+              135.7378079605,34.9987118979,100
+              135.7382451722,34.9987155141,100
+              135.7390560254,34.9987222525,100
+              135.7390483092,34.9989498631,100
+              135.7390459500,34.9990193012,100
+              135.7390441221,34.9994961022,100
+              135.7390427990,34.9998404276,100
+              135.7390448007,34.9999513578,100
+              135.7390460900,35.0004307021,100
+              135.7390463110,35.0005160621,100
+              135.7390471813,35.0008432074,100
+              135.7390479234,35.0011230950,100
+              135.7390496886,35.0011533830,100
+              135.7390551898,35.0012474881,100
+              135.7390694631,35.0015111351,100
+              135.7390036759,35.0015147267,100
+              135.7390028392,35.0015289516,100
+              135.7388856514,35.0015272222,100
+              135.7388825611,35.0016719472,100
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name></name>
+      <visibility>1</visibility>
+      <open>0</open>
+      <styleUrl>#AddressShape1068</styleUrl>
+      <LookAt>
+        <heading>0.0</heading>
+        <tilt>0</tilt>
+        <range>5000.0</range>
+        <longitude>135.7356850000</longitude>
+        <latitude>35.0034213889</latitude>
+      </LookAt>
+      <ExtendedData>
+        <SchemaData schemaUrl="#Attr1068">
+          <SimpleData name="KEY_CODE">26104009003</SimpleData>
+          <SimpleData name="PREF">26</SimpleData>
+          <SimpleData name="CITY">104</SimpleData>
+          <SimpleData name="S_AREA">009003</SimpleData>
+          <SimpleData name="PREF_NAME">京都府</SimpleData>
+          <SimpleData name="CITY_NAME">京都市中京区</SimpleData>
+          <SimpleData name="S_NAME">朱雀第七壬生仙念町</SimpleData>
+          <SimpleData name="KIGO_E"></SimpleData>
+          <SimpleData name="HCODE">8101</SimpleData>
+          <SimpleData name="AREA">14758.651</SimpleData>
+          <SimpleData name="PERIMETER">767.549</SimpleData>
+          <SimpleData name="R2KAxx">1772</SimpleData>
+          <SimpleData name="R2KAxx_ID">1771</SimpleData>
+          <SimpleData name="KIHON1">0090</SimpleData>
+          <SimpleData name="DUMMY1">-</SimpleData>
+          <SimpleData name="KIHON2">03</SimpleData>
+          <SimpleData name="KEYCODE1">104009003</SimpleData>
+          <SimpleData name="KEYCODE2">104009003</SimpleData>
+          <SimpleData name="AREA_MAX_F">M</SimpleData>
+          <SimpleData name="KIGO_D"></SimpleData>
+          <SimpleData name="N_KEN"></SimpleData>
+          <SimpleData name="N_CITY"></SimpleData>
+          <SimpleData name="KIGO_I"></SimpleData>
+          <SimpleData name="KBSUM">3</SimpleData>
+          <SimpleData name="JINKO">243</SimpleData>
+          <SimpleData name="SETAI">200</SimpleData>
+          <SimpleData name="X_CODE">135.735724</SimpleData>
+          <SimpleData name="Y_CODE">35.003388</SimpleData>
+          <SimpleData name="KCODE1">0090-03</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <MultiGeometry id="ID">
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              135.7373469499,35.0031785074,100
+              135.7376079775,35.0034898737,100
+              135.7376076937,35.0035791766,100
+              135.7374552277,35.0035808907,100
+              135.7365872947,35.0035904980,100
+              135.7361069621,35.0035878391,100
+              135.7353087242,35.0035834324,100
+              135.7336296524,35.0035677355,100
+              135.7338597160,35.0033906148,100
+              135.7340447940,35.0032887555,100
+              135.7342262029,35.0032233697,100
+              135.7345926268,35.0031683160,100
+              135.7373469499,35.0031785074,100
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name></name>
+      <visibility>1</visibility>
+      <open>0</open>
+      <styleUrl>#AddressShape1068</styleUrl>
+      <LookAt>
+        <heading>0.0</heading>
+        <tilt>0</tilt>
+        <range>5000.0</range>
+        <longitude>135.7358150000</longitude>
+        <latitude>35.0022066667</latitude>
+      </LookAt>
+      <ExtendedData>
+        <SchemaData schemaUrl="#Attr1068">
+          <SimpleData name="KEY_CODE">26104009004</SimpleData>
+          <SimpleData name="PREF">26</SimpleData>
+          <SimpleData name="CITY">104</SimpleData>
+          <SimpleData name="S_AREA">009004</SimpleData>
+          <SimpleData name="PREF_NAME">京都府</SimpleData>
+          <SimpleData name="CITY_NAME">京都市中京区</SimpleData>
+          <SimpleData name="S_NAME">朱雀第七壬生東土居ノ内町</SimpleData>
+          <SimpleData name="KIGO_E"></SimpleData>
+          <SimpleData name="HCODE">8101</SimpleData>
+          <SimpleData name="AREA">32864.394</SimpleData>
+          <SimpleData name="PERIMETER">1056.788</SimpleData>
+          <SimpleData name="R2KAxx">1773</SimpleData>
+          <SimpleData name="R2KAxx_ID">1772</SimpleData>
+          <SimpleData name="KIHON1">0090</SimpleData>
+          <SimpleData name="DUMMY1">-</SimpleData>
+          <SimpleData name="KIHON2">04</SimpleData>
+          <SimpleData name="KEYCODE1">104009004</SimpleData>
+          <SimpleData name="KEYCODE2">104009004</SimpleData>
+          <SimpleData name="AREA_MAX_F">M</SimpleData>
+          <SimpleData name="KIGO_D"></SimpleData>
+          <SimpleData name="N_KEN"></SimpleData>
+          <SimpleData name="N_CITY"></SimpleData>
+          <SimpleData name="KIGO_I"></SimpleData>
+          <SimpleData name="KBSUM">5</SimpleData>
+          <SimpleData name="JINKO">305</SimpleData>
+          <SimpleData name="SETAI">160</SimpleData>
+          <SimpleData name="X_CODE">135.735789</SimpleData>
+          <SimpleData name="Y_CODE">35.002189</SimpleData>
+          <SimpleData name="KCODE1">0090-04</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <MultiGeometry id="ID">
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              135.7361625136,35.0009334865,100
+              135.7361693733,35.0010166787,100
+              135.7361934386,35.0010927238,100
+              135.7364864927,35.0015504421,100
+              135.7364716946,35.0016145011,100
+              135.7364672072,35.0016327320,100
+              135.7364190358,35.0018287729,100
+              135.7363713014,35.0021428545,100
+              135.7363604824,35.0022140344,100
+              135.7362909356,35.0023293877,100
+              135.7362142336,35.0025813585,100
+              135.7362594750,35.0026530123,100
+              135.7365137018,35.0027404012,100
+              135.7369737805,35.0028796467,100
+              135.7373176037,35.0030873798,100
+              135.7373469499,35.0031785074,100
+              135.7345926268,35.0031683160,100
+              135.7345908672,35.0027367228,100
+              135.7349284009,35.0027286528,100
+              135.7349168627,35.0024495178,100
+              135.7353560891,35.0024443449,100
+              135.7353621616,35.0023118809,100
+              135.7352787969,35.0023116999,100
+              135.7352676155,35.0022686429,100
+              135.7352727965,35.0019809519,100
+              135.7353477083,35.0019742119,100
+              135.7353483561,35.0017719410,100
+              135.7352508482,35.0017717292,100
+              135.7352487392,35.0015483940,100
+              135.7351433630,35.0015332347,100
+              135.7351407755,35.0011722095,100
+              135.7352958309,35.0011688834,100
+              135.7352727364,35.0008037992,100
+              135.7360486310,35.0007951285,100
+              135.7360487651,35.0007531536,100
+              135.7361776953,35.0007493473,100
+              135.7361625136,35.0009334865,100
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name></name>
+      <visibility>1</visibility>
+      <open>0</open>
+      <styleUrl>#AddressShape1068</styleUrl>
+      <LookAt>
+        <heading>0.0</heading>
+        <tilt>0</tilt>
+        <range>5000.0</range>
+        <longitude>135.7334480556</longitude>
+        <latitude>35.0025027778</latitude>
+      </LookAt>
+      <ExtendedData>
+        <SchemaData schemaUrl="#Attr1068">
+          <SimpleData name="KEY_CODE">26104009005</SimpleData>
+          <SimpleData name="PREF">26</SimpleData>
+          <SimpleData name="CITY">104</SimpleData>
+          <SimpleData name="S_AREA">009005</SimpleData>
+          <SimpleData name="PREF_NAME">京都府</SimpleData>
+          <SimpleData name="CITY_NAME">京都市中京区</SimpleData>
+          <SimpleData name="S_NAME">朱雀第七壬生西土居ノ内町</SimpleData>
+          <SimpleData name="KIGO_E"></SimpleData>
+          <SimpleData name="HCODE">8101</SimpleData>
+          <SimpleData name="AREA">22177.468</SimpleData>
+          <SimpleData name="PERIMETER">804.155</SimpleData>
+          <SimpleData name="R2KAxx">1774</SimpleData>
+          <SimpleData name="R2KAxx_ID">1773</SimpleData>
+          <SimpleData name="KIHON1">0090</SimpleData>
+          <SimpleData name="DUMMY1">-</SimpleData>
+          <SimpleData name="KIHON2">05</SimpleData>
+          <SimpleData name="KEYCODE1">104009005</SimpleData>
+          <SimpleData name="KEYCODE2">104009005</SimpleData>
+          <SimpleData name="AREA_MAX_F">M</SimpleData>
+          <SimpleData name="KIGO_D"></SimpleData>
+          <SimpleData name="N_KEN"></SimpleData>
+          <SimpleData name="N_CITY"></SimpleData>
+          <SimpleData name="KIGO_I"></SimpleData>
+          <SimpleData name="KBSUM">5</SimpleData>
+          <SimpleData name="JINKO">424</SimpleData>
+          <SimpleData name="SETAI">250</SimpleData>
+          <SimpleData name="X_CODE">135.733449</SimpleData>
+          <SimpleData name="Y_CODE">35.002273</SimpleData>
+          <SimpleData name="KCODE1">0090-05</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <MultiGeometry id="ID">
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              135.7338757493,35.0027313617,100
+              135.7338722451,35.0031813275,100
+              135.7338597160,35.0033906148,100
+              135.7336296524,35.0035677355,100
+              135.7328894874,35.0035631609,100
+              135.7329121989,35.0033624180,100
+              135.7329599960,35.0032249746,100
+              135.7329985334,35.0027478318,100
+              135.7330255950,35.0024251851,100
+              135.7330266414,35.0024125801,100
+              135.7330372360,35.0022862535,100
+              135.7330539970,35.0021050768,100
+              135.7330548510,35.0020924009,100
+              135.7330914065,35.0015527830,100
+              135.7331014049,35.0013589841,100
+              135.7330794998,35.0013105515,100
+              135.7330761503,35.0012014501,100
+              135.7330584686,35.0012037356,100
+              135.7330585365,35.0009642066,100
+              135.7331077547,35.0009693146,100
+              135.7333224176,35.0009613317,100
+              135.7333266741,35.0010084575,100
+              135.7334427111,35.0010353328,100
+              135.7334531546,35.0009881687,100
+              135.7336075501,35.0009775883,100
+              135.7336158484,35.0009121778,100
+              135.7339789613,35.0009056441,100
+              135.7340387184,35.0011803068,100
+              135.7339301827,35.0011894376,100
+              135.7339410707,35.0013699710,100
+              135.7339116474,35.0013771611,100
+              135.7339058871,35.0015245566,100
+              135.7338845751,35.0015245806,100
+              135.7338779873,35.0017499393,100
+              135.7338250278,35.0017632063,100
+              135.7338213730,35.0019612443,100
+              135.7337273224,35.0019573072,100
+              135.7337248131,35.0022777535,100
+              135.7338792850,35.0022771750,100
+              135.7338757493,35.0027313617,100
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name></name>
+      <visibility>1</visibility>
+      <open>0</open>
+      <styleUrl>#AddressShape1068</styleUrl>
+      <LookAt>
+        <heading>0.0</heading>
+        <tilt>0</tilt>
+        <range>5000.0</range>
+        <longitude>135.7346191667</longitude>
+        <latitude>35.0023558333</latitude>
+      </LookAt>
+      <ExtendedData>
+        <SchemaData schemaUrl="#Attr1068">
+          <SimpleData name="KEY_CODE">26104009006</SimpleData>
+          <SimpleData name="PREF">26</SimpleData>
+          <SimpleData name="CITY">104</SimpleData>
+          <SimpleData name="S_AREA">009006</SimpleData>
+          <SimpleData name="PREF_NAME">京都府</SimpleData>
+          <SimpleData name="CITY_NAME">京都市中京区</SimpleData>
+          <SimpleData name="S_NAME">朱雀第七壬生土居ノ内町</SimpleData>
+          <SimpleData name="KIGO_E"></SimpleData>
+          <SimpleData name="HCODE">8101</SimpleData>
+          <SimpleData name="AREA">29242.565</SimpleData>
+          <SimpleData name="PERIMETER">891.355</SimpleData>
+          <SimpleData name="R2KAxx">1775</SimpleData>
+          <SimpleData name="R2KAxx_ID">1774</SimpleData>
+          <SimpleData name="KIHON1">0090</SimpleData>
+          <SimpleData name="DUMMY1">-</SimpleData>
+          <SimpleData name="KIHON2">06</SimpleData>
+          <SimpleData name="KEYCODE1">104009006</SimpleData>
+          <SimpleData name="KEYCODE2">104009006</SimpleData>
+          <SimpleData name="AREA_MAX_F">M</SimpleData>
+          <SimpleData name="KIGO_D"></SimpleData>
+          <SimpleData name="N_KEN"></SimpleData>
+          <SimpleData name="N_CITY"></SimpleData>
+          <SimpleData name="KIGO_I"></SimpleData>
+          <SimpleData name="KBSUM">6</SimpleData>
+          <SimpleData name="JINKO">701</SimpleData>
+          <SimpleData name="SETAI">392</SimpleData>
+          <SimpleData name="X_CODE">135.734509</SimpleData>
+          <SimpleData name="Y_CODE">35.001941</SimpleData>
+          <SimpleData name="KCODE1">0090-06</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <MultiGeometry id="ID">
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              135.7352787969,35.0023116999,100
+              135.7353621616,35.0023118809,100
+              135.7353560891,35.0024443449,100
+              135.7349168627,35.0024495178,100
+              135.7349284009,35.0027286528,100
+              135.7345908672,35.0027367228,100
+              135.7345926268,35.0031683160,100
+              135.7342262029,35.0032233697,100
+              135.7340447940,35.0032887555,100
+              135.7338597160,35.0033906148,100
+              135.7338722451,35.0031813275,100
+              135.7338757493,35.0027313617,100
+              135.7338792850,35.0022771750,100
+              135.7337248131,35.0022777535,100
+              135.7337273224,35.0019573072,100
+              135.7338213730,35.0019612443,100
+              135.7338250278,35.0017632063,100
+              135.7338779873,35.0017499393,100
+              135.7338845751,35.0015245806,100
+              135.7339058871,35.0015245566,100
+              135.7339116474,35.0013771611,100
+              135.7339410707,35.0013699710,100
+              135.7339301827,35.0011894376,100
+              135.7340387184,35.0011803068,100
+              135.7339789613,35.0009056441,100
+              135.7341764607,35.0009052997,100
+              135.7341663315,35.0008544279,100
+              135.7345207222,35.0008522397,100
+              135.7345410152,35.0008227740,100
+              135.7352727364,35.0008037992,100
+              135.7352958309,35.0011688834,100
+              135.7351407755,35.0011722095,100
+              135.7351433630,35.0015332347,100
+              135.7352487392,35.0015483940,100
+              135.7352508482,35.0017717292,100
+              135.7353483561,35.0017719410,100
+              135.7353477083,35.0019742119,100
+              135.7352727965,35.0019809519,100
+              135.7352676155,35.0022686429,100
+              135.7352787969,35.0023116999,100
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name></name>
+      <visibility>1</visibility>
+      <open>0</open>
+      <styleUrl>#AddressShape1068</styleUrl>
+      <LookAt>
+        <heading>0.0</heading>
+        <tilt>0</tilt>
+        <range>5000.0</range>
+        <longitude>135.7356600000</longitude>
+        <latitude>35.0001380556</latitude>
+      </LookAt>
+      <ExtendedData>
+        <SchemaData schemaUrl="#Attr1068">
+          <SimpleData name="KEY_CODE">26104009007</SimpleData>
+          <SimpleData name="PREF">26</SimpleData>
+          <SimpleData name="CITY">104</SimpleData>
+          <SimpleData name="S_AREA">009007</SimpleData>
+          <SimpleData name="PREF_NAME">京都府</SimpleData>
+          <SimpleData name="CITY_NAME">京都市中京区</SimpleData>
+          <SimpleData name="S_NAME">朱雀第七壬生東檜町</SimpleData>
+          <SimpleData name="KIGO_E"></SimpleData>
+          <SimpleData name="HCODE">8101</SimpleData>
+          <SimpleData name="AREA">15853.716</SimpleData>
+          <SimpleData name="PERIMETER">557.581</SimpleData>
+          <SimpleData name="R2KAxx">1776</SimpleData>
+          <SimpleData name="R2KAxx_ID">1775</SimpleData>
+          <SimpleData name="KIHON1">0090</SimpleData>
+          <SimpleData name="DUMMY1">-</SimpleData>
+          <SimpleData name="KIHON2">07</SimpleData>
+          <SimpleData name="KEYCODE1">104009007</SimpleData>
+          <SimpleData name="KEYCODE2">104009007</SimpleData>
+          <SimpleData name="AREA_MAX_F">M</SimpleData>
+          <SimpleData name="KIGO_D"></SimpleData>
+          <SimpleData name="N_KEN"></SimpleData>
+          <SimpleData name="N_CITY"></SimpleData>
+          <SimpleData name="KIGO_I"></SimpleData>
+          <SimpleData name="KBSUM">3</SimpleData>
+          <SimpleData name="JINKO">335</SimpleData>
+          <SimpleData name="SETAI">167</SimpleData>
+          <SimpleData name="X_CODE">135.735742</SimpleData>
+          <SimpleData name="Y_CODE">34.99995</SimpleData>
+          <SimpleData name="KCODE1">0090-07</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <MultiGeometry id="ID">
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              135.7359587865,34.9992003481,100
+              135.7363268450,34.9992105827,100
+              135.7364065822,34.9995286717,100
+              135.7361099961,34.9999713820,100
+              135.7360457826,35.0000725201,100
+              135.7360957839,35.0002072888,100
+              135.7362267613,35.0004871055,100
+              135.7361776953,35.0007493473,100
+              135.7360487651,35.0007531536,100
+              135.7360486310,35.0007951285,100
+              135.7352727364,35.0008037992,100
+              135.7352450957,34.9999939452,100
+              135.7352441960,34.9999677442,100
+              135.7352615414,34.9994756226,100
+              135.7352746338,34.9991490718,100
+              135.7356390066,34.9991609192,100
+              135.7356456229,34.9991395935,100
+              135.7357821122,34.9991398893,100
+              135.7357819856,34.9991794708,100
+              135.7359396429,34.9991781925,100
+              135.7359587865,34.9992003481,100
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name></name>
+      <visibility>1</visibility>
+      <open>0</open>
+      <styleUrl>#AddressShape1068</styleUrl>
+      <LookAt>
+        <heading>0.0</heading>
+        <tilt>0</tilt>
+        <range>5000.0</range>
+        <longitude>135.7335202778</longitude>
+        <latitude>35.0001641667</latitude>
+      </LookAt>
+      <ExtendedData>
+        <SchemaData schemaUrl="#Attr1068">
+          <SimpleData name="KEY_CODE">26104009008</SimpleData>
+          <SimpleData name="PREF">26</SimpleData>
+          <SimpleData name="CITY">104</SimpleData>
+          <SimpleData name="S_AREA">009008</SimpleData>
+          <SimpleData name="PREF_NAME">京都府</SimpleData>
+          <SimpleData name="CITY_NAME">京都市中京区</SimpleData>
+          <SimpleData name="S_NAME">朱雀第七壬生西檜町</SimpleData>
+          <SimpleData name="KIGO_E"></SimpleData>
+          <SimpleData name="HCODE">8101</SimpleData>
+          <SimpleData name="AREA">22925.858</SimpleData>
+          <SimpleData name="PERIMETER">760.459</SimpleData>
+          <SimpleData name="R2KAxx">1777</SimpleData>
+          <SimpleData name="R2KAxx_ID">1776</SimpleData>
+          <SimpleData name="KIHON1">0090</SimpleData>
+          <SimpleData name="DUMMY1">-</SimpleData>
+          <SimpleData name="KIHON2">08</SimpleData>
+          <SimpleData name="KEYCODE1">104009008</SimpleData>
+          <SimpleData name="KEYCODE2">104009008</SimpleData>
+          <SimpleData name="AREA_MAX_F">M</SimpleData>
+          <SimpleData name="KIGO_D"></SimpleData>
+          <SimpleData name="N_KEN"></SimpleData>
+          <SimpleData name="N_CITY"></SimpleData>
+          <SimpleData name="KIGO_I"></SimpleData>
+          <SimpleData name="KBSUM">3</SimpleData>
+          <SimpleData name="JINKO">293</SimpleData>
+          <SimpleData name="SETAI">151</SimpleData>
+          <SimpleData name="X_CODE">135.733464</SimpleData>
+          <SimpleData name="Y_CODE">34.999923</SimpleData>
+          <SimpleData name="KCODE1">0090-08</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <MultiGeometry id="ID">
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              135.7336075501,35.0009775883,100
+              135.7334531546,35.0009881687,100
+              135.7334427111,35.0010353328,100
+              135.7333266741,35.0010084575,100
+              135.7333224176,35.0009613317,100
+              135.7331077547,35.0009693146,100
+              135.7330585365,35.0009642066,100
+              135.7330552932,35.0008818679,100
+              135.7330434482,35.0005806164,100
+              135.7329431230,35.0005851864,100
+              135.7329547787,34.9999509988,100
+              135.7329889702,34.9999513547,100
+              135.7329922306,34.9999223456,100
+              135.7329252349,34.9999229734,100
+              135.7328812616,34.9999234407,100
+              135.7328830004,34.9995576359,100
+              135.7328037541,34.9995548569,100
+              135.7328075244,34.9993682985,100
+              135.7328519176,34.9993698047,100
+              135.7328515885,34.9990218838,100
+              135.7328514101,34.9988579950,100
+              135.7330417333,34.9988587629,100
+              135.7333713905,34.9988600458,100
+              135.7333728521,34.9989044198,100
+              135.7339274911,34.9989209812,100
+              135.7339433632,34.9993678180,100
+              135.7338072127,34.9993680850,100
+              135.7337983486,34.9996556277,100
+              135.7341232555,34.9996578843,100
+              135.7341000192,34.9999638481,100
+              135.7340591397,35.0007585520,100
+              135.7341575246,35.0007587660,100
+              135.7341663315,35.0008544279,100
+              135.7341764607,35.0009052997,100
+              135.7339789613,35.0009056441,100
+              135.7336158484,35.0009121778,100
+              135.7336075501,35.0009775883,100
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name></name>
+      <visibility>1</visibility>
+      <open>0</open>
+      <styleUrl>#AddressShape1068</styleUrl>
+      <LookAt>
+        <heading>0.0</heading>
+        <tilt>0</tilt>
+        <range>5000.0</range>
+        <longitude>135.7346708333</longitude>
+        <latitude>35.0000808333</latitude>
+      </LookAt>
+      <ExtendedData>
+        <SchemaData schemaUrl="#Attr1068">
+          <SimpleData name="KEY_CODE">26104009009</SimpleData>
+          <SimpleData name="PREF">26</SimpleData>
+          <SimpleData name="CITY">104</SimpleData>
+          <SimpleData name="S_AREA">009009</SimpleData>
+          <SimpleData name="PREF_NAME">京都府</SimpleData>
+          <SimpleData name="CITY_NAME">京都市中京区</SimpleData>
+          <SimpleData name="S_NAME">朱雀第七壬生檜町</SimpleData>
+          <SimpleData name="KIGO_E"></SimpleData>
+          <SimpleData name="HCODE">8101</SimpleData>
+          <SimpleData name="AREA">23315.412</SimpleData>
+          <SimpleData name="PERIMETER">699.59</SimpleData>
+          <SimpleData name="R2KAxx">1778</SimpleData>
+          <SimpleData name="R2KAxx_ID">1777</SimpleData>
+          <SimpleData name="KIHON1">0090</SimpleData>
+          <SimpleData name="DUMMY1">-</SimpleData>
+          <SimpleData name="KIHON2">09</SimpleData>
+          <SimpleData name="KEYCODE1">104009009</SimpleData>
+          <SimpleData name="KEYCODE2">104009009</SimpleData>
+          <SimpleData name="AREA_MAX_F">M</SimpleData>
+          <SimpleData name="KIGO_D"></SimpleData>
+          <SimpleData name="N_KEN"></SimpleData>
+          <SimpleData name="N_CITY"></SimpleData>
+          <SimpleData name="KIGO_I"></SimpleData>
+          <SimpleData name="KBSUM">3</SimpleData>
+          <SimpleData name="JINKO">445</SimpleData>
+          <SimpleData name="SETAI">235</SimpleData>
+          <SimpleData name="X_CODE">135.734617</SimpleData>
+          <SimpleData name="Y_CODE">34.999869</SimpleData>
+          <SimpleData name="KCODE1">0090-09</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <MultiGeometry id="ID">
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              135.7347095407,34.9990493132,100
+              135.7352785875,34.9990505500,100
+              135.7352746338,34.9991490718,100
+              135.7352615414,34.9994756226,100
+              135.7352441960,34.9999677442,100
+              135.7352450957,34.9999939452,100
+              135.7352727364,35.0008037992,100
+              135.7345410152,35.0008227740,100
+              135.7345207222,35.0008522397,100
+              135.7341663315,35.0008544279,100
+              135.7341575246,35.0007587660,100
+              135.7340591397,35.0007585520,100
+              135.7341000192,34.9999638481,100
+              135.7341232555,34.9996578843,100
+              135.7337983486,34.9996556277,100
+              135.7338072127,34.9993680850,100
+              135.7339433632,34.9993678180,100
+              135.7339274911,34.9989209812,100
+              135.7345465086,34.9989255672,100
+              135.7345618367,34.9989430669,100
+              135.7347137381,34.9989417066,100
+              135.7347095407,34.9990493132,100
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name></name>
+      <visibility>1</visibility>
+      <open>0</open>
+      <styleUrl>#AddressShape1068</styleUrl>
+      <LookAt>
+        <heading>0.0</heading>
+        <tilt>0</tilt>
+        <range>5000.0</range>
+        <longitude>135.7345550000</longitude>
+        <latitude>34.9980222222</latitude>
+      </LookAt>
+      <ExtendedData>
+        <SchemaData schemaUrl="#Attr1068">
+          <SimpleData name="KEY_CODE">26104009010</SimpleData>
+          <SimpleData name="PREF">26</SimpleData>
+          <SimpleData name="CITY">104</SimpleData>
+          <SimpleData name="S_AREA">009010</SimpleData>
+          <SimpleData name="PREF_NAME">京都府</SimpleData>
+          <SimpleData name="CITY_NAME">京都市中京区</SimpleData>
+          <SimpleData name="S_NAME">朱雀第七壬生東高田町</SimpleData>
+          <SimpleData name="KIGO_E"></SimpleData>
+          <SimpleData name="HCODE">8101</SimpleData>
+          <SimpleData name="AREA">89823.833</SimpleData>
+          <SimpleData name="PERIMETER">1272.357</SimpleData>
+          <SimpleData name="R2KAxx">1779</SimpleData>
+          <SimpleData name="R2KAxx_ID">1778</SimpleData>
+          <SimpleData name="KIHON1">0090</SimpleData>
+          <SimpleData name="DUMMY1">-</SimpleData>
+          <SimpleData name="KIHON2">10</SimpleData>
+          <SimpleData name="KEYCODE1">104009010</SimpleData>
+          <SimpleData name="KEYCODE2">104009010</SimpleData>
+          <SimpleData name="AREA_MAX_F">M</SimpleData>
+          <SimpleData name="KIGO_D"></SimpleData>
+          <SimpleData name="N_KEN"></SimpleData>
+          <SimpleData name="N_CITY"></SimpleData>
+          <SimpleData name="KIGO_I"></SimpleData>
+          <SimpleData name="KBSUM">6</SimpleData>
+          <SimpleData name="JINKO">500</SimpleData>
+          <SimpleData name="SETAI">223</SimpleData>
+          <SimpleData name="X_CODE">135.734651</SimpleData>
+          <SimpleData name="Y_CODE">34.99764</SimpleData>
+          <SimpleData name="KCODE1">0090-10</SimpleData>
+        </SchemaData>
+      </ExtendedData>
+      <MultiGeometry id="ID">
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              135.7363268450,34.9992105827,100
+              135.7359587865,34.9992003481,100
+              135.7359396429,34.9991781925,100
+              135.7357819856,34.9991794708,100
+              135.7357821122,34.9991398893,100
+              135.7356456229,34.9991395935,100
+              135.7356390066,34.9991609192,100
+              135.7352746338,34.9991490718,100
+              135.7352785875,34.9990505500,100
+              135.7347095407,34.9990493132,100
+              135.7347137381,34.9989417066,100
+              135.7345618367,34.9989430669,100
+              135.7345465086,34.9989255672,100
+              135.7339274911,34.9989209812,100
+              135.7333728521,34.9989044198,100
+              135.7333713905,34.9988600458,100
+              135.7330417333,34.9988587629,100
+              135.7330478968,34.9986263604,100
+              135.7329921048,34.9986234924,100
+              135.7330008131,34.9983578793,100
+              135.7330010760,34.9983498603,100
+              135.7330152173,34.9979185560,100
+              135.7330163351,34.9978844625,100
+              135.7329502421,34.9978843182,100
+              135.7329717540,34.9971065457,100
+              135.7329933599,34.9971077198,100
+              135.7330019617,34.9969485693,100
+              135.7330086515,34.9968249099,100
+              135.7330147495,34.9967124485,100
+              135.7330392547,34.9962597832,100
+              135.7331315297,34.9962616748,100
+              135.7334453192,34.9962572882,100
+              135.7338846881,34.9962579638,100
+              135.7347062981,34.9962593265,100
+              135.7358269623,34.9962611954,100
+              135.7358268453,34.9962510535,100
+              135.7362759007,34.9962401228,100
+              135.7362473926,34.9972486069,100
+              135.7360922633,34.9975913317,100
+              135.7360466957,34.9976963128,100
+              135.7361348448,34.9982539508,100
+              135.7363303295,34.9987087120,100
+              135.7363791963,34.9988638318,100
+              135.7363167476,34.9991563299,100
+              135.7363268450,34.9992105827,100
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+      </MultiGeometry>
+    </Placemark>
+
+
+
+
+<!-- 貼り付けここまで -->
+
+  </Folder>
+</Document>
+</kml>
