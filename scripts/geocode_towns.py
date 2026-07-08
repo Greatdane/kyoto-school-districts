@@ -9,7 +9,7 @@ the census-boundary polygons. Configure WARD for other wards.
 import json, time, argparse, urllib.parse, urllib.request
 import wardconfig as wc
 
-USER_AGENT = "kyoto-school-district-map/1.0 (+https://github.com/USERNAME/kyoto-school-districts)"
+USER_AGENT = "kyoto-school-district-map/1.0 (+https://github.com/Greatdane/kyoto-school-districts)"
 
 _ap = argparse.ArgumentParser(description="Geocode a ward's town centres (GSI)")
 _ap.add_argument("--ward", default="nakagyo")
