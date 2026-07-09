@@ -50,8 +50,19 @@ generic. The work is mostly **parameterising by ward**, **sourcing each ward's d
   self-contained page per ward.
 - **Phase 4 — city site: ✅ DONE.** `site/index.html` is a colour-by-ward overview map (click through to each ward); GitHub
   Pages deploy via `.github/workflows/pages.yml`.
-- **京北 matching: ✅ DONE** (whole 旧京北町 → 京都京北小中学校). **Phase 5 (optional):** single vector-tile city map;
-  a refresh script that re-pulls BOE PDFs when they change.
+- **京北 matching: ✅ DONE** (whole 旧京北町 → 京都京北小中学校).
+- **Phase 5 — junior-high districts: ✅ DONE.** The BOE PDF already carries each town's 中学校区
+  next to its 小学校区, so junior-high needed no new data — only a **`--level elem|jhs` axis**
+  through `build_polygons.py` / `register_schools.py` (registry `data/jhs.json`, 69 districts)
+  and an in-page **小学校 ⟷ 中学校 toggle** in `build_site.py` (both `map_data*.json` embedded;
+  `switchLevel()` swaps the active layer/legend/labels). 小中一貫校 that list only in the
+  小学校区 column are mirrored into 中学校区 in `parse_pdf.py`.
+- **High school: out of scope (by design).** Kyoto public high schools admit **by examination**
+  across a single wide 通学圏 — the whole city (plus 乙訓) is essentially one zone, except 京北 →
+  口丹通学圏. There is no residence-based, town-level high-school district to map, so the toggle
+  stops at 小学校/中学校.
+- **Phase 6 (optional):** single vector-tile city map; a refresh script that re-pulls BOE PDFs
+  when they change; extend the city-overview landing page with a level toggle too.
 
 ### Parser robustness learned across wards (all handled)
 - Column x-positions drift per ward: 町名 can start just under x60 (右京); 中学校区 can sit at

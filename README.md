@@ -1,17 +1,23 @@
-# Kyoto Elementary School District Map
+# Kyoto School District Map (小学校・中学校)
 
 ### 🌐 Live map → **https://greatdane.github.io/kyoto-school-districts/**
 
-An interactive, self-contained web map of the **public elementary-school attendance
-zones (通学区域 / 小学校区)** of Kyoto City — **all 11 wards, ~5,400 towns, 154 schools**.
-Every town (町) is shaded by its elementary school, the school names are labelled on the
-map, towns that are split between schools are shown striped, and the whole UI toggles
-between **Japanese and English**.
+An interactive, self-contained web map of the **public school attendance zones (通学区域)**
+of Kyoto City — **all 11 wards**. Every town (町) is shaded by its school, the school names
+are labelled on the map, towns that are split between schools are shown striped, and the
+whole UI toggles between **Japanese and English**.
 
-> **Status:** all 11 wards built (北・上京・左京・中京・東山・下京・南・右京・西京・伏見・山科).
-> `site/index.html` is a **city overview map coloured by ward** — click a ward to open its
-> detailed map. The pipeline is fully ward-parameterised — see *Adding another ward* below
-> and [`docs/ROADMAP.md`](docs/ROADMAP.md).
+Each ward map has a **小学校 ⟷ 中学校 level switch** (top-left of the sidebar): **elementary**
+(~5,400 towns, 154 schools) and **junior-high** (69 districts) attendance zones, both from the
+same Board-of-Education town list. **High school is intentionally not mapped** — Kyoto public
+high schools admit by examination within a single wide 通学圏 (the whole city is essentially
+one zone), so there is no residence-based, town-level high-school district to draw.
+
+> **Status:** all 11 wards built (北・上京・左京・中京・東山・下京・南・右京・西京・伏見・山科),
+> each with an **elementary + junior-high** level toggle. `site/index.html` is a **city
+> overview map coloured by ward** — click a ward to open its detailed map. The pipeline is
+> fully ward-parameterised — see *Adding another ward* below and
+> [`docs/ROADMAP.md`](docs/ROADMAP.md).
 >
 > A few census units couldn't be confidently matched to a current school and are drawn light
 > grey — now only **≈0.3%** of towns citywide (a small 伏見 小栗栖宮山 pocket; the former 京北町
@@ -36,8 +42,10 @@ Actions). Fork it and it will publish to `https://<your-user>.github.io/<repo>/`
 
 ## What's on the map
 
-- All **11** of the ward's elementary-school districts as shaded town polygons, each
-  district outlined and labelled with its school name.
+- A **小学校 / 中学校 level toggle** — switch each ward map between its elementary-school
+  districts and its junior-high districts (title, legend, colours and labels all follow).
+- Every school district as shaded town polygons, each district outlined and labelled with
+  its school name.
 - **Split towns** (one town spanning two schools) drawn as **two-colour diagonal stripes ⚠**;
   the popup gives the rule (JR 山陰線 / 西大路通 line, or a "confirm with the Board of Education"
   note for lot-number splits).
@@ -48,9 +56,10 @@ Actions). Fork it and it will publish to `https://<your-user>.github.io/<repo>/`
 
 ## How it works (pipeline)
 
-Everything is driven by two config files — `data/wards.json` (per-ward: PDF, KML code,
-spelling aliases) and `data/schools.json` (city-wide registry: rōmaji + colour palette) —
-so every script takes a `--ward <slug>`.
+Everything is driven by config files — `data/wards.json` (per-ward: PDF, KML code, spelling
+aliases) and the city-wide school registries `data/schools.json` (elementary) and
+`data/jhs.json` (junior-high: rōmaji + shared colour palette) — so every script takes a
+`--ward <slug>`, and the polygon/registry steps take a `--level elem|jhs`.
 
 ```
 data/wards.json + data/schools.json ─ config ─┐
@@ -73,6 +82,8 @@ geocode caches ─────────────────────�
    each to its **current** school from the PDF (the former district 元学区 disambiguates
    duplicate town names; a rare remaining tie goes to the nearest school), applies the
    registry's colours/rōmaji, detects split towns, and dissolves into current-school districts.
+   Run with `--level jhs` it does the same for the 中学校区 column → `map_data_jhs.json`
+   (小中一貫校 that appear only in the 小学校区 column are mirrored across as their own JHS).
 4. **`build_site.py`** — embeds the GeoJSON into one self-contained bilingual Leaflet page.
    **`build_overview.py`** — regenerates the city overview landing map (dissolves each ward).
 
@@ -90,8 +101,9 @@ Or run the steps individually (each takes `--ward`):
 
 ```bash
 python scripts/parse_pdf.py       --ward nakagyo
-python scripts/build_polygons.py  --ward nakagyo
-python scripts/build_site.py      --ward nakagyo
+python scripts/build_polygons.py  --ward nakagyo                 # elementary → map_data.json
+python scripts/build_polygons.py  --ward nakagyo --level jhs     # junior-high → map_data_jhs.json
+python scripts/build_site.py      --ward nakagyo                 # embeds both; adds the level toggle
 python scripts/build_overview.py
 ```
 
@@ -102,10 +114,12 @@ python scripts/build_overview.py
 2. Place them at `data/source/<slug>/<pdf>` and `data/source/<slug>/kml/`.
 3. Add a `<slug>` entry to `data/wards.json` (`code` = the KML filename prefix; `aliases` for
    any census-vs-PDF spelling differences you find).
-4. `python scripts/parse_pdf.py --ward <slug>` then
-   `python scripts/register_schools.py --ward <slug> --write` (adds any new schools; **review
-   the auto rōmaji**), and `python scripts/geocode_schools.py --ward <slug>`.
-5. `python scripts/build_ward.py <slug>` → `site/<slug>.html`, added to the landing page.
+4. `python scripts/parse_pdf.py --ward <slug>` then register any new districts for **both
+   levels** — `register_schools.py --ward <slug> --write` and
+   `register_schools.py --ward <slug> --level jhs --write` (adds new schools/districts;
+   **review the auto rōmaji**) — and `python scripts/geocode_schools.py --ward <slug>`.
+5. `python scripts/build_ward.py <slug>` (builds both levels) → `site/<slug>.html`, added to
+   the landing page.
 
 See [`docs/ROADMAP.md`](docs/ROADMAP.md) for the city-wide plan and open questions (colour
 scaling, map performance, per-ward validation).
@@ -115,12 +129,14 @@ scaling, map performance, per-ward validation).
 ```
 data/
   wards.json                     per-ward config (PDF, KML code, spelling aliases)
-  schools.json                   city-wide school registry (rōmaji + colour palette)
+  schools.json                   city-wide elementary registry (rōmaji + colour palette)
+  jhs.json                       city-wide junior-high registry (shares the palette)
   source/<ward>/<pdf>            Kyoto BOE 通学区域 town list PDF
   source/<ward>/kml/<code>_*.kml e-Stat census 元学区 boundaries
   cache/*.json                   geocode caches (coordinates only; committed)
   wards/<ward>/clean.json        parsed town → school table
-  wards/<ward>/map_data.json     built GeoJSON for the map
+  wards/<ward>/map_data.json     built GeoJSON (elementary)
+  wards/<ward>/map_data_jhs.json built GeoJSON (junior-high)
 scripts/
   wardconfig.py                  config + path resolution shared by all scripts
   parse_pdf.py · geocode_*.py · build_polygons.py · build_site.py
@@ -134,9 +150,10 @@ docs/ROADMAP.md                  plan to cover all of Kyoto City
 
 ## Data sources & licensing
 
-- **School assignments:** 京都市教育委員会「通学区域 町名一覧（中京区・令和2年10月1日現在）」.
-  Index: <https://www.city.kyoto.lg.jp/kyoiku/page/0000246308.html>. Current as of writing;
-  reflects 御所東小 (opened 2018) and the absence of 朱雀第五小 (closed 1943).
+- **School assignments:** 京都市教育委員会「通学区域 町名一覧」(per ward, 令和2年10月1日現在).
+  Index: <https://www.city.kyoto.lg.jp/kyoiku/page/0000246308.html>. Each town row lists
+  **both** its 小学校区 and its 中学校区, which is what feeds the elementary/junior-high toggle.
+  Current as of writing; reflects 御所東小 (opened 2018) and the absence of 朱雀第五小 (closed 1943).
 - **Town boundaries:** e-Stat 令和2年国勢調査 町丁・字等別境界データ (総務省統計局), obtained
   via the 京都市統計ポータル 国勢調査地図, dissolved with Shapely. 政府標準利用規約 (CC BY 4.0 compatible).
 - **Lot-number (番地) splits:** Kyoto City does not publish lot-level rules, so this build

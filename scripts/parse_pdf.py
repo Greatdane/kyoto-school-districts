@@ -87,6 +87,9 @@ def parse(pdf_path):
         return s
     for r in raw:
         r['elem'] = dedouble(r['elem']); r['jhs'] = dedouble(r['jhs'])
+        # 小中一貫校 (combined elementary+middle, name ends 小中) list the school only in the
+        # 小学校区 column; it *is* the junior high too, so mirror it into an empty 中学校区.
+        if not r['jhs'] and r['elem'].endswith('小中'): r['jhs'] = r['elem']
 
     # merge continuation sub-rows (empty town) into the previous record's `extra`
     merged = []

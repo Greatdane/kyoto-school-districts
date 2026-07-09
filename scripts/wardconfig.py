@@ -27,8 +27,10 @@ def ward_cfg(slug):
         raise SystemExit(f"unknown ward '{slug}'. known: {', '.join(w)}")
     return w[slug]
 
-def registry():
-    return json.loads((ROOT / "data" / "schools.json").read_text(encoding="utf-8"))
+REG_FILE = {"elem": "schools.json", "jhs": "jhs.json"}   # elementary / junior-high registries
+
+def registry(level="elem"):
+    return json.loads((ROOT / "data" / REG_FILE[level]).read_text(encoding="utf-8"))
 
 def paths(slug):
     cfg = ward_cfg(slug)
@@ -40,16 +42,17 @@ def paths(slug):
         "kml_glob":  "*.kml",   # a ward's kml/ holds only its own files (may span prefixes)
         "clean":     out / "clean.json",
         "map_data":  out / "map_data.json",
+        "map_data_jhs": out / "map_data_jhs.json",
         "site":      ROOT / "site" / f"{slug}.html",
         "cache_geo": ROOT / "data" / "cache" / "geocode_cache.json",
         "cache_gsi": ROOT / "data" / "cache" / "gsi_cache.json",
     }
 
-def school_order_colors(elem_names):
-    """Given the set of elementary schools present in a ward, return (order, colors, romaji)
-    using the city-wide registry: order follows the registry, colours come from the palette
-    by position (so a ward's schools are always mutually distinct)."""
-    reg = registry()
+def school_order_colors(elem_names, level="elem"):
+    """Given the set of schools/districts present in a ward, return (order, colors, romaji)
+    using the city-wide registry for `level`: order follows the registry, colours come from
+    the palette by position (so a ward's districts are always mutually distinct)."""
+    reg = registry(level)
     known = list(reg["schools"].keys())
     palette = reg["palette"]
     extra = [s for s in elem_names if s not in known]      # schools not yet registered

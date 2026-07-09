@@ -23,7 +23,8 @@ def main():
     if args.geocode:
         run("geocode_schools.py", args.ward)
         run("geocode_towns.py", args.ward)
-    run("build_polygons.py", args.ward)
+    run("build_polygons.py", args.ward)                        # elementary (小学校区)
+    run("build_polygons.py", args.ward, ["--level", "jhs"])    # junior-high (中学校区)
     run("build_site.py", args.ward)
     run("build_overview.py")           # refresh the city overview landing map
     print("✓ done:", args.ward)

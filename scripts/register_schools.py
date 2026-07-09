@@ -1,17 +1,19 @@
 # -*- coding: utf-8 -*-
-"""Register a ward's elementary schools into data/schools.json.
+"""Register a ward's schools/districts into the registry for a level.
 
-Finds schools in the ward's parsed clean.json that are not yet in the registry and proposes
-a rōmaji (via pykakasi if installed: `pip install pykakasi`). Prints the suggestions; pass
---write to append them. ALWAYS review the rōmaji (proper nouns transliterate imperfectly)
-before committing. Colours are assigned automatically per ward from the palette — you only
-maintain rōmaji here.
+Finds districts in the ward's parsed clean.json (小学校区 for --level elem, 中学校区 for
+--level jhs) not yet in the registry and proposes a rōmaji (via pykakasi if installed:
+`pip install pykakasi`). Prints the suggestions; pass --write to append them. ALWAYS review
+the rōmaji (proper nouns transliterate imperfectly). Colours are assigned automatically per
+ward from the palette — you only maintain rōmaji here.
 
-    python scripts/register_schools.py --ward <slug>            # dry run (print)
-    python scripts/register_schools.py --ward <slug> --write    # append to data/schools.json
+    python scripts/register_schools.py --ward <slug> [--level elem|jhs]           # dry run
+    python scripts/register_schools.py --ward <slug> [--level elem|jhs] --write   # append
 """
 import json, argparse, re
 import wardconfig as wc
+
+HEADERS = {"小学校区", "中学校区"}   # column headers that can bleed into a data row
 
 def romaji_for(names):
     try:
@@ -29,30 +31,41 @@ def romaji_for(names):
     return out
 
 def main():
-    ap = argparse.ArgumentParser(description="Register a ward's schools into data/schools.json")
+    ap = argparse.ArgumentParser(description="Register a ward's districts into the registry")
     ap.add_argument("--ward", default="nakagyo")
+    ap.add_argument("--level", default="elem", choices=["elem", "jhs"])
     ap.add_argument("--write", action="store_true")
     args = ap.parse_args()
-    P = wc.paths(args.ward); reg = wc.registry()
+    field = "elem" if args.level == "elem" else "jhs"
+    reg_path = wc.ROOT / "data" / wc.REG_FILE[args.level]
+    # seed a new registry (with the shared palette) if this level's file doesn't exist yet
+    if reg_path.exists():
+        reg = json.loads(reg_path.read_text(encoding="utf-8"))
+    else:
+        base = wc.registry("elem")
+        reg = {"_comment": f"City-wide {args.level} registry (kanji -> rōmaji). Colours are "
+               "assigned per ward from `palette` by position.", "palette": base["palette"], "schools": {}}
+
+    P = wc.paths(args.ward)
     clean = json.loads(P["clean"].read_text(encoding="utf-8"))
-    elems = []
+    names = []
     for r in clean:
-        for s in [r["elem"]] + [e["elem"] for e in r["extra"]]:
-            if s and s not in elems: elems.append(s)
-    # skip artifacts: parenthesised out-of-city notes, and >6-char names (real short-names are ≤5)
-    new = [s for s in elems if s not in reg["schools"] and not re.search(r"[()（）]", s) and len(s) <= 6]
+        for s in [r[field]] + [e[field] for e in r["extra"]]:
+            if s and s not in names: names.append(s)
+    # skip artifacts: column headers, parenthesised out-of-city notes, >6-char merges
+    new = [s for s in names if s not in reg["schools"] and s not in HEADERS
+           and not re.search(r"[()（）]", s) and len(s) <= 6]
     if not new:
-        print("all", len(elems), "schools already registered ✓"); return
+        print(f"all {args.level} districts already registered ✓"); return
     sugg = romaji_for(new)
-    print(f"{len(new)} new school(s):")
+    print(f"{len(new)} new {args.level} district(s):")
     for s in new:
         print(f'    "{s}": {{"romaji": "{sugg[s]}"}},')
     if args.write:
         for s in new:
             reg["schools"][s] = {"romaji": sugg[s]}
-        (wc.ROOT / "data" / "schools.json").write_text(
-            json.dumps(reg, ensure_ascii=False, indent=2), encoding="utf-8")
-        print("→ appended to data/schools.json. REVIEW the rōmaji before committing.")
+        reg_path.write_text(json.dumps(reg, ensure_ascii=False, indent=2), encoding="utf-8")
+        print(f"→ appended to data/{wc.REG_FILE[args.level]}. REVIEW the rōmaji before committing.")
 
 if __name__ == "__main__":
     main()

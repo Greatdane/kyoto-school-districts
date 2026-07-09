@@ -9,10 +9,14 @@ from shapely.geometry import Polygon, MultiPolygon, mapping
 from shapely.ops import unary_union
 import wardconfig as wc
 
-_ap = argparse.ArgumentParser(description="Join census KML to BOE schools -> map_data.json")
+_ap = argparse.ArgumentParser(description="Join census KML to BOE districts -> map_data.json")
 _ap.add_argument("--ward", default="nakagyo")
-WARD = _ap.parse_args().ward
+_ap.add_argument("--level", default="elem", choices=["elem", "jhs"],
+                 help="elem = 小学校区 (default), jhs = 中学校区")
+_a = _ap.parse_args(); WARD = _a.ward; LEVEL = _a.level
+FIELD = "elem" if LEVEL == "elem" else "jhs"        # which PDF column drives the choropleth
 CFG = wc.ward_cfg(WARD); P = wc.paths(WARD)
+OUT_PATH = P["map_data"] if LEVEL == "elem" else P["map_data_jhs"]
 KMLNS = "{http://www.opengis.net/kml/2.2}"
 KML_DIR = str(P["kml_dir"]); KML_GLOB = P["kml_glob"]
 ALIAS = CFG.get("aliases", {})
@@ -51,14 +55,16 @@ def pm_polys(pm):
 
 # PDF data
 clean=json.load(open(P["clean"],encoding="utf-8"))
+# pdf_schools/split logic key on the chosen level's column (FIELD); pdf_inst keeps BOTH the
+# 小学校 and 中学校 value per row so popups can show both regardless of the active level.
 pdf_schools=defaultdict(set); pdf_inst=defaultdict(list); pdf_reading={}
 for r in clean:
-    pdf_schools[r['town']].add(r['elem'])
+    if r[FIELD]: pdf_schools[r['town']].add(r[FIELD])
     pdf_inst[r['town']].append({'cross':r['cross'],'elem':r['elem'],'jhs':r['jhs'],
         'cond':'・'.join(r['conds']) if r['conds'] else '','varies':r['varies']})
     pdf_reading.setdefault(r['town'],r['read'])
     for e in r['extra']:
-        pdf_schools[r['town']].add(e['elem'])
+        if e[FIELD]: pdf_schools[r['town']].add(e[FIELD])
         pdf_inst[r['town']].append({'cross':r['cross'],'elem':e['elem'],'jhs':e['jhs'],
             'cond':'・'.join(e['conds']) if e['conds'] else '','varies':e['varies']})
 
@@ -140,16 +146,16 @@ def rnd(o,nd=5):
 split_info={}
 for town,xs in pdf_inst.items():
     varies=any(x['varies'] for x in xs)
-    cond_elems={x['elem'] for x in xs if x['cond']}
-    if not (varies or len(cond_elems)>=2): continue
-    schools=list(dict.fromkeys(x['elem'] for x in xs))
-    if len(schools)<2: continue            # e.g. 壬生天池町: same elementary both sides
+    cond_dists={x[FIELD] for x in xs if x['cond']}
+    if not (varies or len(cond_dists)>=2): continue
+    schools=list(dict.fromkeys(x[FIELD] for x in xs if x[FIELD]))
+    if len(schools)<2: continue            # same district both sides -> not a split at this level
     parts=[]; seen=set()
     for x in xs:
-        if x['cond'] and (x['cond'],x['elem']) not in seen:
-            seen.add((x['cond'],x['elem'])); parts.append({'cond':x['cond'],'elem':x['elem']})
+        if x['cond'] and x[FIELD] and (x['cond'],x[FIELD]) not in seen:
+            seen.add((x['cond'],x[FIELD])); parts.append({'cond':x['cond'],'elem':x[FIELD]})
     split_info[town]={'kind':('lot' if varies else 'geo'),'schools':schools,'parts':parts,
-                      'lotrule':LOTRULES.get(town)}
+                      'lotrule':(LOTRULES.get(town) if LEVEL=='elem' else None)}
 
 # count polygons per split town; where a split town has >1 census polygon, those are the
 # real halves (one per former district = one per current school) -> colour each half solid
@@ -178,10 +184,11 @@ print("hatched split polygons:",len(split_feats),"solid:",len(town_feats))
 present=set(r['es'] for r in recs) | {s for sp in split_info.values() for s in sp['schools']}
 # drop non-schools from the legend: '?' = census town with no confident PDF match (rendered
 # faint gray), and parenthesised out-of-city schools (e.g. 高槻(市) cross-boundary).
-present={s for s in present if s!='?' and not re.search(r"[()（）]", s) and len(s)<=6}
-ORDER, COLORS, ROMAJI, unregistered = wc.school_order_colors(present)
+present={s for s in present if s!='?' and s not in ('小学校区','中学校区')
+         and not re.search(r"[()（）]", s) and len(s)<=6}
+ORDER, COLORS, ROMAJI, unregistered = wc.school_order_colors(present, LEVEL)
 if unregistered:
-    print("  ! unregistered schools:", "、".join(unregistered))
+    print(f"  ! unregistered {LEVEL} districts:", "、".join(unregistered))
 
 # dissolve by current ES
 dist_feats=[]
@@ -224,8 +231,9 @@ data={"colors":COLORS,"romaji":ROMAJI,"order":ORDER,
       "n_districts":len(dist_feats),
       "counts":{s:sum(1 for r in recs if r['es']==s) for s in ORDER},
       "pop":{s:sum(r['pop'] for r in recs if r['es']==s) for s in ORDER}}
-P["map_data"].parent.mkdir(parents=True, exist_ok=True)
-json.dump(data,open(P["map_data"],"w",encoding="utf-8"),ensure_ascii=False,separators=(",",":"))
+data["level"]=LEVEL
+OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
+json.dump(data,open(OUT_PATH,"w",encoding="utf-8"),ensure_ascii=False,separators=(",",":"))
 import os
-print(f"[{WARD}] wrote", P["map_data"], round(os.path.getsize(P['map_data'])/1024,1),"KB")
+print(f"[{WARD}/{LEVEL}] wrote", OUT_PATH, round(os.path.getsize(OUT_PATH)/1024,1),"KB")
 print("bounds:",data["bounds"])

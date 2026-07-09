@@ -6,6 +6,10 @@ _ap.add_argument("--ward", default="nakagyo")
 WARD = _ap.parse_args().ward
 P = wc.paths(WARD)
 data = P["map_data"].read_text(encoding="utf-8")
+# junior-high districts are an optional second "level" toggled on the same page
+_jhs = P["map_data_jhs"]
+has_jhs = _jhs.exists()
+data_jhs = _jhs.read_text(encoding="utf-8") if has_jhs else data
 
 TEMPLATE = r"""<!DOCTYPE html>
 <html lang="en">
@@ -57,6 +61,11 @@ TEMPLATE = r"""<!DOCTYPE html>
   .pcross{font-size:11px;color:#666}.pvar{color:#c0392b;font-size:11px}
   .psplit{background:#fff8e6;border:1px solid #ead9a0;border-radius:6px;padding:6px 8px;margin:4px 0;font-size:12px;line-height:1.5}
   .psplit b{color:#9a7b16}.psplit .boe{color:#c0392b;font-size:11px}
+  .levelctl{display:flex;margin:0 0 10px;border:1px solid #b9c4d6;border-radius:8px;overflow:hidden}
+  .levelctl button{flex:1;border:none;background:#fff;color:#334;padding:7px 6px;font-size:12.5px;font-weight:600;cursor:pointer}
+  .levelctl button+button{border-left:1px solid #b9c4d6}
+  .levelctl button:hover{background:#eef3ff}
+  .levelctl button.on{background:#2a6fdb;color:#fff}
   .langctl{display:flex;border-radius:6px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.3);font-size:12px}
   .langctl button{border:none;background:#fff;color:#333;padding:5px 10px;cursor:pointer;font-weight:600}
   .langctl button.on{background:#2a6fdb;color:#fff}
@@ -69,6 +78,10 @@ TEMPLATE = r"""<!DOCTYPE html>
   <div id="sidebar">
     <h1 id="title"></h1>
     <p class="sub" id="sub"></p>
+    <div class="levelctl" id="levelctl">
+      <button data-lv="elem" class="on"></button>
+      <button data-lv="jhs"></button>
+    </div>
     <div class="stat" id="stat"></div>
     <input class="search" id="search" autocomplete="off">
     <p class="searchhint" id="searchhint"></p>
@@ -90,8 +103,9 @@ TEMPLATE = r"""<!DOCTYPE html>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
   integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 <script>
-const DATA = __DATA__;
-const COLORS=DATA.colors, ROMAJI=DATA.romaji, ORDER=DATA.order;
+const DATA_ELEM = __DATA__, DATA_JHS = __DATA_JHS__, HAS_JHS = __HAS_JHS__;
+let level='elem', DATA=DATA_ELEM;
+let COLORS=DATA.colors, ROMAJI=DATA.romaji, ORDER=DATA.order;
 const esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const idx=s=>ORDER.indexOf(s);
 let lang='en';
@@ -99,9 +113,14 @@ let lang='en';
 // ---- i18n ----
 const numEN={'一':'1','二':'2','三':'3','四':'4','五':'5','六':'6','七':'7','八':'8'};
 function enName(es){ return es.startsWith('朱雀第') ? ('Suzaku '+(numEN[es.slice(3)]||es.slice(3))) : ROMAJI[es]; }
-// school label: JA "御所南小" / EN "Gosho-minami"
-function schName(es){ return lang==='ja' ? es+'小' : enName(es); }
-function schSub(es){ return lang==='ja' ? enName(es) : es+'小'; }
+// current-level kanji name: elem→"御所南小", jhs→"京都御池中"; 小中一貫校 (…小中)→"…学校"
+function jaName(es){ return es.endsWith('小中') ? es+'学校' : es+(level==='elem'?'小':'中'); }
+// fixed-level kanji names for popups (elementary always 小, junior high always 中)
+function elemName(e){ return e.endsWith('小中') ? e+'学校' : e+'小'; }
+function jhsName(j){ return j.endsWith('小中') ? j+'学校' : j+'中'; }
+// district label (current level): JA "御所南小" / EN via enName
+function schName(es){ return lang==='ja' ? jaName(es) : (enName(es)||es); }
+function schSub(es){ return lang==='ja' ? (enName(es)||es) : jaName(es); }
 const COND_EN={'ＪＲ山陰線以北':'N of JR San’in Line','ＪＲ山陰線以南':'S of JR San’in Line',
   'ＪＲ山陰線以西':'W of JR San’in Line','ＪＲ山陰線以東':'E of JR San’in Line',
   '西大路通以東':'E of Nishiōji St.','西大路通以西':'W of Nishiōji St.'};
@@ -111,20 +130,21 @@ function rangeTxt(s){ return lang==='ja' ? s :
    .replace(/（/g,' (').replace(/）/g,')').trim(); }
 const T={
  ja:{
-  title:DATA.ward_ja+' 小学校通学区域マップ',
-  sub:'京都市'+DATA.ward_ja+' — 各町を<b>小学校の通学区域</b>で色分け。複数校にまたがる町は<b>ストライプ ⚠</b>。学校をクリックで絞り込み、町をクリックで詳細。',
+  title:()=>DATA.ward_ja+' '+(level==='elem'?'小学校':'中学校')+'通学区域マップ',
+  sub:()=>'京都市'+DATA.ward_ja+' — 各町を<b>'+(level==='elem'?'小学校':'中学校')+'の通学区域</b>で色分け。複数校にまたがる町は<b>ストライプ ⚠</b>。学校をクリックで絞り込み、町をクリックで詳細。',
   searchPh:'町名・よみ・学校で検索…',
   searchHint:'例:「亀屋町」「かめや」「高倉」「Takakura」',
-  schoolsH:'小学校', allon:'全学区', boundaries:'学区の境界', labels:'学校名', townlabels:'町名',
+  lvElem:'小学校', lvJhs:'中学校',
+  schoolsH:()=>level==='elem'?'小学校':'中学校', allon:'全学区', boundaries:'学区の境界', labels:'学校名', townlabels:'町名',
   splitH:'⚠ 分割される町',
-  stat:(n,s,sp,pop)=>`町ポリゴン <b>${n}</b> ・ 小学校 <b>${s}</b> ・ 分割町 <b>${sp}</b> ・ 人口 約<b>${pop}</b>（2020国勢調査）`,
+  stat:(n,s,sp,pop)=>`町ポリゴン <b>${n}</b> ・ ${level==='elem'?'小学校':'中学校'} <b>${s}</b> ・ 分割町 <b>${sp}</b> ・ 人口 約<b>${pop}</b>（2020国勢調査）`,
   ct:(c,p)=>`${c} 町 ・ ${p}人`,
   kindGeo:'(JR/西大路)', kindLot:'(番地)',
   moto:'旧学区', pop:'人口', hh:'世帯', jhs:'中学', sep:'・',
   splitTitle:'⚠ この町は学校区が分かれています',
   ruleBoeLot:'番地別の境界は非公表です。京都市教育委員会 調査課 ☎075-334-9222 へご確認ください。',
   ruleSrc:s=>(s==='street'?'※通り基準。':'出典: ホームメイト等の集計。')+'番地境界は非公表のため、正確には京都市教委 調査課 ☎075-334-9222 で要確認。',
-  ruleLotFallback:sc=>`番地（地番）により <b>${sc.map(s=>s+'小').join('／')}</b> に分かれます。`,
+  ruleLotFallback:sc=>`番地（地番）により <b>${sc.map(jaName).join('／')}</b> に分かれます。`,
   foot:`<b>通学区域:</b> 京都市教育委員会「通学区域 町名一覧（中京区・令和2年10月1日現在）」（提供PDF。現行版。御所東小=2018年開校、朱雀第五小=1943年廃止を反映）。<br>
    <b>町界:</b> e-Stat 令和2年国勢調査 町丁・字等別境界データ（総務省統計局）／京都市統計ポータル、Shapelyで結合（政府標準利用規約・CC BY）。<br>
    <b>方針:</b> 京都市はGIS境界を公開せず、国土数値情報A27に京都市データが無いため、公式PDFの割当を国勢調査の町界に重ねて作成。gaccomの地図は推計（再利用不可）のため不使用。<br>
@@ -133,20 +153,21 @@ const T={
    <b>地図タイル:</b> © OpenStreetMap contributors, © CARTO.`,
  },
  en:{
-  title:DATA.ward_en+' Elementary School Districts',
-  sub:DATA.ward_en+', Kyoto — every town shaded by its <b>elementary-school district</b>. Towns split between schools are <b>striped ⚠</b>. Click a school to isolate; click a town for details.',
+  title:()=>DATA.ward_en+(level==='elem'?' Elementary':' Junior-High')+' School Districts',
+  sub:()=>DATA.ward_en+', Kyoto — every town shaded by its <b>'+(level==='elem'?'elementary':'junior-high')+'-school district</b>. Towns split between schools are <b>striped ⚠</b>. Click a school to isolate; click a town for details.',
   searchPh:'Search town, reading, or school…',
   searchHint:'e.g. “Kameya-chō”, “kameya”, “Takakura”, “Suzaku 8”',
-  schoolsH:'Elementary schools', allon:'All schools', boundaries:'District outlines', labels:'School labels', townlabels:'Town names',
+  lvElem:'Elementary', lvJhs:'Junior high',
+  schoolsH:()=>level==='elem'?'Elementary schools':'Junior-high districts', allon:'All schools', boundaries:'District outlines', labels:'School labels', townlabels:'Town names',
   splitH:'⚠ Split towns',
-  stat:(n,s,sp,pop)=>`<b>${n}</b> town polygons · <b>${s}</b> schools · <b>${sp}</b> split towns · pop ≈ <b>${pop}</b> (2020 census)`,
+  stat:(n,s,sp,pop)=>`<b>${n}</b> town polygons · <b>${s}</b> ${level==='elem'?'schools':'JHS districts'} · <b>${sp}</b> split towns · pop ≈ <b>${pop}</b> (2020 census)`,
   ct:(c,p)=>`${c} towns · ${p}`,
   kindGeo:'(JR/Nishiōji)', kindLot:'(by lot no.)',
   moto:'Former district', pop:'Pop.', hh:'Households', jhs:'JHS', sep:' · ',
   splitTitle:'⚠ This town is split between schools',
   ruleBoeLot:'The lot-level boundary is not published. Confirm a specific lot with the Kyoto City Board of Education ☎075-334-9222.',
   ruleSrc:s=>(s==='street'?'By street line. ':'Source: aggregator data. ')+'Lot boundaries are unpublished — confirm with the Kyoto City Board of Education ☎075-334-9222.',
-  ruleLotFallback:sc=>`Splits by lot number between <b>${sc.map(enName).join(' / ')}</b>.`,
+  ruleLotFallback:sc=>`Splits by lot number between <b>${sc.map(s=>enName(s)||s).join(' / ')}</b>.`,
   foot:`<b>School assignments:</b> Kyoto City Board of Education “School-district town list (Nakagyō-ku, 1 Oct 2020)” — the supplied PDF; still current (Gosho-higashi opened 2018; Suzaku 5 closed 1943).<br>
    <b>Town boundaries:</b> e-Stat 2020 Census town/chō boundary data (Statistics Bureau) via the Kyoto City portal, dissolved with Shapely (Gov. Standard Terms / CC BY).<br>
    <b>Why built this way:</b> Kyoto City publishes no GIS boundary file and 国土数値情報 A27 has no Kyoto-City data, so towns are shaded by the official PDF over census geometry. gaccom’s map is an estimate (reuse not licensed) and was not used.<br>
@@ -161,7 +182,7 @@ const t=()=>T[lang];
 // ---- hatch patterns ----
 const hatchSeen={};
 function ensureHatch(a,b){
-  const i=Math.min(idx(a),idx(b)), j=Math.max(idx(a),idx(b)), key=i+'_'+j;
+  const i=Math.min(idx(a),idx(b)), j=Math.max(idx(a),idx(b)), key=level+'_'+i+'_'+j;
   if(hatchSeen[key])return key;
   document.getElementById('hatchdefs').insertAdjacentHTML('beforeend',
     `<pattern id="hatch_${key}" patternUnits="userSpaceOnUse" width="10" height="10" patternTransform="rotate(45)">`+
@@ -187,7 +208,7 @@ map.addControl(new LangCtl());
 
 const b=DATA.bounds;
 map.fitBounds([[b[1],b[0]],[b[3],b[2]]]);
-const active=new Set(ORDER);
+let active=new Set(ORDER);
 let showTownLabels=false;
 
 function ruleHTML(sp){
@@ -208,8 +229,12 @@ function popupHTML(p){
   const seen=new Set();
   for(const ins of p.instances){
     const k=ins.elem+'|'+ins.cross+'|'+ins.cond; if(seen.has(k))continue; seen.add(k);
-    h+=`<div class="pi"><span class="pbadge" style="background:${COLORS[ins.elem]||'#555'}">${esc(schName(ins.elem))}</span> `+
-       `<span style="font-size:11px;color:#555">${tt.jhs}: ${esc(ins.jhs)}</span>`;
+    // elementary (小) always shown; junior high (中) too — active level's badge is coloured, the other grey
+    const ec=level==='elem'?(COLORS[ins.elem]||'#888'):'#b0b0b0';
+    const jc=level==='jhs' ?(COLORS[ins.jhs] ||'#888'):'#b0b0b0';
+    h+=`<div class="pi"><span class="pbadge" style="background:${ec}">${esc(elemName(ins.elem))}</span>`;
+    if(ins.jhs && jhsName(ins.jhs)!==elemName(ins.elem))
+      h+=` <span class="pbadge" style="background:${jc}">${esc(jhsName(ins.jhs))}</span>`;
     if(ins.cross)h+=`<br><span class="pcross">【${esc(ins.cross)}】</span>`;
     if(ins.cond)h+=`<br><span class="pcross">${esc(condTxt(ins.cond))}</span>`;
     h+=`</div>`;
@@ -235,7 +260,7 @@ function splitVisible(p){return p.split.schools.some(s=>active.has(s));}
 function splitStyle(f){const p=f.properties,on=splitVisible(p);
   const i=Math.min(idx(p.split.schools[0]),idx(p.split.schools[1])),j=Math.max(idx(p.split.schools[0]),idx(p.split.schools[1]));
   return {renderer:svgRenderer,color:'#333',weight:1.4,dashArray:'4 2',opacity:on?1:.2,
-          fillColor:'url(#hatch_'+i+'_'+j+')',fillOpacity:on?.95:.15};}
+          fillColor:'url(#hatch_'+level+'_'+i+'_'+j+')',fillOpacity:on?.95:.15};}
 const splitLayer=L.geoJSON(DATA.splitFC,{renderer:svgRenderer,style:splitStyle,onEachFeature:(f,l)=>{
   l.bindPopup(()=>popupHTML(f.properties),{maxWidth:300});
   l.bindTooltip(f.properties.town+' ⚠',{direction:'top'});
@@ -291,7 +316,7 @@ function buildSidebar(){
   const stowns=DATA.splitTowns.slice().sort((a,b)=>a.kind.localeCompare(b.kind)||a.town.localeCompare(b.town));
   for(const ti of stowns){
     const d=document.createElement('div');d.className='splititem';
-    const badges=ti.schools.map(s=>`<span class="tag" style="background:${COLORS[s]}">${lang==='ja'?s:numEN[s.slice(3)]?('S'+numEN[s.slice(3)]):enName(s)}</span>`).join('');
+    const badges=ti.schools.map(s=>`<span class="tag" style="background:${COLORS[s]}">${lang==='ja'?s:numEN[s.slice(3)]?('S'+numEN[s.slice(3)]):(enName(s)||s)}</span>`).join('');
     const kindlbl=ti.kind==='geo'?`<span style="color:#888;font-size:10px">${tt.kindGeo}</span>`:`<span style="color:#c0392b;font-size:10px">${tt.kindLot}</span>`;
     d.innerHTML=`${esc(ti.town)} ${badges} ${kindlbl}`;
     d.onclick=()=>{map.setView([ti.clat,ti.clon],17); openTown(ti.town);};
@@ -335,11 +360,13 @@ function buildResults(){
 function setLang(l){
   lang=l; const tt=t();
   document.documentElement.lang=l;
-  document.getElementById('title').textContent=tt.title; document.title=tt.title;
-  document.getElementById('sub').innerHTML=tt.sub;
+  document.getElementById('title').textContent=tt.title(); document.title=tt.title();
+  document.getElementById('sub').innerHTML=tt.sub();
   document.getElementById('search').placeholder=tt.searchPh;
   document.getElementById('searchhint').textContent=tt.searchHint;
-  document.getElementById('schoolsH').textContent=tt.schoolsH;
+  document.getElementById('schoolsH').textContent=tt.schoolsH();
+  document.querySelector('.levelctl button[data-lv="elem"]').textContent=tt.lvElem;
+  document.querySelector('.levelctl button[data-lv="jhs"]').textContent=tt.lvJhs;
   document.getElementById('splitH').textContent=tt.splitH;
   document.getElementById('allon').textContent=tt.allon;
   document.getElementById('boundaries').textContent=tt.boundaries;
@@ -351,6 +378,23 @@ function setLang(l){
   map.closePopup();
 }
 
+// ---- elementary ⟷ junior-high level toggle ----
+function switchLevel(lvl){
+  if(lvl===level || (lvl==='jhs' && !HAS_JHS)) return;
+  level=lvl; DATA = level==='elem'?DATA_ELEM:DATA_JHS;
+  COLORS=DATA.colors; ROMAJI=DATA.romaji; ORDER=DATA.order; active=new Set(ORDER);
+  townLayer.clearLayers(); townLayer.addData(DATA.townFC);
+  DATA.splitFC.features.forEach(f=>ensureHatch(f.properties.split.schools[0],f.properties.split.schools[1]));
+  splitLayer.clearLayers(); splitLayer.addData(DATA.splitFC);
+  boundaryLayer.clearLayers(); boundaryLayer.addData(DATA.districtFC);
+  document.querySelectorAll('.levelctl button').forEach(x=>x.classList.toggle('on',x.dataset.lv===level));
+  document.getElementById('search').value='';
+  setLang(lang); restyle();
+  map.fitBounds([[b[1],b[0]],[b[3],b[2]]]);
+}
+document.querySelectorAll('.levelctl button').forEach(btn=>btn.onclick=()=>switchLevel(btn.dataset.lv));
+if(!HAS_JHS) document.getElementById('levelctl').style.display='none';
+
 setLang(lang);
 function fitAll(){map.invalidateSize();map.fitBounds([[b[1],b[0]],[b[3],b[2]]]);}
 window.addEventListener('load',()=>setTimeout(fitAll,150));
@@ -359,7 +403,9 @@ setTimeout(fitAll,300);
 </body>
 </html>
 """
-out = TEMPLATE.replace("__DATA__", data)
+out = (TEMPLATE.replace("__DATA_JHS__", data_jhs)
+               .replace("__HAS_JHS__", "true" if has_jhs else "false")
+               .replace("__DATA__", data))
 P["site"].parent.mkdir(parents=True, exist_ok=True)
 P["site"].write_text(out, encoding="utf-8")
 dst = P["site"]
