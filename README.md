@@ -1,5 +1,7 @@
 # Kyoto Elementary School District Map
 
+### 🌐 Live map → **https://greatdane.github.io/kyoto-school-districts/**
+
 An interactive, self-contained web map of the **public elementary-school attendance
 zones (通学区域 / 小学校区)** of Kyoto City — **all 11 wards, ~5,400 towns, 154 schools**.
 Every town (町) is shaded by its elementary school, the school names are labelled on the
@@ -17,18 +19,20 @@ between **Japanese and English**.
 
 ## View it
 
-Open **`site/index.html`** — a **city overview map, coloured by ward**; click any ward to
-open its detailed map (`site/<ward>.html`). Double-click works; it needs internet only for
-Leaflet and the map tiles. Or serve the folder:
+**Online (nothing to install):** open the live site —
+**<https://greatdane.github.io/kyoto-school-districts/>**. It's a **city overview map,
+coloured by ward**; click any ward to open its detailed map.
+
+**Locally:** open `site/index.html` in a browser (double-click works; it needs internet only
+for Leaflet and the map tiles), or serve the folder:
 
 ```bash
 cd site && python3 -m http.server 8000   # then visit http://localhost:8000/
 ```
 
-**Live deploy:** a GitHub Actions workflow (`.github/workflows/pages.yml`) publishes `site/`
-to GitHub Pages on every push to `main`. After the first push, enable it once at
-**Settings → Pages → Build and deployment → Source: GitHub Actions**; the site then goes
-live at `https://<user>.github.io/<repo>/`.
+**How the live site is published:** a GitHub Actions workflow (`.github/workflows/pages.yml`)
+deploys `site/` to GitHub Pages on every push to `main` (Settings → Pages → Source: GitHub
+Actions). Fork it and it will publish to `https://<your-user>.github.io/<repo>/`.
 
 ## What's on the map
 
